@@ -1,0 +1,251 @@
+# Cross-model check run — an independent judge (Grok 4.5 (xAI)), blind to all
+# prior assessments and to the editions (aletheia check, check-v2; run 2026-12-02-check-ccc-050024).
+# role: check — never displayed as the case narrative; feeds the concurrence panel.
+# basis.ledgerHash is the ledger it judged. Append-only; NOT human reviewed.
+runId: 2026-12-02-check-grok-050024
+producedBy: 2026-12-02-check-ccc-050024
+model: Grok 4.5 (xAI) — independent check run via grok-4.5
+date: 2026-12-02
+promptVersion: check-v2
+humanReviewed: false
+role: check
+basis:
+  ledgerHash: 78ef33e1c2cbac08c413b0aca6d0041383f151c2446957f6b023efb54caecf09
+caseAssessment:
+  verdict: contradicted
+  components: []
+  loadBearing:
+    - CCC-C001
+    - CCC-C002
+    - CCC-C003
+    - CCC-C004
+    - CCC-C010
+  weakestLinks:
+    - CCC-C009
+    - CCC-C006
+    - CCC-C503
+    - CCC-C505
+  synthesis: "The observational core of the case is settled in a way that severs
+    the featured attribution. Independent groups repeatedly confirm that
+    low-variance annular rings and compact raised-temperature spots exist in the
+    WMAP and Planck maps when the published search procedures are applied
+    (CCC-C001). Those same groups, however, demonstrate that the features are
+    typical once the null ensemble is drawn from the full ΛCDM angular power
+    spectrum plus realistic noise rather than a pure Gaussian sky (CCC-C003).
+    Multiple strong records (Wehus & Eriksen 2011, Moss/Scott/Zibin 2011, Hajian
+    2011, DeAbreu et al. 2015, Bielewicz et al. 2013, Jow & Scott 2020, López et
+    al. 2022, Bodnia et al. 2024) place both the circle families and the
+    Hawking-point candidates inside the expected distribution after
+    look-elsewhere corrections, artifact screening for few-pixel spots, and
+    proper multipole conditioning. Headline significances of 6σ or 99.98 %
+    therefore collapse; the residual excesses sit near 1σ or disappear.
+    Consequently the anomaly claims (CCC-C002, CCC-C004) are contradicted and
+    the conventional attribution (CCC-C010) is well supported: a-posteriori
+    choices of statistic, size window and null, combined with known large-scale
+    multipole anomalies and pixel-level outliers, fully account for every
+    reported signature. The methodological meta-claim (CCC-C011) is established;
+    no search on either side was preregistered or blind. On the mechanism rung
+    the theory carries acknowledged costs that remain unmet: mass fade-out is
+    required and unconventional (CCC-C005), the entropy reset via information
+    loss contradicts unitarity and is argued by Eckstein and others to raise
+    rather than lower entropy (CCC-C526, CCC-C006), and the erebon dark-matter
+    sector supplies neither a quantitative CMB spectrum nor a detectable
+    gravitational-wave signature (CCC-C007, CCC-C008, CCC-C519). The LIGO-noise
+    conjecture (CCC-C505) rests on a contested residual correlation that later
+    analyses remove. Because the observational signatures are real but
+    unremarkable under the correct null, and because the theoretical scaffolding
+    needed to elevate them into pre-Big-Bang signals is itself incomplete or
+    inconsistent, the central interpretive claim (CCC-C009) is contradicted. The
+    verdict does not rest on prestige or paper counts; it rests on the repeated,
+    multi-group demonstration that the same maps that contain the features also
+    contain them at chance rates once the simulation ensemble matches the
+    standard cosmological model. General background knowledge of Gaussian random
+    fields and look-elsewhere effects calibrates the plausibility of the
+    reanalyses but is not required for the verdict; the ledger’s own simulation
+    comparisons suffice. Sensitivity analysis shows that removal of the
+    strongest single reanalysis (Bodnia et al. 2024) would leave the earlier
+    independent nulls intact, so the case verdict survives."
+  steelman: The sky-twist ellipticity test of Gurzadyan & Penrose 2013, which
+    claims that concentric low-variance sets collapse under mild ellipticity in
+    a manner consistent with CCC and not yet independently re-run under a fair
+    ellipse-specific null and artifact screen, remains an unrebutted structural
+    observation that a proponent can still cite.
+claimAssessments:
+  - claimId: CCC-C009
+    verdict: contradicted
+    reasoning: The claim requires both the existence of the features and their
+      statistical anomaly plus a causal link to previous-aeon black-hole
+      activity. Existence is granted (CCC-C001), but the anomaly is contradicted
+      by multiple independent ΛCDM simulations (CCC-E002, CCC-E003, CCC-E004,
+      CCC-E008, CCC-E010, CCC-E012) and the causal attribution is unsupported
+      once the features are shown to be typical. Strongest opposing
+      consideration is the unreplicated sky-twist result, which does not restore
+      anomaly under proper nulls.
+    confidence: high
+  - claimId: CCC-C010
+    verdict: well_supported
+    reasoning: Independent reanalyses using full-power-spectrum simulations,
+      look-elsewhere marginalization, and few-pixel artifact removal repeatedly
+      recover the reported features at abundances consistent with Gaussian ΛCDM
+      skies (CCC-E002–E004, CCC-E008, CCC-E010, CCC-E012, CCC-E056). Planck
+      inflation constraints further anchor the null model. Strongest opposing
+      consideration is residual low-ℓ anomalies whose origin is itself open, yet
+      they predate and do not require CCC.
+    confidence: high
+  - claimId: CCC-C002
+    verdict: contradicted
+    reasoning: Five independent groups find the low-variance circles typical once
+      simulations incorporate the ΛCDM spectrum and realistic noise; Bodnia et
+      al. further show few-pixel spots manufacture concentric families under the
+      original criterion. The pure-Gaussian null used for the original 6σ is the
+      inadequate ensemble identified in CCC-C003. Strongest opposing
+      consideration is the sky-twist circularity preference, which has not been
+      shown to survive an ellipse-matched null.
+    confidence: high
+  - claimId: CCC-C004
+    verdict: contradicted
+    reasoning: Jow & Scott’s marginalization over ring size drops the 99.98 % claim
+      to ~87 % (~1σ); López et al.’s purpose-built detector recovers synthetic
+      signals yet finds no significant population; Bodnia et al.’s HawkingNet
+      and spot-cleaned search likewise yield nulls. Co-location across Planck
+      and WMAP is expected for any real sky feature. Strongest opposing
+      consideration is the cross-instrument positional match of the strongest
+      spots, which does not restore statistical significance.
+    confidence: high
+  - claimId: CCC-C001
+    verdict: established
+    reasoning: Every independent reanalysis explicitly reproduces the ring
+      structures and compact spots when the published search is applied (Wehus &
+      Eriksen, Moss/Scott/Zibin, DeAbreu, Jow & Scott, Bodnia). The features are
+      computational outputs of the procedure on the real maps. Strongest
+      opposing consideration is none; existence is uncontested.
+    confidence: high
+  - claimId: CCC-C003
+    verdict: established
+    reasoning: Gurzadyan & Penrose themselves state that critics simulate full ΛCDM
+      spectra while they use pure Gaussian plus noise (CCC-E005); every critical
+      abstract confirms the same divergence and shows that the features become
+      typical under the former. Strongest opposing consideration is the
+      proponents’ theoretical claim that most of the CMB is non-random, which
+      does not alter the empirical ensemble comparison.
+    confidence: high
+  - claimId: CCC-C011
+    verdict: established
+    reasoning: The study table (CCC-E023) and the sequence of papers document that
+      every significance, positive or negative, used statistics, size windows,
+      masks and thresholds chosen after data inspection; no blind or
+      preregistered protocol appears. Strongest opposing consideration is the
+      2025 mass–temperature fragment, which post-dates all searches and has not
+      yet been used.
+    confidence: high
+  - claimId: CCC-C503
+    verdict: weakly_supported
+    reasoning: Only the proponent paper reports the sharp drop with ellipticity and
+      the 15–20° radius cut-off via the sky-twist procedure; no independent
+      group has repeated the test under artifact screening or an
+      ellipse-specific null. Strongest opposing consideration is that
+      a-posteriori construction of the test statistic (CCC-C011) and possible
+      few-pixel interactions remain unquantified.
+    confidence: low
+  - claimId: CCC-C504
+    verdict: mixed
+    reasoning: An et al. 2020 report the 83 %-in-3 % concentration; Bielewicz et al.
+      independently note regional clustering of low-variance rings and attribute
+      it to large-angular-scale features rather than discrete sources. The
+      numerical claim is unrebutted but the physical reading is contested.
+      Strongest opposing consideration is that low-ℓ conditioning may generate
+      comparable concentration (untested directly).
+    confidence: moderate
+  - claimId: CCC-C501
+    verdict: weakly_supported
+    reasoning: The 99.7 % figure is reported by a proponent-adjacent group using
+      maps of the same harmonic content; the statistic and threshold were chosen
+      post hoc and the group later co-authored the Hawking-point paper.
+      Strongest opposing consideration is the absence of an independent
+      replication under a frozen protocol.
+    confidence: low
+  - claimId: CCC-C509
+    verdict: established
+    reasoning: Jow & Scott measure mean nearest-neighbour separations of the top 30
+      Hawking points at both claimed scales and find them within 1σ of the
+      Gaussian expectation (0.20 ± 0.03 rad). Strongest opposing consideration
+      is the modest simulation count (100) and restriction to the top 30 points.
+    confidence: moderate
+  - claimId: CCC-C523
+    verdict: well_supported
+    reasoning: Bielewicz et al. show that replacing ℓ ≤ 7 multipoles in the
+      simulations with the observed values removes the large-radius variance
+      deficit, identifying it as a manifestation of the known low-order
+      anomalies. Strongest opposing consideration is that the low-ℓ anomalies
+      themselves lack a settled explanation.
+    confidence: moderate
+  - claimId: CCC-C524
+    verdict: well_supported
+    reasoning: The same analysis finds that low-variance rings cluster in a few
+      large sky regions, which the authors interpret as the signature of
+      large-angular-scale features rather than randomly placed sources.
+      Strongest opposing consideration is the later proponent reading of the
+      same clustering as previous-aeon superclusters.
+    confidence: moderate
+  - claimId: CCC-C005
+    verdict: established
+    reasoning: Penrose’s own 2018 text states that mass fade-out is required for the
+      strict conformal matching and calls it “an admittedly unconventional
+      hypothesis”; Tod lists it among open problems. Strongest opposing
+      consideration is the de-Sitter-group remark that mass is not a Casimir
+      when Λ > 0, which remains undeveloped into a mechanism.
+    confidence: high
+  - claimId: CCC-C526
+    verdict: established
+    reasoning: Penrose explicitly writes that CCC must side with information
+      (phase-space volume) destruction at the singularity and acknowledges the
+      contradiction with quantum unitarity; Eckstein’s paraphrase of Cycles of
+      Time confirms the same requirement. Strongest opposing consideration is
+      Penrose’s appeal to gravitationally induced state reduction, which is
+      itself non-standard.
+    confidence: high
+  - claimId: CCC-C006
+    verdict: contradicted
+    reasoning: Eckstein shows that information loss understood as pure-to-mixed
+      evolution raises von Neumann entropy, opposite to the needed reset;
+      Bengtsson (sympathetic) finds no known process that lowers entropy in
+      evaporation; Penrose’s own statement is an assertion without a calculated
+      map. Strongest opposing consideration is Eckstein’s unitary variant that
+      reaches a low-entropy start by a different route, but that route is not
+      the claim as worded.
+    confidence: moderate
+  - claimId: CCC-C007
+    verdict: provisionally_supported
+    reasoning: Penrose 2018 states the erebon proposal in full (Planck mass,
+      gravitational-only, lifetime ~10^11 yr, possible LIGO signals); the claim
+      is a correct description of the theory’s content. Strongest opposing
+      consideration is the complete absence of a computed spectrum, rate or
+      confirmed detection, leaving the prediction untested.
+    confidence: moderate
+  - claimId: CCC-C008
+    verdict: established
+    reasoning: Penrose 2018 states outright “there is no inflation in CCC” and
+      attributes the near scale-invariance to erebon decay in the previous aeon;
+      the claim accurately reports the theory. Strongest opposing consideration
+      is that no quantitative derivation of the observed spectrum from erebon
+      decay has been supplied (Tod lists it as open).
+    confidence: high
+  - claimId: CCC-C505
+    verdict: contradicted
+    reasoning: The empirical premise (Creswell residual correlations at the event
+      lag) is removed once a maximum-likelihood waveform is subtracted (Nielsen
+      et al.); Allen’s calculation places both direct and memory-effect
+      backgrounds tens of orders below LIGO sensitivity; no erebon-specific
+      search has been published. Strongest opposing consideration is Ulhoa et
+      al.’s later cross-correlation peaks, which the authors themselves show are
+      non-robust under whitening and do not mention erebons.
+    confidence: moderate
+  - claimId: CCC-C519
+    verdict: established
+    reasoning: Allen 2020 derives Ω_GW(25 Hz) < 2 × 10^{-103} for Planck-mass
+      particles decaying to two gravitons with lifetime longer than the Hubble
+      time, ~95 orders below the LIGO O1+O2 limit. Strongest opposing
+      consideration is that the calculation assumes a homogeneous cosmological
+      population and a two-body massless decay; galactic concentrations or
+      different channels are not modelled.
+    confidence: high

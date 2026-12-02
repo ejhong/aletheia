@@ -536,17 +536,36 @@
     that information loss as Penrose describes it "leads to the increase
     of global entropy," which "undermines the idea of 'entropy
     renormalisation' needed to match the degrees of freedom on the
-    crossover hypersurface between the aeons," and proposes a unitary
-    variant of CCC in which quantum information is globally preserved.
+    crossover hypersurface between the aeons." Its §3 states the result:
+    "The punch line is that the information loss, understood as an
+    evolution of a pure state into a statistical mixture, induces the
+    growth of the von Neumann entropy," which "is in direct opposition to
+    Penrose's assertion that information loss induces an effective
+    decrease of global entropy." Its summary meets the objection that
+    Penrose uses a different notion of entropy: "the notion of entropy
+    adopted by Penrose is inherently classical and does not take into
+    account the quantum nature of phenomena. When analysed at the quantum
+    level, the information loss would induce an increase of entropy." A
+    new theory of collapse might bring new notions of entropy, but "the
+    latter would have to be consistent with the quantum notions when the
+    mass of the system is small."
   editorInference: >-
     A direct published attack on the entropy accounting (CCC-C006), from
     an author engaged enough to repair rather than dismiss the framework.
-    If the argument holds, CCC's answer to its own motivating question —
-    why each aeon starts with low entropy — fails in its original form,
-    independent of anything in the CMB.
-  exactLocator: "Gen. Rel. Grav. 55(2): 26, abstract and §§3–4"
+    It argues that the route Penrose takes, destroying information in
+    evaporating black holes, raises entropy rather than lowering it, and
+    it answers in advance the defence that Penrose's entropy is the
+    classical phase-space kind: whatever new notion a collapse theory
+    brings must agree with the quantum one for small systems, and in the
+    quantum one information loss always raises entropy. If the argument
+    holds, CCC's answer to its own motivating question (why each aeon
+    starts with low entropy) fails in its original form, independent of
+    anything in the CMB.
+  exactLocator: "Gen. Rel. Grav. 55(2): 26 (HTML article, no page numbers): Abstract; §1 Introduction; §3 Quantum information and entropy, the two paragraphs after the entropy of the Hawking radiation; §5 Summary, third and fourth paragraphs"
   limitations:
     - "One analysis in a live quantum-gravity controversy; Penrose's information-loss position has its own defenders."
+    - "The argument is qualitative and uses finite-dimensional Hilbert spaces for simplicity, as the paper says; it does not model the conformal rescaling at the crossover itself."
+    - "No reply from Penrose or his collaborators has been found (OpenAlex citing works, checked 2026-12-02), so the argument is unanswered rather than tested in exchange."
     - "The proposed unitary variant preserves CCC's observational program, so this record bears on the mechanism, not the sky claims."
   reviewState: ai_extracted
   origin:
@@ -1347,3 +1366,180 @@
     extractedBy: claude-fable-5-1
     runId: 2026-09-10-verify-ccc-192550
     date: 2026-09-10
+
+# ── The entropy accounting, read in the theory's own words (2026-12-02) ──────
+
+- id: CCC-E078
+  title: "Penrose 2017: CCC must side with information loss, against quantum unitarity"
+  claimIds: [CCC-C526]
+  sourceId: SRC-PENROSE-2017-ARXIV
+  direction: supports
+  strength: strong
+  sourceStatement: >-
+    In a remark on the Second Law, Penrose writes that "in CCC, one must
+    side with those who believe that information—or, more to the point,
+    phase-space volume—must be destroyed by being obliterated at the
+    hole-s singularity. As has often pointed out, this is in contradiction
+    with quantum unitarity," and gives the view taken: "since unitarity is
+    already violated in quantum measurement, then it is not a universal
+    truth."
+  editorInference: >-
+    The theory's author states the requirement and the cost in one
+    passage, as he does for mass fade-out (CCC-E015): CCC's entropy
+    accounting needs evaporating black holes to destroy phase-space
+    volume, and that conflicts with unitarity. The justification offered
+    is that state reduction already breaks unitarity and is itself a
+    gravitational effect, a position tied to Penrose's own collapse
+    proposal rather than to accepted physics.
+  exactLocator: "arXiv:1707.04169v1 PDF, p. 5, §3, last paragraph before §4 'The equations of CCC'"
+  limitations:
+    - "An unrefereed note; the fuller statements (Cycles of Time, ch. 3; Found. Phys. 44, 2014) were not read for this record."
+    - "Establishes what the theory requires, not whether nature obliges."
+  reviewState: ai_extracted
+  origin:
+    ref: "Operator session 2026-12-02 (arXiv full text read)"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-02-session-site-044043
+    date: 2026-12-02
+
+- id: CCC-E079
+  title: "Penrose 2017: the Second Law answer is asserted, not derived"
+  claimIds: [CCC-C006]
+  sourceId: SRC-PENROSE-2017-ARXIV
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    Penrose adds a remark on the Second Law, "as one might consider this
+    problematic in a cyclic model." CCC's response is that "by far
+    the major contribution to the entropy in the universe is in
+    supermassive black holes," which will vastly increase, but "ultimately,
+    by Hawking radiation, all will disappear via Hawking evaporation." The
+    information, or phase-space volume, is destroyed at the singularity,
+    and "the viewpoint will be taken here that in quantum measurement as
+    well as with black-hole evaporation, quantum state reduction is a
+    gravitational effect."
+  editorInference: >-
+    This is the positive case for CCC-C006 in its author's words, and the
+    only one the ledger holds from his own text. It names the mechanism
+    (black holes hold almost all the entropy; their evaporation destroys
+    phase-space volume) but gives no calculation of the reset and no
+    argument that destroying phase-space volume lowers entropy rather than
+    raising it. That step is the one Eckstein disputes (CCC-E017). It is
+    graded weak because it is an assertion by the theory's author, not an
+    analysis.
+  exactLocator: "arXiv:1707.04169v1 PDF, p. 5, §3, last paragraph before §4 'The equations of CCC'"
+  limitations:
+    - "Same passage as CCC-E078; the two records bear on different claims and do not count twice for either."
+    - "A short remark in an unrefereed note; the book-length treatment (Cycles of Time, ch. 3.4) is not held in full text."
+  reviewState: ai_extracted
+  origin:
+    ref: "Operator session 2026-12-02 (arXiv full text read)"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-02-session-site-044043
+    date: 2026-12-02
+
+- id: CCC-E080
+  title: "Eckstein 2023: a unitary CCC reaches a low-entropy start without information loss"
+  claimIds: [CCC-C006]
+  sourceId: SRC-ECKSTEIN-2023
+  direction: qualifies
+  strength: weak
+  sourceStatement: >-
+    On two hypotheses (that gravitational clumping activates quantum
+    gravitational degrees of freedom, and that all quantum information in
+    a black hole is eventually transferred to the Hawking radiation), "one
+    can construct a global unitary evolution of the universe's state and
+    continue it smoothly through the crossover hypersurface. The quantum
+    information in the universe is globally preserved, though it flows
+    between the matter and gravitational sectors during the cosmic
+    evolution." The entropy of the gravitational sector rises with
+    clumping, peaks at the black holes' Bekenstein–Hawking entropy, and
+    falls back to zero as the black holes evaporate, so that it
+    "essentially follows the Page curve." The author adds that unitary
+    evaporation of this kind "must involve some new type of nonlocality,
+    which goes beyond the standard quantum theory."
+  editorInference: >-
+    Qualifies CCC-C006 rather than supporting it. CCC's aim, a
+    low-entropy start to each aeon, may be reachable by a different route
+    from the one the claim names: preserving information instead of
+    destroying it. If so, the entropy problem is not fatal to a cyclic
+    conformal cosmology, but the claim as worded (information loss
+    legitimately resets the entropy) is not what this paper shows.
+  exactLocator: "Gen. Rel. Grav. 55(2): 26 (HTML article, no page numbers): §4 hypotheses H1 and H2; §4.1 Unitary conformal cyclic cosmology, closing paragraphs; §4.3, last paragraph"
+  limitations:
+    - "A scenario, not a derivation: H1 is the author's extension of his own earlier work, H2 is Page's hypothesis, and the transfer of information onto the next aeon's matter is described as conceivable, not shown."
+    - "The author concedes the scheme needs nonlocality beyond standard quantum theory."
+  reviewState: ai_extracted
+  origin:
+    ref: "Operator session 2026-12-02 (full text read from the Wayback capture of the publisher's page)"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-02-session-site-044043
+    date: 2026-12-02
+
+- id: CCC-E081
+  title: "Bengtsson 2025: a sympathetic author finds no known process that lowers entropy in evaporation"
+  claimIds: [CCC-C006]
+  sourceId: SRC-BENGTSSON-2025
+  direction: undermines
+  strength: weak
+  sourceStatement: >-
+    On Penrose's requirement that information be destroyed for a smooth
+    transition from a high-entropy aeon to a low-entropy one: "If one holds
+    this point of view, it seems that one needs to come up with some
+    physical process that actually can decrease entropy during black hole
+    evaporation. As far as I know of, no such processes are known to exist
+    among conventional accepted dynamical theories." In §5 (p. 12) the
+    author writes that CCC seems to require a non-conventional stance on
+    the black-hole information paradox, and chooses to side with Penrose
+    that information is lost.
+  editorInference: >-
+    An author who assumes CCC is viable and sides with Penrose on
+    information loss still states that the entropy decrease the theory
+    needs has no known physical process behind it. This is the same gap
+    CCC-E017 argues from quantum information, stated independently and
+    from the sympathetic side. It is an admission of a gap, not a proof
+    that the gap cannot be filled.
+  exactLocator: "arXiv:2507.06634v1 PDF, p. 3, §2 The proposal in outline (the stance on information loss is restated in §5, Conformal cyclic cosmology and entropy, on the PDF's twelfth page)"
+  limitations:
+    - "An unrefereed, qualitative proposal; the statement is the author's survey of the field ('as far as I know'), not a search or a theorem."
+    - "The author's own proposal (higher-spin fields as the missing process) is untested and is not evaluated here."
+  reviewState: ai_extracted
+  origin:
+    ref: "Operator session 2026-12-02 (arXiv full text read; found through OpenAlex's citations of Eckstein 2023)"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-02-session-site-044043
+    date: 2026-12-02
+
+- id: CCC-E082
+  title: "Eckstein 2023 on Cycles of Time: the reset as a drop in the phase space's dimension"
+  claimIds: [CCC-C526]
+  sourceId: SRC-ECKSTEIN-2023
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Eckstein's account of Penrose's argument (citing Cycles of Time,
+    ch. 3.4): the loss of degrees of freedom Penrose posits "would induce
+    a dimension drop in the global phase space of the universe. This
+    would inflict a 'renormalisation of entropy' to a much smaller value,
+    i.e. a subtraction of a large constant value, which would facilitate
+    the matching of active degrees of freedom on the crossover
+    hypersurface." And: "Penrose emphasises that such a phenomenon should
+    not be interpreted as a violation of the Second Law of thermodynamics,
+    because it has a global effect on the phase space and not on the
+    specific phase trajectory followed by our universe."
+  editorInference: >-
+    A critic's summary of the book's argument, recorded because the book
+    itself is not held in full text. It agrees with Penrose's own remark
+    (CCC-E078) that the theory requires information, or phase-space
+    volume, to be destroyed, and adds how Penrose says the Second Law
+    survives: the whole phase space shrinks, so entropy is renormalised by
+    subtracting a constant rather than falling along any trajectory.
+  exactLocator: "Gen. Rel. Grav. 55(2): 26 (HTML article, no page numbers): §2 Thermodynamic entropy and information in CCC, paragraph beginning 'These considerations provide a justification'"
+  limitations:
+    - "Secondhand: a critic's paraphrase of Cycles of Time, not Penrose's text."
+  reviewState: ai_extracted
+  origin:
+    ref: "Operator session 2026-12-02 (full text read from the Wayback capture of the publisher's page)"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-02-session-site-044043
+    date: 2026-12-02

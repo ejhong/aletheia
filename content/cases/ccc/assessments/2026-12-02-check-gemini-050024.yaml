@@ -1,0 +1,261 @@
+# Cross-model check run — an independent judge (Gemini 3.8 Flash (Google)), blind to all
+# prior assessments and to the editions (aletheia check, check-v2; run 2026-12-02-check-ccc-050024).
+# role: check — never displayed as the case narrative; feeds the concurrence panel.
+# basis.ledgerHash is the ledger it judged. Append-only; NOT human reviewed.
+runId: 2026-12-02-check-gemini-050024
+producedBy: 2026-12-02-check-ccc-050024
+model: Gemini 3.8 Flash (Google) — independent check run via gemini-3.8-flash
+date: 2026-12-02
+promptVersion: check-v2
+humanReviewed: false
+role: check
+basis:
+  ledgerHash: 78ef33e1c2cbac08c413b0aca6d0041383f151c2446957f6b023efb54caecf09
+caseAssessment:
+  verdict: contradicted
+  components: []
+  loadBearing:
+    - CCC-C009
+    - CCC-C010
+    - CCC-C002
+    - CCC-C004
+  weakestLinks:
+    - CCC-C002
+    - CCC-C004
+    - CCC-C006
+  synthesis: >-
+    Conformal Cyclic Cosmology (CCC) presents a bold and mathematically elegant
+    framework designed to resolve the initial singularity and the Second Law's
+    arrow of time without cosmic inflation. Uniquely, it offers prospective
+    observational signatures in existing cosmic microwave background (CMB)
+    datasets: concentric low-variance circles from pre-aeon supermassive black
+    hole encounters and localized Hawking points from evaporating black holes.
+    Proponents have repeatedly claimed statistically extreme detections of these
+    phenomena, quoting significances up to 6σ for concentric ring families and
+    99.98% for Hawking points co-located across WMAP and Planck observations.
+
+    However, the evidentiary ledger demonstrates that these observational claims
+    collapse under rigorous scrutiny. The dispute is fundamentally
+    methodological rather than observational. Both camps agree that the specific
+    circular and localized temperature variations exist in the WMAP and Planck
+    sky maps. The conflict centers on the null hypothesis against which
+    significance is assessed. Gurzadyan and Penrose evaluated circle abundance
+    against an idealized, unstructured white-noise sky, where any spatial
+    clustering appears anomalous. When five independent groups evaluated the
+    exact same algorithms against skies simulated from the standard ΛCDM angular
+    power spectrum, the reported ring structures were shown to be typical,
+    expected features of Gaussian CMB fluctuations. For Hawking points,
+    marginalizing over the search parameter space drops the headline 99.98%
+    confidence to a statistically unremarkable 87% (~1σ). Furthermore,
+    high-resolution analyses reveal that few-pixel artifacts artificially induce
+    the appearance of concentric low-variance rings under the proponents' search
+    filter, and neural network searches explicitly rule out the claimed Hawking
+    point parameter space.
+
+    On the theoretical side, CCC incurs steep physical debts that remain unpaid:
+    an unevidenced mass fade-out mechanism and an entropy reset via black hole
+    information loss that quantum information theory shows increases rather than
+    decreases von Neumann entropy. While proponents point to genuine,
+    unexplained large-scale anomalies in the CMB, standard inflationary ΛCDM
+    combined with search-induced selection effects fully accounts for every
+    claimed observational signature. The single evidence record whose removal
+    would most alter this assessment is Bodnia et al. 2024 (CCC-E012); however,
+    even without it, the case verdict robustly survives on the prior independent
+    reanalyses of Wehus & Eriksen, Moss et al., Hajian, DeAbreu et al., and Jow
+    & Scott.
+  steelman: The sharp drop in concentric ring prevalence under slight ellipticity
+    (the sky-twist test) and the extreme angular clustering of ring centers (83%
+    of concentric triples in 3% of the sky) remain unrebutted by independent
+    simulations using an identical geometrical metric.
+claimAssessments:
+  - claimId: CCC-C009
+    verdict: contradicted
+    reasoning: Multiple independent reanalyses across WMAP and Planck data
+      demonstrate that concentric low-variance circles and Hawking points occur
+      at frequencies entirely consistent with standard Gaussian ΛCDM skies.
+      Machine learning searches and artifact screenings further show that
+      few-pixel spots generate spurious ring detections under the proponents'
+      criteria. The strongest opposing consideration is the precise
+      cross-instrument co-location of the five most prominent Hawking points in
+      both WMAP and Planck maps.
+    confidence: high
+  - claimId: CCC-C010
+    verdict: well_supported
+    reasoning: Every reported CCC observational signature has been reproduced in
+      standard ΛCDM simulations once realistic cosmological power spectra and
+      proper look-elsewhere corrections are applied. Independent investigations
+      establish that post-hoc ring-size selection inflated Hawking point
+      significance and that few-pixel temperature spikes induce concentric
+      low-variance artifacts. The strongest counterargument is that standard
+      ΛCDM does not naturally predict the extreme regional clustering of ring
+      centers reported by An et al. (2020).
+    confidence: high
+  - claimId: CCC-C002
+    verdict: contradicted
+    reasoning: Independent reanalyses by Wehus & Eriksen, Moss et al., Hajian,
+      Bielewicz et al., and DeAbreu et al. conclusively establish that
+      concentric low-variance circles appear with normal frequency in standard
+      ΛCDM simulations. The original 6σ significance was an artifact of
+      comparing the data against a featureless white-noise null sky rather than
+      the structured CMB power spectrum. Proponents counter that the sky-twist
+      test shows an anomalous preference for circularity over ellipticity, but
+      this finding was formulated post hoc.
+    confidence: high
+  - claimId: CCC-C004
+    verdict: contradicted
+    reasoning: Jow & Scott demonstrated that marginalizing over the search ring
+      radii reduces the statistical significance of the claimed Hawking points
+      from 99.98% to roughly 87% (~1σ). Subsequent searches using dedicated
+      detection algorithms and convolutional neural networks failed to find
+      statistically significant populations and ruled out the claimed
+      temperature-amplitude parameter space. The primary opposing consideration
+      is that the five strongest spots appear at identical sky locations in both
+      WMAP and Planck data.
+    confidence: high
+  - claimId: CCC-C001
+    verdict: established
+    reasoning: Multiple independent groups successfully executed the published
+      search algorithms and verified that identical annular regions of low
+      temperature variance exist in WMAP and Planck data. The existence of these
+      numerical patterns on the maps is entirely undisputed across the
+      literature. The disagreement concerns exclusively their statistical
+      significance and cosmological interpretation.
+    confidence: high
+  - claimId: CCC-C003
+    verdict: established
+    reasoning: Both proponents and critics explicitly document that Gurzadyan and
+      Penrose calculated significance against a pure Gaussian white-noise
+      ensemble, whereas all independent reanalyses simulated skies using the
+      full ΛCDM angular power spectrum. Gurzadyan & Penrose (2010b) explicitly
+      acknowledge this exact division in their published response. The
+      methodological divergence is a verified matter of public record.
+    confidence: high
+  - claimId: CCC-C011
+    verdict: established
+    reasoning: A comprehensive synthesis of all twelve published searches between
+      2010 and 2024 confirms that neither proponents nor critics operated under
+      a preregistered or blind protocol. In every instance, test statistics,
+      angular scales, and filtering thresholds were selected after examining the
+      dataset. Proponents argue that post-hoc exploration was necessary to
+      discover the true physical signatures of an evolving theoretical
+      framework.
+    confidence: high
+  - claimId: CCC-C503
+    verdict: established
+    reasoning: This claim accurately reports the specific published findings of
+      Gurzadyan & Penrose (2013), who documented a sharp drop in ring counts
+      when searching for ellipses and noted a cut-off at radii above 15–20
+      degrees. While critics note that this test was introduced post hoc and has
+      not been independently confirmed under rigorous masking, the historical
+      fact that Gurzadyan and Penrose reported this observation is verified.
+    confidence: high
+  - claimId: CCC-C504
+    verdict: established
+    reasoning: The claim accurately describes the published observational result of
+      An, Meissner, Nurowski & Penrose (2020), who reported that 83% of 1134
+      concentric triple centers lie within three sky patches covering roughly 3%
+      of the surveyed area. Although critics attribute this spatial
+      concentration to known large-scale CMB multipole structures, the fact that
+      the authors reported this specific measurement is undisputed.
+    confidence: high
+  - claimId: CCC-C501
+    verdict: established
+    reasoning: This statement correctly reports the published finding of Meissner,
+      Nurowski and Ruszczycki (2013), who claimed a 99.7% confidence detection
+      of ring structures relative to artificial maps of identical harmonic
+      content. While critics highlight the close collaboration between these
+      authors and Penrose, the record accurately reflects what was published in
+      the primary literature.
+    confidence: high
+  - claimId: CCC-C509
+    verdict: established
+    reasoning: Jow & Scott (2020) directly measured the mean nearest-neighbour
+      separation of the top 30 Hawking points in the Planck 2018 SMICA map and
+      found it consistent within 1σ of the Gaussian expectation (0.20 ± 0.03
+      rad). The primary limitation is that the calculation evaluated only 100
+      simulations, but the published measurement itself stands unrebutted.
+    confidence: high
+  - claimId: CCC-C523
+    verdict: well_supported
+    reasoning: Bielewicz, Wandelt, and Banday (2013) demonstrated that replacing
+      multipoles up to ℓ = 7 in ΛCDM simulations with the observed WMAP values
+      completely eliminates the apparent deficit of variance in large-radius
+      rings. The main opposing consideration is that the low-order multipole
+      anomalies in the CMB remain theoretically unexplained within standard
+      cosmology, meaning the underlying cause of the multipole configuration
+      itself is open.
+    confidence: moderate
+  - claimId: CCC-C524
+    verdict: well_supported
+    reasoning: Bielewicz et al. (2013) demonstrated that the clustering of
+      low-variance ring centers is driven by large angular scale temperature
+      patterns rather than isolated local physical events. Proponents argue
+      instead that this clustering reflects genuine physical superclusters of
+      black holes from the prior aeon. However, the alignment with low-order
+      multipoles provides a sufficient, conventional explanation that requires
+      no pre-Big-Bang physics.
+    confidence: moderate
+  - claimId: CCC-C005
+    verdict: established
+    reasoning: Penrose (2018) explicitly acknowledges that CCC requires all rest
+      mass to vanish asymptotically in the remote future and characterizes this
+      necessity as an "admittedly unconventional hypothesis." Furthermore,
+      theoretical relativists like Tod (2022) confirm that implementing mass
+      fade-out remains an unsolved problem lacking any accepted mechanism in
+      modern particle physics.
+    confidence: high
+  - claimId: CCC-C526
+    verdict: established
+    reasoning: Penrose (2017) explicitly writes that CCC must side with the
+      destruction of phase-space volume and information in black hole
+      singularities, conceding that this stance directly contradicts quantum
+      unitarity. This requirement is also corroborated in independent analyses
+      of Penrose's Cycles of Time by Eckstein (2023). The claim is an accurate
+      description of the theory's structural commitments.
+    confidence: high
+  - claimId: CCC-C006
+    verdict: contradicted
+    reasoning: Theoretical analyses by Eckstein (2023) and Bengtsson (2025)
+      demonstrate that destroying quantum information or mapping pure states
+      into mixed states increases von Neumann entropy rather than resetting it.
+      Penrose's assertion that information destruction lowers global entropy
+      relies on a classical phase-space concept that fails in quantum mechanics.
+      While Eckstein sketches an alternative unitary formulation, CCC's original
+      entropy mechanism is not self-consistent.
+    confidence: moderate
+  - claimId: CCC-C007
+    verdict: established
+    reasoning: The claim accurately describes the theoretical predictions advanced
+      by Penrose (2017, 2018), including the creation of Planck-mass erebons at
+      the crossover, their gravitational-only interactions, and their potential
+      detection via gravitational waves. While calculations by Allen (2020)
+      prove that detecting these decays with instruments like LIGO is physically
+      unviable, the claim correctly characterizes Penrose's hypothesis.
+    confidence: high
+  - claimId: CCC-C008
+    verdict: established
+    reasoning: Penrose (2018) explicitly affirms that "there is no inflation in
+      CCC," attributing the near scale-invariance of CMB temperature
+      perturbations instead to erebon decay during the prior aeon's exponential
+      expansion. While CCC has yet to produce a rigorous, quantitative
+      derivation of the perturbation spectrum matching Planck's precision
+      measurements, the claim accurately describes CCC's theoretical
+      architecture.
+    confidence: high
+  - claimId: CCC-C505
+    verdict: established
+    reasoning: Penrose (2017, arXiv:1707.04169) explicitly hypothesized that
+      reported correlations in LIGO detector noise might represent impulsive
+      gravitational signals from decaying erebons. Although subsequent analyses
+      by Nielsen et al. (2019) resolved the noise correlation as an artifact of
+      template subtraction and Allen (2020) showed signals would be
+      undetectable, the claim accurately records Penrose's proposal.
+    confidence: high
+  - claimId: CCC-C519
+    verdict: established
+    reasoning: Allen (2020) calculated that the direct gravitational-wave background
+      from Planck-mass particles decaying to two gravitons yields Ω_GW(25 Hz) <
+      2 × 10⁻¹⁰³, which is approximately 95 orders of magnitude below the LIGO
+      O1+O2 observational limit. This mathematical and physical bound is
+      directly derived and verified in the published literature.
+    confidence: high

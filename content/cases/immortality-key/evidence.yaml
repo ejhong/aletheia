@@ -854,7 +854,7 @@
   reviewState: ai_extracted
   origin:
     ref: split of TIK-E033 (report 2026-09-16-report-immortality-key-024154)
-    extractedBy: claude-opus-5
+    extractedBy: claude-opus-5-5
     runId: 2026-09-16-verify-immortality-key-033510
     date: 2026-09-16
   readerActs:
@@ -928,3 +928,188 @@
       runId: 2026-09-16-verify-immortality-key-033510
       date: 2026-09-16
       reason: The Pindar/Cicero quote merely reports that ancient authors linked initiation with knowledge of death, afterlife, and happiness — a description of the experiential/religious meaning attributed to initiation. It says nothing about whether such transformative experiences could or could not be produced without a pharmacological agent, so it does not support (or undermine) the specific claim that a drug was necessary; it is at most background context on the nature of the reported experience.
+
+# ── The three claims the blind panel split on, given evidence of their own ──
+# TIK-C029, TIK-C033 and TIK-C034 were each held on a source passage with no
+# evidence record behind it; the 2026-09-30 panel split on all three, two
+# seats grading them unresolved for exactly that reason. The records below
+# read the passages, and read the references the passages stand on.
+
+- id: TIK-E042
+  title: "The published paper's own spectra: ergometrine and its epimer survive the run that destroys the peptide alkaloids"
+  claimIds:
+    - TIK-C029
+  sourceId: SRC-ANTONOPOULOS-2026
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Of the sample prepared at 5% w/v ergot in initial pH 12.5 lye refluxed
+    for 120 minutes, the paper reports that the signals for the five
+    peptide ergot alkaloids and their C-8 epimers were absent: "This
+    suggests their complete degradation and hydrolyzation to LSA and
+    iso-LSA, while the signals corresponding to ergometrine (Em) and
+    ergometrinine (Emn) were observed". In the control and in every other
+    test sample, all six predominant ergot alkaloids were detected.
+  editorInference: >-
+    The claim now rests on the published paper's own result rather than on
+    an unquoted allusion, which is what three blind seats asked for. What
+    it settles is narrow: the "detoxified" preparation is not a clean
+    lysergamide solution but a mixture that still carries the alkaloid
+    ergometrine, whose pharmacology the paper does not evaluate. Whether
+    the residue matters at a drinkable dose is unaddressed here and
+    remains open.
+  exactLocator: "Results, 'Qualitative analysis of EAs hydrolysis in putative kykeon preparations', the paragraph describing Fig. 6; HTML full text, unpaginated"
+  limitations:
+    - "Qualitative identification by retention time and mass spectrum against reference standards; the paper quantifies only LSA and iso-LSA, so the amount of residual ergometrine is not reported."
+    - "A single laboratory's unreplicated run, by the hypothesis's own research network (see the source's reliability notes)."
+    - "The source draws no pharmacological conclusion from the residue; any such reading is the reader's inference, not the paper's finding."
+  reviewState: ai_extracted
+  origin:
+    ref: "panel split on TIK-C029 at the 2026-09-30 check: no evidence record carried the claim"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-03-session-site-091105
+    date: "2026-12-03"
+
+- id: TIK-E043
+  title: "Where the one-gram estimate comes from: the paper's stated 0.5 mg threshold and its kilogram-scale corollary"
+  claimIds:
+    - TIK-C033
+  sourceId: SRC-ANTONOPOULOS-2026
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    In its discussion of how much ergot the sanctuary would have needed,
+    the paper states that the "minimum effective dose of pure LSA is
+    approximately 0.5 mg", citing its reference 43, and that "up to two
+    thousand participants could have attended the Eleusinian initiations
+    simultaneously". From these it concludes that "the priestesses of the
+    temple would likely have required few kilograms of sclerotia, along
+    with twenty times that amount in freshly prepared lye solution".
+  editorInference: >-
+    This is the passage the one-gram-per-initiate step is read off: a few
+    kilograms for up to two thousand initiates is about a gram each, and
+    at the measured 0.54 mg of LSA per gram (TIK-E008) a gram clears the
+    stated threshold. The arithmetic is the paper's and it is consistent.
+    What the record does not establish is the threshold itself, which the
+    paper takes from a single reference rather than from its own work.
+  exactLocator: "Discussion, the paragraph on the quantities of ergot required; HTML full text, unpaginated"
+  limitations:
+    - "The threshold is cited, not measured here; its provenance is the separate record TIK-E044."
+    - "The 'two thousand participants' figure is cited to the paper's reference 3 and is not examined in this ledger."
+    - "A feasibility estimate about antiquity, not an observation of anything served at Eleusis."
+  reviewState: ai_extracted
+  origin:
+    ref: "panel split on TIK-C033 at the 2026-09-30 check: graded on an unchecked threshold"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-03-session-site-091105
+    date: "2026-12-03"
+
+- id: TIK-E044
+  title: "The 0.5 mg threshold traced to its origin: Hofmann 1963, and the effect he described there"
+  claimIds:
+    - TIK-C033
+  sourceId: SRC-HOFMANN-1963
+  direction: qualifies
+  strength: moderate
+  sourceStatement: >-
+    Reference 43 of the 2026 paper is Hofmann's 1963 chemical study of the
+    Mexican morning-glory sacraments. Reporting the earlier testing of
+    lysergic acid amide at Sandoz, Hofmann writes that the investigators
+    had, in experiments on themselves, "ascertained a psychotomimetic
+    activity with a marked narcotic component with dosages of 0.5 to 1
+    mg". He adds that a later systematic investigation by H. Solms
+    confirmed this action, describing it as one that "induces
+    indifference, a decrease in psychomotor activity, the feeling of
+    sinking into nothingness and a desire to sleep".
+  editorInference: >-
+    The number that makes a gram of ergot "enough" has a definite
+    pedigree, and reading it changes what it licenses. It is an
+    unblinded, uncontrolled mid-century self-report, and the effect it
+    marks the threshold of is sedative and dysphoric in its own
+    description — indifference, torpor, sleep — not the visionary state
+    the Eleusinian argument needs the drink to produce. So "a gram clears
+    the minimum effective dose" is better read as "a gram clears the dose
+    at which this compound was found to do something" than as "a gram
+    would produce the Mysteries". This is the same gap TIK-E012 records
+    from the modern review literature, now visible at the threshold's
+    source.
+  exactLocator: "Botanical Museum Leaflets 20(6), the section on the pharmacology of the isolated alkaloids; Internet Archive OCR of the BioStor scan, unpaginated"
+  limitations:
+    - "Self-experimentation by the compound's own investigators, without blinding, controls or modern reporting standards; it fixes no modern dose-response relation."
+    - "The OCR text carries hyphenation artefacts and a plainly corrupt date in the adjacent passage; the quoted spans were read against their surrounding text."
+    - "Hofmann is describing pure lysergic acid amide, not a kykeon preparation; the 2026 paper's own drink has never been profiled whole."
+  reviewState: ai_extracted
+  origin:
+    ref: "panel split on TIK-C033 at the 2026-09-30 check: 'the 0.5 mg threshold is cited from literature not checked here'"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-03-session-site-091105
+    date: "2026-12-03"
+
+- id: TIK-E045
+  title: "The same paper's ergot-potency range: a gram is 'enough' only for rich sclerotia"
+  claimIds:
+    - TIK-C033
+  sourceId: SRC-ANTONOPOULOS-2026
+  direction: qualifies
+  strength: moderate
+  sourceStatement: >-
+    Immediately before the dose estimate, the paper states that "the
+    average content of EAs in sclerotia of C. purpurea sensu lato is a few
+    milligrams per gram", and gives as its cited span of values 0.01 to
+    1.3 milligrams per gram at the low end and 2.88 to 7.26 milligrams per
+    gram at the high end (its reference 57).
+  editorInference: >-
+    The paper's own figures put more than two orders of magnitude between
+    poor and rich ergot. The 0.54 mg of LSA per gram measured in the
+    experiment came from one identified field-collected strain, so the
+    one-gram estimate holds for material like that strain and fails by a
+    wide margin for material at the bottom of the range. What ancient
+    Rarian-plain ergot would have yielded is unknown — Hofmann said as
+    much himself (TIK-E010) — so the dose step is conditional on the
+    potency of sclerotia nobody can sample.
+  exactLocator: "Discussion, the paragraph on the quantities of ergot required, sentence preceding the 0.5 mg threshold; HTML full text, unpaginated"
+  limitations:
+    - "The ranges are the paper's citation of its reference 57, not measurements reported in this paper; that reference has not been read here."
+    - "Says nothing about which end of the range Greek field ergot on barley would have occupied."
+  reviewState: ai_extracted
+  origin:
+    ref: "panel split on TIK-C033 at the 2026-09-30 check"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-03-session-site-091105
+    date: "2026-12-03"
+
+- id: TIK-E046
+  title: "The botanical note behind the paspali exclusion: no native European Paspalum, naturalized only from the 19th century"
+  claimIds:
+    - TIK-C034
+  sourceId: SRC-VERLOOVE-2016
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    The reference the 2026 paper cites for the point opens its
+    introduction to the genus in Europe: "In Europe no species of Paspalum
+    are native but several of the weedy species have been naturalized
+    since the 19 th century" (the ordinal's superscript renders as a space
+    in the served text). It names P. dilatatum, P. distichum, P. urvillei
+    and P. vaginatum as the species naturalized in Europe on Clayton's
+    1980 account, and lists further species naturalized only in recent
+    decades.
+  editorInference: >-
+    The exclusion holds on the botany as cited: if the grasses Claviceps
+    paspali parasitizes were not in Europe before the 19th century, the
+    paspali route to a lysergamide drink was not available at Eleusis, and
+    the ergot of the hypothesis has to be C. purpurea on barley or rye.
+    This is a point that cuts for the featured hypothesis by removing a
+    rival, and the source carrying it is a botanical paper with no stake
+    in the Eleusis question.
+  exactLocator: "Willdenowia 46(1): 137-143, Introduction, first paragraph; Wayback capture of the BioOne full text, unpaginated"
+  limitations:
+    - "One framing sentence in a floristic note about a different species, itself citing Clayton (1980); it is not a study of when Paspalum reached Europe."
+    - "Speaks of the genus in Europe as a whole, not of Greece or the Attic plain specifically, and gives no first-record date for any country."
+    - "Absence of the host is evidence about the host, not about Claviceps paspali's own distribution, which the source does not discuss."
+  reviewState: ai_extracted
+  origin:
+    ref: "panel split on TIK-C034 at the 2026-09-30 check: 'held on its source passage alone, which cites a botanical reference not read here'"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-03-session-site-091105
+    date: "2026-12-03"

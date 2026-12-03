@@ -1,0 +1,72 @@
+# Review of #488, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 488
+title: "Cast, Not Carved: Protzen & Nair's Tiwanaku monograph enters the ledger — stone tools reproduce the crisp corners, andesite split by pounding at the site, hewn blocks on the Khapia routes — and the tw"
+url: https://github.com/ejhong/aletheia/pull/488
+outcome: merged
+outcomeAt: 2026-11-26T18:07:57Z
+cases:
+  - geopolymer
+rounds:
+  - commit: f6762484da91200ade388e325d8291f225643d41
+    date: 2026-11-26
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - In edition-2026-11-26-175940, change “A radiocarbon date ... has not appeared” to “was not found in searches through 2026-11-26” and record the search scope; the session log correctly acknowledges that the search cannot prove nonpublication.
+          - For GEO-C923/GEO-E828 and “How Tiwanaku stone was worked,” either split the observed scars and partly divided blocks from the hammerstone diagnosis or consistently attribute the latter to Protzen and Nair. Phrases such as “hollows that pounding leaves” and “plain evidence of carving andesite” currently state the expert interpretation more categorically than the ledger’s unread comparative basis warrants.
+          - "Reconcile governance/reviews/pr-487.yaml: it records a merged outcome although its sole round is a mechanical hold for founder_files with no seats or recorded answer. Harvest the missing resolution or add a documented explanation of how that hold was cleared."
+        summary: The change materially strengthens the Pumapunku branch by adding a major conventional monograph, a relevant stone-tool experiment, field observations of transported and partly worked andesite, and direct evidence links for the two disputed sampling claims. It preserves the central uncertainty and repeatedly distinguishes what the new evidence shows from what it cannot establish about the analysed fragment. A few assertions need tighter qualification, but the resulting ledger and article are substantially better evidenced and fairer to the carving account.
+        cost:
+          inputTokens: 30348
+          outputTokens: 3806
+          usd: 0.197512
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - "content/cases/geopolymer/editions/edition-2026-11-26-175940.yaml: at 2,819 words the article exceeds the ~2,500 word target budget; trim less central exposition (e.g. in the Aswan or ingredients sections) in the next pass as noted in the session log."
+          - "content/cases/geopolymer/research.yaml: continue seeking an accessible copy of Davidovits et al. 2019 in Ceramics International to verify whether any additional sample provenance or refit data exists beyond the open-access technical report."
+          - "content/cases/geopolymer/claims.yaml (GEO-C903): read the full text of Davidovits 2020 regarding the abandoned 'tired stones' and the Inca road to ground the proponents' response to the Khapia route blocks in primary citations."
+        summary: This change introduces Protzen and Nair's 2013 monograph into the megalithic casting case, adding critical conventional archaeological context for Tiwanaku and Pumapunku stonecutting, transport routes, and experimental tool replication. It also resolves a panel split on sampling claims GEO-C913 and GEO-C918 by properly linking them to primary evidence. The resulting article and ledger are significantly more balanced, precise, and well-evidenced while keeping the overarching case verdict calibrated as unresolved.
+        cost:
+          inputTokens: 33527
+          outputTokens: 1022
+          usd: 0.028978
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - Trim edition-2026-11-26-175940 toward ~2,500 words; the Aswan and Ingredients sections are the cheapest cuts and the new Tiwanaku section should stay intact.
+          - Once SRC-DAVIDOVITS-2019-CI (Ceramics International) is readable, re-check GEO-C913 against that account before considering any move from well supported to established.
+          - "GEO-R012 remains only partly answered: keep quarry-face confirmation and dating of the Khapia route blocks as the next concrete field/desk items, since GEO-E826/E827 are undated and the casting model already sets those blocks aside."
+        summary: "The change admits Protzen & Nair 2013, adds three observation claims and six evidence records on stone-tool corners, part-split andesite at Tiwanaku, and the Khapia routes, and finally wires GEO-C913 and GEO-C918 to the sampling passages that state them. The article and assessment stay calibrated: GEO-C021 remains weakly supported, the case unresolved, and every new counter is labelled indirect and undated. That leaves a truth-seeking reader with a real conventional ledger beside the proponents’ lab work instead of almost nothing, so the site is better."
+        cost:
+          inputTokens: 31083
+          outputTokens: 281
+          usd: 0.063967
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "GEO-C922 and the article's 'large andesite blocks lie on the opposite shore' should pin down which shore the book describes: the quote ('routes...reaching to points directly opposite the Taraco peninsula where dozens of large andesite blocks that had been brought across the lake are still lying') reads naturally as blocks on the Khapia-side shore facing Taraco, but the article's 'the opposite shore' could equally be read as the far shore after crossing. One clause or a precise locator quote would settle it."
+          - The old edition's point that the H-blocks' surface bubbles 'have never been measured against the natural gas holes andesite contains' is dropped from the telling along with the corners paragraph it shared. The corners are now well covered by the new section; the bubbles point is a distinct, still-unrun, cheap discriminating test. If any ledger record carries it, keep it visible in the article or via a claim link; if it was purely editorial, it is a small real loss worth restoring in the trim pass.
+          - "The check-quotes tool reads only the first page a locator names, which forced seven locator rewrites this session so quoted passages sit on the page named first. The rewrites are transparent and the check now verifies against real text, but the better fix is in the tool: make it resolve covering ranges so locators can stay in their most natural form and future records do not need restructuring to pass a mechanical check."
+        summary: "The change gives the Pumapunku question its conventional counterpart: a peer-reviewed university-press monograph read in full, three sourced observation claims about stone-tool work and block transport, evidence linked to the two panel-split sampling claims, and an article that now says what each side's record does and does not reach. The judgment is careful — the case verdict holds at unresolved, new grades sit within one step of every seat, and what could not be read (the Ceramics International account, the radiocarbon date) is said plainly. The quotes and locators are internally consistent and the mechanical check passed; nothing true and important is lost from the telling. The article runs over budget and one geographic paraphrase is loose, but both are note-level, so the site is left better."
+        cost:
+          inputTokens: 32028
+          outputTokens: 15009
+          usd: 0.012309
+harvestedAt: 2026-12-03T09:32:10.243Z

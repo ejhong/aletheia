@@ -1,0 +1,76 @@
+runId: "2026-12-06-check-gemini"
+model: "Gemini 3.8 Flash (Google), independent check run"
+date: "2026-12-06"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: presently_untestable
+  loadBearing:
+    - ZW-C002
+    - ZW-C004
+    - ZW-C010
+  weakestLinks:
+    - ZW-C008
+    - ZW-C005
+    - ZW-C007
+  synthesis: >-
+    The "Zero Worlds" hypothesis proposes a radical ontological reversal: physical reality is not an observer-independent container, but an emergent statistical regularity derived from first-person informational states governed by universal algorithmic induction. Structurally, the case splits into a proven mathematical foundation, an acknowledged derivation gap, and an empirical impasse. On the formal side, Markus Müller's algorithmic idealism delivers genuine mathematical results (ZW-C004): given a universal simplicity prior, an apparently objective, computable external world and intersubjective consensus emerge as asymptotic theorems rather than axiomatic postulates. Furthermore, the quantum reconstruction literature (Hardy, Chiribella et al., Masanes–Müller) proves that finite-dimensional complex quantum mechanics can indeed be reconstructed entirely from operational, information-theoretic axioms without postulating Hilbert spaces as primitives (ZW-C001). Proponents argue that observer-first physics naturally dissolves entrenched cosmological and foundational paradoxes—such as Boltzmann brains, simulation arguments, and Wigner's-friend puzzles—by recentering epistemology on what an agent should expect to experience next. However, the program faces two decisive structural failures. First, there is an unbridged mathematical chasm between universal induction and quantum physics (ZW-C002, ZW-C010). Algorithmic induction learns any computable measure; it possesses no internal measure-selection mechanism that singles out complex Hilbert spaces, the Born rule, or Tsirelson-bounded correlations. Müller's preliminary Bell result relies on ad hoc postselection via forgetting, yielding super-quantum PR-box correlations rather than the quantum limit (ZW-C005), while Wolfram's and Hoffman's formal quantum results remain either conjectures, embeddings, or asymptotic correspondences that fail the Spekkens calibration benchmark (ZW-C006, ZW-C007, ZW-C505). Second, as Müller and McQueen concede (ZW-E021, ZW-E025), the framework's distinctive private predictions cannot currently be tested by repeatable, shared third-person scientific experiments, nor do loophole-free Bell or local-friendliness tests empirically discriminate idealism from physicalism (ZW-C003). The physicalist steelman (ZW-C009) remains dominant: standard quantum theory retains a vast quantitative advantage in dynamics, field theory, and precision predictions. Sensitivity analysis: The single evidence record whose removal would most change this case verdict is ZW-E001 (Müller's 2020 emergence theorems). If ZW-E001 were removed, the framework would lack any rigorous mathematical demonstration of external-world emergence from subjective states, collapsing the case verdict to contradicted or weakly supported; the current verdict survives because ZW-E001 establishes the mathematical consistency of the emergence mechanism, even while the full ontological thesis remains presently untestable.
+  steelman: >-
+    Algorithmic idealism provides a mathematically rigorous dissolution of the cosmological measure problem and Boltzmann-brain paradoxes directly from algorithmic priors without postulating an untestable physical multiverse.
+claimAssessments:
+  - claimId: ZW-C001
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Three independent, peer-reviewed axiom sets—Hardy (2001), Chiribella et al. (2011), and Masanes & Müller (2011)—rigorously derive the finite-dimensional complex quantum formalism from operational informational principles such as continuous reversibility and purification. The strongest opposing consideration is that all three reconstructions are restricted to finite dimensions and operational frameworks, leaving infinite-dimensional systems, relativistic quantum field theory, and dynamical Hamiltonians unaddressed.
+  - claimId: ZW-C002
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Primary literature from all three candidate programs confirms that none has derived complex Hilbert spaces, the Born rule, or the Tsirelson bound from non-material primitives. Müller explicitly concedes in print (2020, 2026) that predicting genuinely nonclassical quantum phenomena like Bell violation with no-signalling remains an open target. The strongest opposing consideration is Gorard's claim of asymptotic convergence of multiway evolution graphs to projective Hilbert space, but Gorard himself designates discrete quantum mechanics as a conjecture and imports the Born rule without derivation.
+  - claimId: ZW-C003
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Experimental benchmarks such as Hensen et al. (2015) and Bong et al. (2020) test specific operational inequalities, constraining conjunctions of assumptions like local realism or local friendliness. As demonstrated by Jones and Müller (2026), the structural features of Wigner's-friend scenarios apply to all empirically adequate theories and can be modeled with classical agent duplication, meaning they do not single out observer-first ontologies over standard physicalist interpretations. The strongest opposing consideration is that local friendliness violations rule out the absoluteness of observed events under locality, which idealists interpret as philosophical motivation against an observer-independent world.
+  - claimId: ZW-C004
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Müller (2020) formally establishes Theorems 4.4 and 5.2, proving that universal algorithmic induction over observer states asymptotically yields computable regularities and intersubjective consensus with high probability for simple measures. The strongest opposing consideration is that the formal theorems assume an idealized bit model with monotone memory accumulation (Postulates 3.2), which breaks down under realistic forgetting (the erasure problem), and the dissolution of the Boltzmann-brain puzzle remains contested in adversarial review (McQueen & Müller 2026).
+  - claimId: ZW-C005
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Müller's 2020 paper explicitly proves Lemmas 7.4 and 7.5 showing that Bell-inequality violations with no-signalling can arise in remembered records under added assumptions of locality and Markovian state transitions. Müller himself categorizes this result as preliminary and speculative in both his paper and research exposition. The strongest opposing consideration is that the mechanism relies on ad hoc postselection via forgetting that actually produces a maximal PR box (CHSH = 4) rather than deriving or respecting the Tsirelson bound (2√2).
+  - claimId: ZW-C006
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Hoffman and collaborators have proven the evolutionary Fitness-Beats-Truth theorem and shown an asymptotic mathematical form-match between Markovian harmonic chains of conscious agents and the free-particle wavefunction. However, the program lacks any derivation of state space composition, the Born rule, or nonclassical entanglement correlations. The strongest opposing consideration is that recent work attempts to map conscious agent dynamics to amplituhedron-adjacent geometries, though this remains an exploratory correspondence rather than a formal derivation of quantum theory.
+  - claimId: ZW-C007
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Wolfram's foundational essays present the derivation of 20th-century physics from computational boundedness and persistence as an informal argument, explicitly admitting circularity in defining the observer. Formal multiway results primarily demonstrate that quantum rewriting formalisms like the ZX-calculus can be embedded into the model, which shows representational compatibility rather than deductive inevitability. The strongest opposing consideration is Gorard (2020), which claims formal convergence of multiway geometry to projective Hilbert space, though its derivation of quantum mechanics is expressly labeled a conjecture.
+  - claimId: ZW-C505
+    verdict: established
+    confidence: high
+    reasoning: >-
+      A textual and structural audit of Gorard (2020) confirms that the derivation of discrete quantum mechanics from multiway invariance is stated on page 29 as its central conjecture. Furthermore, outcome probabilities are postulated via a multiway Born rule for path weights without an internal derivation, and CHSH violation is obtained via explicit nonlocality without establishing or deriving the Tsirelson bound. The strongest opposing consideration is that the paper develops extensive formal machinery connecting multiway graph geometry to discrete Schrödinger equations and path integrals, which proponents view as an implicit structural derivation.
+  - claimId: ZW-C008
+    verdict: presently_untestable
+    confidence: high
+    reasoning: >-
+      The ontological thesis that observer-independent reality is non-existent and derivative from first-person inductive states lacks both a completed mathematical bridge to quantum mechanics and any empirical protocol capable of testing it against physicalism. As Müller concedes in his adversarial collaboration with McQueen (2026), the framework cannot currently relate its probability assignments to repeated, intersubjectively verifiable third-person experimental outcomes. The strongest opposing consideration is that algorithmic idealism provides an in-principle unified account of observer paradoxes (teletransportation, simulation shutdown) that competing physicalist interpretations treat as disjoint metaphysical puzzles.
+  - claimId: ZW-C009
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The physicalist critique is well-grounded: because universal induction converges to any computable measure, it explains no specifically quantum features (such as the Born rule or complex state spaces) from first principles, merely learning them post hoc. Operational reconstruction theorems already provide ontological compression without invoking idealism, while physicalist frameworks retain an enormous quantitative monopoly on dynamical Hamiltonians and precision field theory. The strongest opposing consideration is that physicalism itself faces foundational deadlocks, including the measurement problem and cosmological fine-tuning/measure ambiguities, which observer-first programs dissolve by construction.
+  - claimId: ZW-C010
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Formulating a bridge theorem that derives operational axioms (e.g., continuous reversibility, purification, or the Tsirelson bound) from observer-first primitives is precisely the decisive open mathematical problem recognized across the literature. Müller himself identifies quantum reconstruction as the explicit benchmark and Bell violation as an unfinished target, confirming that proving or disproving this connection would largely resolve the case. The strongest opposing consideration is that the bridge problem could turn out to be ill-posed if first-person algorithmic probabilities cannot be formulated in terms of operational convex state spaces at all.

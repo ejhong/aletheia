@@ -6,37 +6,56 @@
 # ── The flagship program: algorithmic idealism ───────────────────────────────
 
 - id: ZW-E001
-  title: "Müller 2020: the emergence theorems and the preliminary Bell result"
-  claimIds: [ZW-C004, ZW-C005]
+  title: "Müller 2020: the emergence theorems, and the Boltzmann-brain conclusion"
+  claimIds: [ZW-C004]
   sourceId: SRC-MULLER-2020
   direction: supports
   strength: strong
   sourceStatement: >-
-    The paper postulates that "universal induction determines the chances
-    of what any observer sees next," and proves within an algorithmic-
-    information-theoretic model that observers should expect to find
-    themselves in a stable, apparently objective external world governed by
-    simple computable probabilistic laws — with the Boltzmann-brain problem
-    dissolved (the transition out of a lawful history is algorithmically
-    disfavored) and a preliminary theorem that Bell-inequality violation
-    with preservation of no-signalling can sometimes be expected.
+    The paper's single postulate is that "universal induction determines
+    the chances of what any observer sees next" (p. 1). Theorem 4.4
+    ("Asymptotic computability of statistics") shows that, with a
+    probability that is larger the simpler the measure, "the conditional
+    version of algorithmic probability converges to the conditional version
+    of the computable measure" (p. 15). The paper notes that this may fail
+    to occur: weaker forms of convergence might hold "even if that strong
+    convergence does not happen with unit probability", and the argument
+    that follows proceeds on an assumption: "we will assume that the event
+    of Theorem 4.4 happens, for some" computable measure (p. 16), adding
+    that in a theory with forgetting the process could restart until it
+    does. Theorem 5.2 ("Emergence of
+    objective reality") shows that the chances another observer is seen to
+    have converge to that observer's own first-person chances (p. 21). The
+    conclusions summarize that the theory "predicts the emergence of
+    objective reality as an asymptotic statistical phenomenon" (p. 34). On
+    Boltzmann brains, §6.1 concludes that "the existence of Boltzmann
+    brains has no relevance whatsoever for anyone's first-person
+    perspective" and that the assumption that we are not Boltzmann brains
+    "cannot be used to rule out cosmological models" (p. 26).
   editorInference: >-
-    The load-bearing formal result of the whole case: it demonstrates the
-    observer-first reversal can output a lawful world rather than assume
-    one. Note what it does not contain — any derivation that the emergent
-    laws are specifically quantum; the Bell result is the seed of that
-    project, not its completion.
-  exactLocator: "Quantum 4: 301 (2020)"
+    The load-bearing formal result of the whole case: within the paper's
+    model, a lawful, computable world and agreement between observers are
+    outputs of the postulate, not inputs. The output is probabilistic, not
+    certain: Theorem 4.4 proves that a lawful world emerges with a
+    probability bounded below, large for simple laws, and the paper's
+    account of the world we see assumes that this event has happened. The
+    theorems are stated and proved in the paper; this account read them,
+    not re-derived them. What
+    they do not contain is any selection of quantum laws over other
+    computable ones: Theorem 4.4 holds for any computable measure. The
+    Bell-type result in the same paper is weighed separately (ZW-E026).
+  exactLocator: "Quantum 4: 301 (2020), PDF pp. 1–34, at p. 1 (abstract), 15 (Theorem 4.4), 16 (the assumption that its event happens), 21 (Theorem 5.2), 26 (§6.1), 34 (§8 Conclusions)"
   limitations:
-    - "Results hold in an idealized bit-string model with monotone information accumulation (the 'erasure problem', ZW-C504)."
+    - "The theorems are proved under the paper's 'Simplified postulates as actually used' (Postulates 3.2, p. 8), in which an observer's state always contains its full past; the paper says these fail when forgetting matters (the erasure problem, ZW-C504)."
     - "Universal induction is uncomputable in exact form; invariance-theorem constants are machine-dependent and matter for finite predictions."
-    - "Full text not re-derived for this import; characterization follows the journal abstract and the author's own exposition."
+    - "Theorem 4.4 gives a lower bound on the probability of convergence, not certainty; the paper notes the bound is large only when the measure is simple, and its account of an observer's world proceeds on the assumption that convergence occurs."
+    - "The Boltzmann-brain conclusion has since been contested in print and defended by its author (ZW-E022)."
   reviewState: ai_extracted
   origin:
-    ref: "Verification batch 2026-08-22 (journal page + aid exposition)"
-    extractedBy: "Fable (AI agent)"
-    runId: "zw-case-2026-08-22"
-    date: "2026-08-22"
+    ref: "Müller 2020, the journal's PDF read through scripts/site.ts read: abstract, §3 (pp. 7–8), §4.2 (p. 15), §5 (pp. 19–21), §6.1 (pp. 24–26), §7 (pp. 28–34) and §8 (p. 34), 2026-12-06; rewritten from the full text, replacing the 2026-08-22 abstract-level record (extracted by Fable, run zw-case-2026-08-22), and its Bell clause moved to ZW-E026"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-06-session-site-162830"
+    runId: "2026-12-06-session-site-162830"
+    date: "2026-12-06"
 
 - id: ZW-E002
   title: "Müller 2026: the two-postulate formulation, and quantum reconstruction named as unfinished"
@@ -104,35 +123,53 @@
     date: "2026-08-22"
 
 - id: ZW-E004
-  title: "Jones & Müller: the Wigner's-friend structure is not specifically quantum"
+  title: "Jones & Müller: the Wigner's-friend puzzle has classical analogues, but the experiment's quantum statistics do not"
   claimIds: [ZW-C003]
   sourceId: SRC-JONES-MULLER-2026
-  direction: qualifies
+  direction: supports
   strength: moderate
   sourceStatement: >-
-    The paper argues that the gist of the Wigner's-friend paradox can be
-    reproduced without quantum physics: classical thought experiments
-    involving the duplication of agents recover some implications for the
-    absoluteness of observations, and the essential ingredient is
-    "Restriction A" — that a physical theory may fail to provide a single
-    probabilistic description of the observations of all agents — a
-    difficulty the authors locate at the core of puzzles from extended
-    Wigner's-friend scenarios to the Boltzmann-brain problem.
+    The authors argue that "some of their implications for the
+    absoluteness of observations can be reproduced by classical thought
+    experiments that involve the duplication of agents" (p. 1). They name
+    the common feature Restriction A: "For some experiments, the theory
+    does not provide us with a joint probabilistic description of the
+    observations of all agents involved in the experiment" (p. 15). They
+    set a boundary on the analogy: "we do not argue that classical variants
+    of EWF scenarios can reproduce the quantum phenomenology", since that
+    "necessarily involves the violation of a Bell inequality, which is
+    provably incompatible with any classical explanation" (p. 14), and
+    "our claim is not ontological in nature" (p. 15). In the conclusions,
+    the violation of a Local Friendliness inequality "proves a
+    particularly dramatic instance of Restriction A for quantum theory,
+    and all empirically adequate future theories, if one assumes Locality
+    and No Superdeterminism" (p. 25). Of their challenge to a standard
+    principle of self-locating belief, they add that "This conclusion could
+    be taken as motivation to explore alternative approaches in the
+    foundations of physics" that begin with observations (p. 26).
   editorInference: >-
-    Cuts in an unexpected direction: written by the flagship program's own
-    authors, it weakens any attempt (by anyone) to read Wigner's-friend
-    experiments as distinctively quantum evidence about observers — while
-    simultaneously showing the first-person problem the program targets is
-    broader than quantum foundations. Both edges are kept.
-  exactLocator: "Quantum 10: 2147 (2026)"
+    Written by the flagship program's author and a co-author, the paper
+    supports both halves of ZW-C003. The Wigner's-friend experiment binds
+    "all empirically adequate future theories" under the stated
+    assumptions, so it does not single out observer-first ones; and the
+    puzzle's core can be built without quantum physics, so the experiment
+    is not distinctively quantum evidence about observers. The authors keep
+    the one thing that is distinctively quantum: the statistics, which
+    need a Bell violation. Their closing suggestion that the result could
+    motivate observation-first approaches is a motive for research, not a
+    test that favors one.
+  exactLocator: "Quantum 10: 2147 (2026), PDF pp. 1–26, at p. 1 (abstract), 14 (§2.5), 15 (§2.5 and Definition 1), 25–26 (§4 Conclusions)"
   limitations:
-    - "Characterized from the abstract; full text not read this run."
+    - "An argument from thought experiments and definitions; the paper reports no new experiment."
+    - "The authors' own framework is one of the beneficiaries of the reading they propose; the record keeps their stated limits on it beside the claim."
+    - "Read in the version the journal serves (arXiv:2402.08727v4, dated 19 June 2026). §3.2 and the appendices were not read closely."
+    - "Changed from 'qualifies' to 'supports' on 2026-12-06, when the full text replaced an abstract-level characterization: the text bears on ZW-C003's non-discrimination clause directly."
   reviewState: ai_extracted
   origin:
-    ref: "Verification batch 2026-08-22 (journal record + arXiv 2402.08727)"
-    extractedBy: "Fable (AI agent)"
-    runId: "zw-case-2026-08-22"
-    date: "2026-08-22"
+    ref: "Jones & Müller 2026, the journal's PDF read through scripts/site.ts read: abstract, §2.5 (pp. 13–15), §3.1 (pp. 15–16) and §4 (pp. 25–26), 2026-12-06; rewritten from the full text, replacing the 2026-08-22 abstract-level record (extracted by Fable, run zw-case-2026-08-22)"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-06-session-site-162830"
+    runId: "2026-12-06-session-site-162830"
+    date: "2026-12-06"
 
 - id: ZW-E005
   title: "McQueen & Müller: realism versus algorithmic idealism, stated adversarially"
@@ -821,3 +858,107 @@
     extractedBy: "Claude Opus 5.5 (operator), session 2026-10-21-session-site-130024"
     runId: "2026-10-21-session-site-130024"
     date: "2026-10-21"
+
+# ── 2026-12-06 operator session (2026-12-06-session-site-162830) ─────────────
+
+- id: ZW-E026
+  title: "Müller 2020: the Bell result rests on forgetting the formal model excludes, and its worked example is a stronger-than-quantum PR box"
+  claimIds: [ZW-C005, ZW-C002]
+  sourceId: SRC-MULLER-2020
+  direction: supports
+  strength: strong
+  sourceStatement: >-
+    The theorems of the paper are proved under "Simplified postulates as
+    actually used" (p. 8), in which "an observer's state will in principle
+    always contain full information on its previous states" (p. 8); the
+    postulates the author wants, which allow forgetting, are headed
+    "Desired postulates; not used in that form" (p. 7). The Bell result is
+    in §7, titled "A quantum of speculation" (p. 28). It adds assumptions:
+    that Alice's emergent world "carries locality structure" (p. 29), and
+    that "The probability of future states depends only on the current
+    observer state, and not on the previous ones" (p. 32). In the worked
+    example, an observer who loops back into an earlier state forgets the
+    run, and postselecting on the runs she remembers gives a correlation of
+    which the paper says "it is exactly the PR-box correlation", a
+    cosmological "version of a phenomenon known as the detection loophole"
+    (p. 33). The paper had introduced the PR box as an example of
+    "stronger-than-quantum correlations", with a CHSH value of 4, "which is
+    larger than the quantum maximum (Tsirelson bound)" (p. 31). Lemma 7.4
+    states that, given fundamental forgetting "as formulated above, the
+    actual records of data that observers remember admit statistics that
+    violates Bell inequalities"; Lemma 7.5 that the resulting distribution
+    "can violate a Bell inequality, it must still satisfy the no-signalling
+    conditions" (p. 33). The author's own verdict: "The argumentation above
+    is clearly speculative, given in particular that we do not yet have any
+    mathematically rigorous formulation of Postulates 3.1", and if quantum
+    theory is a contingent feature, "In this case, even a partial
+    derivation of QT would be impossible" (p. 33).
+  editorInference: >-
+    The 2020 Bell result is what ZW-C005 says it is: a proved lemma under
+    added assumptions, which its author calls speculative. Read in full it
+    is narrower than the abstract suggests, in two ways. First, it needs
+    forgetting, which the postulates under which the paper's theorems hold
+    exclude, so it does not sit inside the formal model that yields the
+    emergence theorems. Second, its mechanism secures no-signalling, not
+    the quantum limit: the one example worked out reaches the maximal
+    no-signalling correlation, well beyond 2√2. Nothing in the section caps
+    the correlations at the Tsirelson bound. This is direct support for
+    ZW-C002's clause that no observer-first program has derived
+    Tsirelson-bounded nonlocality, and it lowers what the 2020 result can
+    show for the bridge (ZW-C010): as presented, it yields a
+    beyond-quantum correlation as readily as a quantum one.
+  exactLocator: "Quantum 4: 301 (2020), PDF pp. 7–33, at p. 7 (Postulates 3.1), 8 (Postulates 3.2), 28 (§7 heading), 29 (Assumption 7.2), 31 (the PR box and the Tsirelson bound), 32 (Assumption 7.3), 33 (the worked example, Lemmas 7.4 and 7.5)"
+  limitations:
+    - "One worked example. The paper does not claim the mechanism always yields a PR box, and this account has not characterized the full set of correlations it can produce (ZW-R008)."
+    - "The author's later work describes the Bell explanation as sketched and needing further elaboration (ZW-E023); no later, more rigorous version was found in this session's search."
+    - "That the mechanism places no cap at 2√2 is this account's reading of §7, which states no such cap and gives a beyond-quantum example; it is not a theorem of the paper."
+  reviewState: ai_extracted
+  origin:
+    ref: "Müller 2020, the journal's PDF read through scripts/site.ts read: §3 (pp. 7–8) and §7 (pp. 28–34) read in full, 2026-12-06; the Bell clause of the 2026-08-22 record ZW-E001, re-extracted from the full text"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-06-session-site-162830"
+    runId: "2026-12-06-session-site-162830"
+    date: "2026-12-06"
+
+- id: ZW-E027
+  title: "Gorard & Dannemann-Freitag 2023: the program's later formal paper takes Hilbert-space structure as inherited, and does not take up the Born rule or Bell"
+  claimIds: [ZW-C007, ZW-C002]
+  sourceId: SRC-GORARD-DF-2023
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    The paper builds a free scalar quantum field theory on multiway causal
+    graphs, a field "obeying the appropriate bosonic commutation relations"
+    (p. 1). On the Wolfram-model side, entanglement entropy is defined
+    through branchial graphs "whose tensor product structure is inherited
+    functorially from that of finite-dimensional Hilbert spaces" (p. 1).
+    The multiway system's category-theoretic structure is said to "allow
+    one to define all of the standard algebraic operations of
+    (finite-dimensional) quantum mechanics" (p. 73). Quantum states and
+    amplitudes are assigned by interpretation: "Interpreting each vertex in
+    a multiway evolution graph/branchial graph as a pure quantum
+    eigenstate", each vertex is weighted by its number of paths,
+    "interpreted as a (magnitude of a) quantum amplitude" (p. 74).
+  editorInference: >-
+    This is the later formal work in the Wolfram program that reviewers
+    asked be read before treating the 2020 paper as representative. It
+    does not derive quantum structure; it uses it. The Hilbert-space tensor
+    product is inherited, quantum states and amplitudes are interpretations
+    placed on graph vertices and path counts, and the paper's results
+    concern entanglement entropy for a free field. A search of its full
+    text finds no occurrence of the Born rule, Bell, CHSH or Tsirelson. It
+    supports ZW-C007's clause that the program's formal results show
+    embedding rather than inevitability. For ZW-C002, it is weak support:
+    the program's later formal paper does not attempt the benchmarks. It
+    neither confirms nor overturns the 2020 paper's search findings
+    (ZW-C505).
+  exactLocator: "arXiv:2301.12455v1, PDF pp. 1–74, at p. 1 (abstract), 73 (§5, categorical structure of multiway systems), 74 (branchial graphs and amplitudes)"
+  limitations:
+    - "Not read in full: 93 pages. The abstract, the opening of the introduction, the Wolfram-model section (PDF pp. 71–77), the concluding remarks (pp. 83–85) and the acknowledgments were read. The full text was searched for Born, Bell, CHSH, Tsirelson, conjecture, Hilbert space and assumption."
+    - "The paper does not claim to derive quantum mechanics; its absence of a derivation is not a failed attempt, and the paper's own aim, a covariant entanglement entropy, is not judged here."
+    - "One later paper. Other formal work from the program since 2020 may exist that this session did not find."
+  reviewState: ai_extracted
+  origin:
+    ref: "Gorard & Dannemann-Freitag 2023 (arXiv:2301.12455v1), PDF read in part and searched through scripts/site.ts read, 2026-12-06"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-06-session-site-162830"
+    runId: "2026-12-06-session-site-162830"
+    date: "2026-12-06"

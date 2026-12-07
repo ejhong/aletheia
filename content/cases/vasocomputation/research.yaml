@@ -221,6 +221,10 @@
     extractedBy: claude-fable-5-1
     runId: 2026-09-09-draft-vasocomputation-021940
     date: 2026-09-09
+  status: answered
+  statusNote: "Located and read (abstract) as Chen et al. 1998 (SRC-CHEN-1998): a randomized study in nine rabbits, phentolamine 1 mg/kg into the external iliac artery against saline; across 25 trigger-spot loci mean activity 7.92 against 9.89 microvolts, p < .05, with a within-locus decay whose control series could not be analysed (VASO-E113, VASO-E114). The blockade lowers the signal by about a fifth in an animal model by a limb-wide route; it does not silence it. The human series (Hubbard 1996) remains unreadable. Whether the sympathetic effect reaches the nidus through the endplate or through the vessel is left to VASO-R004 and VASO-R011; the botulinum result from the same laboratory (VASO-E115) places the signal's generator at the endplate."
+  statusBy: 2026-12-07-session-site-205225
+  statusDate: 2026-12-07
 
 - id: VASO-R010
   title: Retrieve the fibromyalgia-era community tender-point-count surveys as a proto-census
@@ -396,3 +400,20 @@
     extractedBy: claude-fable-5-1
     runId: 2026-09-20-draft-vasocomputation-113013
     date: 2026-09-20
+
+- id: VASO-R106
+  title: "Run the breath-hold tenderness test the other way: does a slow exhale make a trigger point less tender, and only there?"
+  summary: "Ge, Fernández-de-las-Peñas & Arendt-Nielsen 2006 measured pressure-pain thresholds at trigger points during normal breathing and during raised chest pressure, and found the points more tender under the sympathetic manoeuvre. No study in the ledger runs the opposite arm, the one the case's 'exhale to release' report needs. Measure algometer thresholds, in randomized order and with the examiner blind to the breathing condition (breathing paced by a separate operator through headphones), at palpated trigger points and at matched non-tender sites in the same muscle and in a distant muscle, under four conditions: normal breathing, slow paced exhalation, inhale-and-hold, and raised chest pressure. Record skin laser-Doppler over each site and end-tidal CO2 throughout. Archive raw thresholds and preregister the contrast: the condition-by-site interaction."
+  claimIds:
+    - VASO-C194
+    - VASO-C004
+    - VASO-C130
+    - VASO-C013
+  track: either
+  effortTier: lab
+  informationGain: "A threshold rise under slow exhalation that is larger at trigger points than at matched non-tender sites, with skin flow rising first, would be the first instrumented local effect of the breath at a tender point and would bear on the two-key report (VASO-C004) and on the inhale-hold prediction (VASO-C130). Equal threshold shifts at all sites would mean the breath acts on pain processing globally, as slow breathing's autonomic effect (VASO-C013) already does, and that nothing local releases. The test reuses an existing protocol from the Aalborg laboratory, costs an algometer, a Doppler probe and a capnograph, and can be run in a week."
+  origin:
+    ref: "Read of SRC-GE-2006 (VASO-E119) and SRC-KIMURA-2009 (VASO-E118) in the 2026-12-07 session"
+    extractedBy: claude-opus-5-5
+    runId: 2026-12-07-session-site-205225
+    date: 2026-12-07

@@ -1,0 +1,72 @@
+# Review of #490, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 490
+title: "The Religion with No Name: the three claims the panel split on get evidence of their own — the surviving ergometrine, the botany behind the paspali exclusion, and the 1963 self-report the kykeon dose "
+url: https://github.com/ejhong/aletheia/pull/490
+outcome: merged
+outcomeAt: 2026-12-03T09:37:34Z
+cases:
+  - immortality-key
+rounds:
+  - commit: 1b5a7b713cf3b97bebe21a9483d002438fc3c971
+    date: 2026-12-03
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "TIK-E044 and the article’s “2026 experiment” section: retain Hofmann’s full description of “psychotomimetic activity with a marked narcotic component.” Saying simply that “what happened was sedation,” or calling it dysphoric in the evidence inference, suppresses the mixed description; the source also reports a 0.5–1 mg range rather than tying every listed effect specifically to 0.5 mg."
+          - "TIK-E046, TIK-C034, the synthesis, steelman, and article: narrow “the rival fungus is ruled out” and “barley ergot as the only candidate.” Verloove supplies a genus-wide European framing sentence, itself citing Clayton 1980; it does not study ancient Greece, Claviceps paspali’s distribution, or independently establish that every relevant host was absent."
+          - "Origins for TIK-E042–E046 and TIK-R014: resolve the claude-opus-5 versus claude-opus-5-5 discrepancy rather than definitively stamping the latter for internal consistency. If no authoritative identifier can be established, preserve the uncertainty in machine-readable provenance as well as the session log."
+        summary: The change materially improves the ledger by reading the previously unchecked experimental, dose, pharmacological, and botanical passages, adding appropriately limited evidence records, and converting the article’s admissions of nonverification into an informative account of what the sources show. It keeps the overall verdict stable and makes the dose argument more conditional rather than treating the new support as support for the grand thesis. Some wording overstates both Hofmann’s predominantly sedative interpretation and the completeness of the Paspalum exclusion, but these are correctable qualification issues rather than gains being outweighed.
+        cost:
+          inputTokens: 26203
+          outputTokens: 3137
+          usd: 0.167552
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - In TIK-E044 (Hofmann 1963), clarify the exact clinical or experimental context of Solms' study (whether healthy volunteers or clinical patients) to distinguish it more clearly from Sandoz self-experimentation.
+          - For TIK-C034 and TIK-E046, pursue the Greece-specific floristic records noted in dispositions.yaml (such as Flora Hellenica or Euro+Med Plantbase) in a future pass to substantiate the timing of Paspalum's arrival in Attica specifically, rather than relying solely on the broad European-level note.
+          - In edition-2026-12-03-092659, the article word count increased to 2,710 words; keep an eye on concise phrasing during future passes so the narrative stays tight.
+        summary: This change resolves the panel split on claims TIK-C029, TIK-C033, and TIK-C034 by adding five well-sourced evidence records and two new sources (Hofmann 1963 and Verloove et al. 2016). It grounds the kykeon dose threshold, the paspali host exclusion, and the residual ergometrine observations in primary texts, identifying important qualifiers such as Hofmann's description of sedation and the wide natural variance in ergot potency. The article and assessments are updated with precision and calibrated uncertainty, leaving the case significantly better evidenced.
+        cost:
+          inputTokens: 28480
+          outputTokens: 1522
+          usd: 0.027068
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "TIK-E044 and the article dose paragraph: keep Hofmann’s own gloss (‘psychotomimetic activity with a marked narcotic component’ at 0.5–1 mg) beside the Solms ‘indifference… desire to sleep’ line, so the 0.5 mg threshold is not told as pure sedation."
+          - "TIK-E045: read the 2026 paper’s reference 57 that supplies the 0.01–7.26 mg/g sclerotia range, so that span is not left on an unread secondary citation."
+          - "TIK-C034 / dispositions.yaml: when reachable, pursue the Greece-specific first-record route already marked blocked (Oberdorfer 1954, Flora Hellenica, Euro+Med) to sharpen the genus-level Verloove sentence."
+        summary: "The change closes a real ledger gap: three claims the panel split on (TIK-C029, TIK-C033, TIK-C034) had no evidence of their own and now carry five quoted records and two sources, including an independent botanical note and the Hofmann 1963 pedigree of the 0.5 mg figure. Claim grades move narrowly and with explicit qualifiers; the case stays mixed; the article replaces ‘not yet checked’ with what the passages actually say at similar length. That leaves a truth-seeking reader better evidenced and fairer on the chemistry rung, with no true material lost."
+        cost:
+          inputTokens: 26560
+          outputTokens: 315
+          usd: 0.055356
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - Resolve the model-string discrepancy the log records (claude-opus-5-5 from workflow config vs claude-opus-5 from the system message) and correct the extractedBy/origin fields on TIK-E042–E046, TIK-R014 and the new assessment once adjudicated, so the permanent provenance isn't left carrying a string the operator itself says it cannot confirm.
+          - TIK-E038 is listed as changed in this diff and its limitations field contains a garbled, duplicated clause — the truncated 'proposed claim not admitted at intake (…statisticall…)' text appears twice mid-sentence, tangled with the readerActs reasoning. Clean that field in a later pass; as it stands the record is hard to read even though nothing in it is false.
+          - TIK-R014 names Hicks et al. 2021 and Dung et al. 2021 as the desk-cost starting point, but neither has a source record yet; add them as sources (with honest verification labels) before any assessment ever leans on what those datasets contain.
+        summary: "The change closes exactly the gap the blind panel named: three claims previously held on alluded-to passages now have evidence records read at their sources, including the Hofmann 1963 origin of the 0.5 mg threshold, whose sedative character is recorded as a qualifier rather than buried. The case verdict holds at mixed, the upgrades are each hedged with their real limits (single unreplicated run, interested network, genus-level botanical sentence, two-orders-of-magnitude potency range), the two article paragraphs that said 'not yet checked' now say what checking found at the same length, and two copy slips are fixed. The provenance discrepancy the operator flagged is disclosed rather than papered over, so it is next-pass work, not a harm. Nothing true is lost, and the site is better evidenced and more honest about what each new passage carries."
+        cost:
+          inputTokens: 27701
+          outputTokens: 4604
+          usd: 0.006457
+harvestedAt: 2026-12-07T21:15:55.590Z

@@ -1,0 +1,159 @@
+runId: "2026-12-07-check-gemini"
+model: "Gemini 3.8 Flash (Google), independent check run"
+date: "2026-12-07"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: weakly_supported
+  loadBearing:
+    - VASO-C020
+    - VASO-C010
+    - VASO-C011
+    - VASO-C002
+    - VASO-C005
+  weakestLinks:
+    - VASO-C020
+    - VASO-C021
+    - VASO-C039
+    - VASO-C073
+    - VASO-C143
+  synthesis: >-
+    The "State, Not Scar" framework represents an audacious theoretical synthesis attempting to unite musculoskeletal pain phenomenology, smooth-muscle biophysics, the hemo-neural hypothesis, and contemplative traditions under a unified model of maintained vascular-autonomic holding. The empirical evidence compiled across the ledger establishes that several foundational physiological pillars are sound: the latch-bridge state in smooth muscle is well-documented in large conduit vessels (VASO-C010), slow exhalation reproducibly shifts systemic autonomic balance toward parasympathetic tone (VASO-C013), hemodynamics can mechanically modulate central neuronal firing (VASO-C012), and active trigger points exhibit distinct local biochemical, mechanical, and Doppler flow anomalies compared to surrounding tissue (VASO-C005, VASO-C031, VASO-C182). Furthermore, spontaneous electrical activity (SEA) is an objective feature of myofascial trigger points that is sensitive to acute cognitive stress (VASO-C002, VASO-C003) and sympathovagal modulation (VASO-C194).
+
+    However, the central mechanistic bridge—the claim that muscle knots are maintained microvascular smooth-muscle latches that create local ischemia and secondary guarding (VASO-C020)—is undermined by the available microvascular data. In pressurized skeletal-muscle resistance arterioles, sustained constriction tracks continuous intracellular activation and phosphorylation rather than the energy-conserving, dephosphorylated latch-bridge mechanism (VASO-E020). Moreover, evidence from rabbit models indicates that SEA is mediated by cholinergic neuromuscular endplate activity (suppressed by botulinum toxin, VASO-E115) rather than vascular smooth muscle. Claims that pressure alone cannot release a knot (VASO-C039) are contradicted by clinical elastography protocols showing sonographic resolution under sustained compression without breath control (VASO-E067). Finally, the speculative upper floors identifying vascular tone with cognitive hyperpriors, mental clinging, or contemplative knot maps (VASO-C021, VASO-C022, VASO-C174) lack any direct empirical validation.
+
+    Sensitivity analysis: The single evidence record whose removal would most alter this assessment is VASO-E020 (the arteriolar phosphorylation audit). Without VASO-E020, the latch-bridge mechanism at the microvascular level would remain an untested open possibility rather than an active biophysical mismatch. Nevertheless, even without VASO-E020, the overall case verdict of weakly_supported survives because direct evidence for vascular smooth-muscle engagement at myofascial tender points remains completely absent (VASO-E016).
+  steelman: >-
+    The finding that elevated intrathoracic pressure instantly worsens trigger-point tenderness (VASO-E119) while mental arithmetic selectively ignites the millimeter-scale electrical nidus (VASO-E002) demonstrates that discrete tender points possess a dedicated, fast-acting autonomic write-handle that standard skeletal-muscle structural pathology models cannot easily explain.
+claimAssessments:
+  - claimId: VASO-C021
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      This interpretive claim posits vascular smooth muscle as an autobiographical and cognitive memory register corresponding to mental grasping. The evidence ledger offers only theoretical proposals and conceptual analogies to slime mold tube networks (VASO-E013, VASO-E017). There is no experimental demonstration that mammalian vascular smooth muscle stores or retrieves cognitive content. Proponents point to rapid psychosomatic tensing, but this is readily explained by standard sympathetic motor innervation.
+  - claimId: VASO-C020
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The assertion that knots are specifically maintained by microvascular smooth muscle held in a low-energy latch-bridge state is contradicted by vessel-level data. Pressurized skeletal-muscle arterioles maintain tone through continuous active phosphorylation and Rho-kinase sensitization, not an uncoupled dephosphorylated latch (VASO-E020). Furthermore, the critical audit found no direct evidence of vascular smooth muscle generating the trigger-point lesion (VASO-E016), and the electrical signature maps to the neuromuscular endplate rather than microvessels. The strongest opposing consideration is that Doppler and biochemical abnormalities do confirm local vascular and ischemic distress at active sites.
+  - claimId: VASO-C174
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      The tripartite model involving vessel tone, hyaluronan collars, and fascial tethers at cutaneous perforators is an unverified hypothesis introduced in secondary essay materials (SRC-JHONG-2026A). No experimental studies in the ledger evaluate or confirm this multi-element composite mechanism. Proponents emphasize the anatomical plausibility of neurovascular perforator bundles piercing deep fascia. However, without empirical testing against chance anatomical distributions or functional dissection, it remains an untested model.
+  - claimId: VASO-C022
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      The ledger contains no systematic, blinded spatial concordance studies evaluating whether traditional contemplative maps (e.g., rtsa mdud, granthis) align with neurovascular perforators or autonomic anatomy better than chance. The only record in the packet is an uncited, qualitative assertion in the proponent's essay (VASO-E039). While historical texts unquestionably describe somatic knots, attributing their geography to modern vascular anatomy without formal spatial coding is post-hoc pattern matching. Proponents note that midline and joint clustering matches autonomic plexus locations.
+  - claimId: VASO-C010
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The classical latch-bridge mechanism in smooth muscle is firmly established by kinetic modeling and biophysical measurements in large conduit arteries (VASO-E003). Vascular smooth muscle can maintain isometric force with low myosin phosphorylation and reduced ATP turnover. However, the phenomenon exhibits pronounced vessel heterogeneity, failing to generalize to certain downstream muscular branches (VASO-E021). Thus, while the biological capability is genuine, it cannot be assumed to operate generically across all vessel classes.
+  - claimId: VASO-C011
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      As a conditional deductive proposition, the claim is supported: physical tissue remodeling and collagen turnover require days to weeks, meaning a true multi-second mechanical release must reflect a dynamic physiological state change. The caveat is that the premise itself—an objective, seconds-scale mechanical tissue release—relies largely on first-person phenomenological reports rather than synchronized elastography cine imaging. The strongest counterargument is that rapid thixotropic fluidization of fascial hyaluronan could produce mechanical softening without changes in neuromuscular or vascular contraction.
+  - claimId: VASO-C077
+    verdict: unresolved
+    confidence: moderate
+    reasoning: >-
+      No primary evidence records examining the physical or biochemical reversibility of fascial densification under heat, movement, or mechanical load are present in the ledger. While the Stecco group's hyaluronan model is referenced in the research agenda (VASO-R008), the empirical parameters for seconds-scale reversal remain unmeasured. Proponents argue that hyaluronan exhibits well-known shear-thinning and temperature-dependent viscosity changes. However, without direct records quantifying fascial gliding recovery, the proposition cannot be evaluated.
+  - claimId: VASO-C012
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The hemo-neural hypothesis has moved from theoretical conjecture (VASO-E004) to direct mechanical demonstration in mammalian central nervous tissue. Salameh et al. (VASO-E005) demonstrated that physiological vascular pulsations modulate neuronal firing via mechanosensitive ion channels in rodents. The primary limitation is that this phenomenon was demonstrated in the rat brain rather than the human peripheral musculoskeletal system. Nonetheless, the core mechanistic claim that local hemodynamics can modulate nearby neuronal activity is substantiated.
+  - claimId: VASO-C013
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The systematic review by Zaccaro et al. (VASO-E009) establishes that slow breathing, particularly with prolonged expiration, reliably increases respiratory sinus arrhythmia, heart rate variability, and parasympathetic activity. This establishes the systemic autonomic shift beyond reasonable dispute. The limiting factor for the case is that systemic parasympathetic dominance does not prove local unlatching or site-specific vasodilation at a peripheral knot. Proponents correctly cite this as the sole voluntary lever for modulating autonomic balance.
+  - claimId: VASO-C030
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Methodological critiques and systematic reviews demonstrate that manual physical examination for trigger points has poor inter-examiner reliability and lacks a validated gold standard (VASO-E010, VASO-E011, VASO-E078, VASO-E079). Even clinical proponents acknowledge significant inter-observer variability, motivating the adoption of ultrasound and elastography to verify palpation findings (VASO-E080, VASO-E081). The strongest opposing consideration is that experienced clinicians often achieve clinical consensus on prominent symptomatic loci, but rigorous blinded trials consistently fail to demonstrate diagnostic reproducibility.
+  - claimId: VASO-C190
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Multiple clinical studies across diverse research groups consistently use manual palpation to identify discrete, exquisitely tender nodules in patients presenting with cervical, shoulder, and calf pain (VASO-E001, VASO-E022, VASO-E068). Furthermore, instrumented imaging modalities such as sonoelastography independently confirm localized foci of increased stiffness at these palpated sites (VASO-E087, VASO-E091). The opposing argument from skeptics like Quintner et al. (VASO-E010) highlights that examiner reliability is poor and the anatomical boundaries are subjective, but the empirical palpability of localized tender spots is universally recognized across the literature.
+  - claimId: VASO-C191
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      Tender-point examinations applied in general practice and community settings indicate that localized tender points are widespread, even appearing in individuals who do not report widespread clinical pain (VASO-E062, VASO-E082). Clinic-based literature also routinely cites high population prevalence estimates for myofascial pain syndrome (VASO-E108). However, true unselected general-population censuses quantifying palpable knot burden across healthy cohorts have never been conducted. The main limitation is that the available community data derive from pain-selected fibromyalgia survey cohorts rather than systematic whole-body palpation atlases.
+  - claimId: VASO-C002
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      Needle EMG studies demonstrate that active trigger points exhibit sustained spontaneous electrical activity (SEA) in a localized 1–2 mm nidus (VASO-E001). However, the exclusivity of this signature is qualified: Simons et al. (VASO-E031, VASO-E032) showed that endplate noise is also present at non-tender sites within the motor endplate zone, although it is significantly more prevalent at trigger points and entirely absent in taut bands outside the endplate zone. The strongest opposing consideration is that the signal reflects motor endplate hyperactivity rather than anything specific to a unique vascular or myofascial lesion.
+  - claimId: VASO-C192
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      In a controlled rabbit model, Kuan et al. (VASO-E115) demonstrated that local injection of botulinum toxin type A significantly reduced the prevalence of endplate noise in myofascial trigger spots. This shows that the spontaneous electrical activity depends on acetylcholine release from motor nerve terminals. The findings are qualified by Ge et al. (VASO-E116), who note that botulinum toxin cannot distinguish extrafusal from intrafusal cholinergic endplates, though voluntary contraction data suggest an extrafusal origin. The primary limitation is that this has been demonstrated in experimental animal preparations rather than human clinical trials.
+  - claimId: VASO-C003
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      McNulty et al. (VASO-E002) demonstrated in a controlled experiment (n=14) that a purely cognitive stressor (mental arithmetic) selectively increased needle-EMG activity at trapezius trigger points while adjacent control muscle sites remained quiet. This provides direct evidence of a cognitive-autonomic write path to the electrical nidus. The primary limitation is that this finding stems from a single small laboratory study in 1994 that has never been independently replicated using modern high-density electrophysiology. Furthermore, sympathetic facilitation of motor endplate excitability accounts for the data without requiring a vascular storage mechanism.
+  - claimId: VASO-C143
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      The proposition that stress-induced trigger-point SEA represents cutaneous sympathetic vasoconstriction mapped to an angiosome territory is an untested hypothesis formulated in SRC-JHONG-2026A. No evidence record measures skin blood flow or arteriolar diameter concurrently with needle EMG during cognitive stress. Conversely, pharmacologic studies with botulinum toxin (VASO-E115) demonstrate that the electrical signal is generated by cholinergic neuromuscular transmission, directly undermining the claim that the signal represents microvascular constriction.
+  - claimId: VASO-C004
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The assertion that combining sustained pressure with a slow exhalation produces an objective release in seconds relies exclusively on first-person phenomenological reports and practitioner lore (VASO-E014). No time-resolved imaging study has documented a simultaneous drop in tissue stiffness and rise in perfusion locked to the exhale cycle. While physiological correlates for the separate components exist (manual compression and parasympathetic breath slowing), the specific paired two-key release phenomenon remains unmeasured. Proponents point to widespread self-treatment reproducibility, which cannot be distinguished from sensory adaptation or expectation.
+  - claimId: VASO-C194
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      Ge, Fernández-de-las-Peñas, and Arendt-Nielsen (VASO-E119) showed that elevating intrathoracic pressure—a maneuver that reflexively drives sympathetic activation—significantly lowered pressure-pain thresholds at trigger and tender points in shoulder pain patients. This demonstrates that acute sympathetic maneuvers mechanically sensitize trigger points in real time. The main opposing consideration is that threshold testing relies on subjective patient reporting during an unblindable respiratory strain maneuver, which could introduce demand characteristics.
+  - claimId: VASO-C039
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The claim that sustained pressure alone cannot release a knot is contradicted by objective sonographic intervention studies. Landfald et al. (VASO-E067, VASO-E072) demonstrated that ischemic compression protocols completely eliminated 60% of active and 86% of latent gastrocnemius trigger points on elastography without any breathing instruction or manipulation. While Landfald et al. did not monitor spontaneous breathing, the complete absence of a respiratory protocol demonstrates that manual pressure alone is clinically and sonographically effective. Proponents argue that spontaneous exhales may have occurred unrecorded, but the claim of absolute necessity fails.
+  - claimId: VASO-C073
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      The specific sequence predicting that local reperfusion precedes mechanical stiffness reduction during release ("blood first, stiffness second") is an untested theoretical prediction. The critical report audit assigned this prediction a grade D (no direct evidence, VASO-E016). No study in the ledger has concurrently acquired high-speed microvascular Doppler and shear-wave elastography during a release event. Proponents maintain this is the crucial falsification test separating vascular unlatching from skeletal muscle relaxation, but the experiment has never been performed.
+  - claimId: VASO-C005
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Microdialysis sampling by Shah et al. (VASO-E006) demonstrates that active trigger points possess an acidic milieu with elevated substance P, CGRP, and inflammatory mediators. Blinded sonoelastography studies by Ballyns et al. (VASO-E087, VASO-E091) and Landfald et al. (VASO-E071) show robustly increased focal stiffness and larger lesion areas at active sites compared to latent and normal tissue. Doppler ultrasound confirms altered hemodynamics, including elevated pulsatility indices (VASO-E022). The primary qualification is that Doppler resistivity index does not differ (VASO-E024), and some normal tissue displays abnormal flow waveforms (VASO-E026).
+  - claimId: VASO-C006
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      A preregistered, controlled study by Mizrachi et al. (VASO-E008) showed that voluntary attention directed toward an acute histamine skin prick produced roughly 1.5-fold smaller and faster-resolving flare responses compared to distraction, without changes in sympathetic arousal. This establishes that voluntary interoception can modulate peripheral vascular-inflammatory dynamics. The major opposing consideration is that the demonstrated mechanism is a vagal anti-inflammatory reflex unfolding over twenty minutes in skin, which does not evidence multi-second smooth-muscle unlatching in deep muscle tissue.
+  - claimId: VASO-C031
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      Color Doppler ultrasound measurements by Ballyns et al. (VASO-E022) revealed that pulsatile arteries located within 1–2 cm of active upper-trapezius trigger points exhibited a significantly higher pulsatility index (median 8.3) than palpably normal sites (median 3.0, P < .05). The finding is limited by the fact that comparisons were conducted within symptomatic patients lacking an asymptomatic control group (VASO-E026), and pulsatility index exhibited high variance, precluding clean classification of individual sites (VASO-E025). Furthermore, the interrogated vessels were conduit arteries (>1 mm) rather than the local microvasculature.
+  - claimId: VASO-C032
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      In the Doppler evaluation by Ballyns et al. (VASO-E022), retrograde diastolic flow was observed in arteries adjacent to 31% (15 of 49) of palpably normal upper-trapezius sites, compared to 55% at active sites and 40% at latent sites. This directly confirms the quantitative claim. The primary qualification is that all normal sites were sampled from patients suffering from acute cervical pain (VASO-E026), meaning the 31% baseline may reflect regional vascular spillover or underlying dysfunction rather than true healthy physiology.
+  - claimId: VASO-C182
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Ballyns et al. (VASO-E087, VASO-E089, VASO-E104) demonstrated that on vibration sonoelastography, active trigger points exhibited significantly larger stiff-area measurements (mean ± SD, 0.57 ± 0.20 cm²) than latent trigger points (0.36 ± 0.16 cm², P < .01), with ROC analysis yielding an AUC of 0.8. Similar active-versus-latent area differences were confirmed in the gastrocnemius by Landfald et al. (VASO-E085). The main caveat is that examiner palpation determined initial site classification, and single-frequency vibration was used.
+  - claimId: VASO-C187
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Sonoelastography data from Ballyns et al. (VASO-E090, VASO-E104) directly document that palpably normal sites in the upper trapezius had a mean stiff area of 0.17 ± 0.22 cm², which was significantly smaller than active and latent sites (P < .01). The source statement matches the exact quantitative value. The primary qualification is that sonographic normal sites were located within symptomatic cervical pain patients rather than healthy, pain-free control subjects (VASO-E026).

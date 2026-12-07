@@ -1,0 +1,358 @@
+runId: "2026-12-07-check-gpt"
+model: "GPT-5.6 Sol (OpenAI), independent check run"
+date: "2026-12-07"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: unresolved
+  loadBearing: [VASO-C020, VASO-C010, VASO-C011, VASO-C012, VASO-C004, VASO-C005]
+  weakestLinks: [VASO-C021, VASO-C174, VASO-C022, VASO-C143, VASO-C073, VASO-C039]
+  synthesis: >-
+    The ledger establishes several lower-level propositions without establishing
+    the featured attribution. Vascular smooth muscle can maintain force
+    economically through latch behavior in at least some vascular preparations
+    (VASO-C010), hemodynamic state can causally modulate nearby neural activity
+    (VASO-C012), and slow breathing changes global autonomic indices
+    (VASO-C013). Instrumented studies also show that clinically selected
+    trigger-point sites can differ in stiffness, chemistry, and some blood-flow
+    measures (VASO-C005), while psychological or sympathetic challenges alter
+    their electrical activity or tenderness (VASO-C003 and VASO-C194). These
+    observations make a physiological-state account plausible and undermine a
+    simplistic picture in which every knot is merely fixed scar tissue.
+
+    The evidential bridge to the featured mechanism is nevertheless missing,
+    and the available indirect evidence leans against its specific formulation.
+    No record identifies latch-state vascular smooth muscle at a tender point,
+    and VASO-E016 documents the absence of both an objectively imaged
+    seconds-scale release and a measurement assigning the released element to
+    vascular smooth muscle. More importantly, VASO-E020 reports that the
+    available pressurized skeletal-muscle arteriole studies show maintained or
+    rising activation during constriction rather than the low-activation latch
+    signature. VASO-E019 finds no arteriole-level energetic measurement
+    demonstrating the hypothesized economical hold. The electrical nidus is
+    also cholinergically dependent in the rabbit model (VASO-E115), and
+    endplate noise occurs at non-tender endplate-zone sites (VASO-E031). Those
+    findings favor a neuromuscular-endplate generator for the measured EMG,
+    although they do not exclude vascular modulation upstream or the secondary
+    guarding explicitly allowed by VASO-C020.
+
+    The strongest case for the hypothesis is therefore convergent but
+    circumstantial: local stiffness and hemodynamic abnormalities, autonomic
+    modulation of tenderness and EMG, sympathetic vasoconstrictor responses
+    associated with latent points, and an independently real smooth-muscle
+    latch mechanism. The strongest case against it is that none of those facts
+    identifies a latch at the target site, while the closest caliber-specific
+    physiology points to a different maintenance mechanism. Pressure-only
+    compression with no breathing instruction can also make many sonographic
+    foci undetectable, which weighs against breath being a necessary second key,
+    although respiration was uncontrolled and the intervention lasted minutes
+    rather than seconds.
+
+    The case verdict is unresolved rather than mixed because the positive
+    records mainly establish prerequisites and correlates, whereas the decisive
+    attribution has not been measured. It is not presently untestable: the
+    proposed synchronized Doppler, elastography, respiration, EMG, and sham-site
+    experiment directly addresses the gap. The single evidence record whose
+    removal would most change this verdict is VASO-E020, the closest
+    caliber-specific evidence against the latch mechanism. The unresolved
+    verdict survives its removal, but the evidential tilt against VASO-C020
+    would weaken substantially; the case would then rest chiefly on missing
+    direct evidence rather than a mechanistic mismatch.
+  steelman: >-
+    The assessment does not answer the hypothesis's decisive prediction: whether
+    a reproducible, spatially local perfusion rise precedes a stiffness drop
+    within seconds during a felt exhalation-assisted release, while matched
+    pressure-only, breath-only, failed-attempt, and sham-site trials show no such
+    transition.
+claimAssessments:
+  - claimId: VASO-C021
+    verdict: weakly_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E005 demonstrates that vascular pulsations can modulate neural
+      activity, and VASO-E003 establishes a history-dependent vascular holding
+      mechanism, so the claim has biologically plausible components. However,
+      VASO-E017 identifies the missing write–store–read demonstration, and no
+      record shows that distinct expectations or predictions are encoded and
+      later read from vascular states. The strongest opposing consideration is
+      that demonstrated hemodynamic modulation may be ordinary gain control
+      rather than memory or content-bearing participation in mental life.
+  - claimId: VASO-C020
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      Local chemical, stiffness, and Doppler abnormalities are compatible with
+      ischemia, but none identifies latched microvascular smooth muscle.
+      VASO-E020 reports maintained activation rather than a latch signature in
+      pressurized skeletal-muscle arterioles, while VASO-E019 finds no
+      arteriole-level energetic demonstration and VASO-E016 finds no direct
+      latch measurement at a knot. The strongest opposing consideration is that
+      these arteriole studies maintained their stimuli and did not examine
+      tender points, so they cannot exclude a latch under the hypothesis's exact
+      in-vivo conditions.
+  - claimId: VASO-C174
+    verdict: unresolved
+    confidence: moderate
+    reasoning: >-
+      No non-provisional evidence record tests whether vessel tone, a hyaluronan
+      collar, and a fascial-sheet tether jointly maintain a knot. The proposal
+      could accommodate multiple timescales better than a single-element latch,
+      but that flexibility is theoretical rather than measured. The strongest
+      opposing consideration is that none of the three proposed elements has
+      been co-localized or causally manipulated at the same tender point.
+  - claimId: VASO-C022
+    verdict: unresolved
+    confidence: moderate
+    reasoning: >-
+      VASO-E039 provides only an uncoded assertion that traditional maps place
+      knots along selected body regions. No blinded translation, anatomical
+      registration, chance baseline, or comparison across the distinct
+      traditions demonstrates that they map one physiological system. The
+      strongest opposing consideration is the possibility of genuine
+      cross-traditional anatomical convergence, but the supplied records do not
+      distinguish that from post-hoc pattern matching.
+  - claimId: VASO-C010
+    verdict: established
+    confidence: high
+    reasoning: >-
+      VASO-E003 directly supports economical force maintenance through slowly
+      detaching, dephosphorylated latch bridges in smooth muscle. VASO-E021
+      importantly limits generalization by showing that latch behavior varies
+      across vascular phenotypes and may disappear downstream. The strongest
+      opposing consideration therefore narrows the claim's scope but does not
+      defeat its stated capability claim that vascular smooth muscle can latch.
+  - claimId: VASO-C011
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      As a conditional inference, an objectively verified disappearance within
+      seconds would strongly disfavor tissue remodeling as the identity of the
+      disappearing entity. This judgment partly relies on general biological
+      priors about remodeling timescales, because VASO-E035 is an argument and
+      the ledger does not establish the antecedent objectively. The strongest
+      opposing consideration is that rapid mechanical redistribution,
+      measurement artifact, or reversible fascial viscosity could change a
+      measured point without identifying a vascular state.
+  - claimId: VASO-C077
+    verdict: unresolved
+    confidence: moderate
+    reasoning: >-
+      No admitted evidence record measures reversal of fascial densification
+      under pressure, movement, or warmth. The pressure-compression observations
+      concern sonographic trigger-point detectability and do not identify
+      hyaluronan viscosity as the changing variable. The strongest opposing
+      consideration is the biologically plausible reversibility of a viscous
+      extracellular state, but plausibility is not evidence for this claim as
+      stated.
+  - claimId: VASO-C012
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      VASO-E005 supplies direct causal evidence that physiological vascular
+      pressure pulsations modulate nearby neural activity through
+      mechanosensitive channels. VASO-E004 provides the broader hypothesis but
+      adds no experimental weight. The strongest opposing consideration is that
+      the demonstration is in rat central nervous tissue and establishes rapid
+      modulation, not peripheral storage or content-specific neural readout.
+  - claimId: VASO-C013
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E009 reports reproducible slow-breathing effects on respiratory sinus
+      arrhythmia, heart-rate variability, and related autonomic measures
+      consistent with increased parasympathetic influence. This supports a
+      global autonomic shift. The strongest opposing consideration is that the
+      record does not isolate extended exhalation from slow breathing generally
+      and does not establish local parasympathetic control of tender-point
+      vasculature.
+  - claimId: VASO-C030
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      VASO-E011 is a systematic review concluding that manual trigger-point
+      examination had not demonstrated reliability or validity and lacked an
+      accepted reference standard. VASO-E010 documents the peer-reviewed
+      construct dispute, while VASO-E029 and VASO-E078–E081 provide concordant
+      acknowledgments from imaging-oriented studies. The strongest opposing
+      consideration is that instrumented localization may become reliable even
+      when manual palpation is not, but that does not negate the claim about the
+      manual construct.
+  - claimId: VASO-C190
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      Multiple studies in the ledger operationally select palpable tender sites
+      and then record instrumented differences, which supports the limited claim
+      that such sites can be palpated. However, examiner dependence and the lack
+      of a validated reference standard in VASO-E011 substantially weaken the
+      discreteness and reproducibility implied by the wording. The strongest
+      opposing consideration is that a clinician can label a point without
+      different examiners reliably identifying the same point.
+  - claimId: VASO-C191
+    verdict: unresolved
+    confidence: moderate
+    reasoning: >-
+      The provisional prevalence records are absent by rule, while VASO-E108 is
+      only a second-hand estimate for myofascial pain syndrome and VASO-E082
+      concerns two pain-free people in a pain-selected sample. These records do
+      not establish common occurrence of palpable knots across the general
+      population. The strongest opposing consideration is that community
+      tender-point examinations show the phenomenon outside pain clinics, but
+      they are not an unselected knot census.
+  - claimId: VASO-C002
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E001 supports sustained spontaneous activity at a millimeter-scale
+      nidus, and VASO-E031 reports an 11-of-11 versus 4-of-11 versus 0-of-11
+      prevalence gradient across trigger-point, matched endplate-zone, and
+      off-zone taut-band sites. Together they support the compound spatial
+      pattern stated in the claim. The strongest opposing consideration is that
+      the studies were small and unblinded, and the matched comparison indicates
+      that the signal tracks motor endplate geography rather than being unique
+      to trigger points.
+  - claimId: VASO-C192
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E115 directly reports reduced endplate-noise prevalence after
+      botulinum toxin in a rabbit trigger-spot model with a contralateral
+      control. VASO-E116 explains that this establishes cholinergic dependence
+      without distinguishing extrafusal from intrafusal motor endplates. The
+      strongest opposing consideration is that the evidence is an abstract-only
+      animal study without a vehicle-injected control or reported effect size.
+  - claimId: VASO-C003
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E002 reports that mental arithmetic increased needle-EMG activity at
+      trigger points while adjacent sites remained comparatively quiet and
+      generalized muscle tensing was absent. The observation is directly
+      relevant but comes from fourteen participants in the same research lineage
+      as the earlier nidus study. The strongest opposing consideration is that
+      the control sites were not established as matched endplate-zone sites, so
+      site selectivity may reflect electrode placement relative to motor
+      endplates.
+  - claimId: VASO-C143
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      The ledger supports stress-sensitive trigger-point EMG and sympathetic
+      vascular responses to painful stimulation, but no record measures a
+      localized perfusion fall over a trigger point during a cognitive stressor.
+      The identification of the EMG response with regional cutaneous
+      vasoconstriction is therefore untested. The strongest opposing
+      consideration is that sympathetic blockade modestly reduces trigger-spot
+      activity, but it cannot distinguish direct motor effects from a vascular
+      pathway.
+  - claimId: VASO-C004
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      VASO-E014 supplies first-person and practitioner testimony that pressure
+      plus a long exhale produces a felt release within seconds. VASO-E119 shows
+      that a sympathetically activating breathing maneuver can alter
+      trigger-point tenderness on a short timescale, providing a plausible
+      autonomic connection but not a release measurement. The strongest opposing
+      consideration is that no blinded or instrumented record verifies the felt
+      event, its locality, or the added effect of exhalation over pressure alone.
+  - claimId: VASO-C194
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E119 directly reports lower pressure-pain thresholds at trigger and
+      tender points during elevated intrathoracic pressure than during normal
+      respiration in the same patients. This matches the stated directional
+      result. The strongest opposing consideration is that the maneuver and
+      threshold report could not be blinded, its exact implementation is absent
+      from the abstract, and the effect was not unique to trigger points.
+  - claimId: VASO-C039
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The Landfald compression protocol used no breathing instruction,
+      recording, or manipulation, yet VASO-E072 reports that many active and
+      latent foci were no longer sonographically detectable after compression.
+      That is counterevidence to the categorical assertion that pressure without
+      breath manipulation does not release a knot. The strongest opposing
+      consideration is that spontaneous breathing was uncontrolled, the
+      intervention lasted multiple thirty-second rounds, and sonographic
+      disappearance may not be the same endpoint as a felt seconds-scale
+      release.
+  - claimId: VASO-C073
+    verdict: unresolved
+    confidence: high
+    reasoning: >-
+      No evidence record provides synchronized perfusion and stiffness
+      measurements during a breath-assisted release. Existing Doppler and
+      elastography studies compare site classes or measurements across visits,
+      not the temporal order within a release event. The strongest opposing
+      consideration is that vascular reperfusion could plausibly lead mechanical
+      relaxation, but the specific blood-first prediction remains wholly
+      untested.
+  - claimId: VASO-C005
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E006 supports biochemical differences, while VASO-E087–E107 support
+      instrumented stiffness-area differences and VASO-E022 supports a
+      group-level Doppler pulsatility difference. Thus each named measurement
+      domain has some positive evidence. The strongest opposing consideration is
+      that the studies are small or lineage-concentrated, some biochemical
+      changes extend beyond the point, and Doppler indices incompletely
+      discriminate sites and were measured near vessels larger than the
+      hypothesized microvasculature.
+  - claimId: VASO-C006
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E008 reports preregistered within-subject experiments in two cohorts
+      where attention toward histamine-prick sensations produced smaller and
+      faster-resolving responses without differences in several arousal
+      measures. Lidocaine manipulation also supported both sensory and top-down
+      contributions. The strongest opposing consideration is that this is one
+      recent laboratory's acute skin-inflammation model, and unchanged proxies
+      cannot prove that every aspect of sympathetic activity was unchanged.
+  - claimId: VASO-C031
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      VASO-E022 directly reports a higher median Doppler pulsatility index in
+      vessels near active upper-trapezius sites than near palpably normal sites.
+      The observation is an exact group-level result from the cited study. The
+      strongest opposing consideration is the absence of pain-free controls,
+      large variance with poor individual classification, and measurement of
+      vessels within one to two centimeters rather than at the microvascular
+      nidus.
+  - claimId: VASO-C032
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      VASO-E022 directly reports retrograde diastolic flow at 15 palpably normal
+      sites, corresponding to 31 percent, in patients with trigger points
+      elsewhere in the muscle. The claim accurately preserves the important
+      normal-site finding. The strongest opposing consideration is that these
+      were not normal sites in pain-free controls, so the result cannot establish
+      the general baseline prevalence of that waveform.
+  - claimId: VASO-C182
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      VASO-E087 and VASO-E089 provide the stated active-site and latent-site
+      mean areas, while VASO-E092 reports the significant active-greater-than-
+      latent comparison. The evidence directly matches the claim's quantities
+      and direction. The strongest opposing consideration is that this is one
+      palpation-seeded study using a single-frequency vibration-elastography
+      method rather than an independently replicated absolute stiffness
+      measurement.
+  - claimId: VASO-C187
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      VASO-E090 directly reports the mean area of 0.17 ± 0.22 cm² at palpably
+      normal sites, exactly matching the claim. The result is descriptive and
+      does not require a mechanistic interpretation. The strongest opposing
+      consideration is that the sites were located in symptomatic patients and
+      were only palpably normal, so the value should not be generalized to
+      pain-free tissue.

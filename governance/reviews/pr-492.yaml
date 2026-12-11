@@ -1,0 +1,72 @@
+# Review of #492, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 492
+title: "State, Not Scar: the sympathetic primaries blocked since the case opened are read — an alpha-blocker lowers the trigger-point signal by a fifth in rabbits, botulinum shows it cholinergic, and a strain"
+url: https://github.com/ejhong/aletheia/pull/492
+outcome: merged
+outcomeAt: 2026-12-07T21:34:06Z
+cases:
+  - vasocomputation
+rounds:
+  - commit: 52e197765c7e8e5ffa770e9757ac95b5c42a013d
+    date: 2026-12-07
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "VASO-C194, VASO-E119, the assessment synthesis, and the article’s opening and “The breath question”: replace definitive language such as “the sympathetic system reaches these points” and “a sympathetic channel from breath to knot” with the narrower finding that pressure-pain thresholds fell during an unblinded elevated-intrathoracic-pressure manoeuvre. The abstract does not report the distant control result, and neither localization nor a sympathetic mechanism is established independently of the authors’ interpretation."
+          - "VASO-E117: remove VASO-C193 from its claimIds or classify that linkage as qualifying/context. Zhang reports a smaller local flow rise or a distant fall relative to a non-trigger injection, but does not compare the response with breath-hold as C193 requires; VASO-E118 supplies that comparison."
+          - "VASO-E115/VASO-C192 and the article’s nidus paragraph: soften “its generator sits where nerve meets muscle, not in a vessel wall” to an acetylcholine-dependent signal consistent with a neuromuscular endplate generator. The abstract-only botulinum result supports cholinergic dependence but does not by itself exclude indirect effects or fully localize the generator."
+        summary: The change substantially improves the case by retrieving several previously blocked primary abstracts, recording their limitations and shared laboratory lineages, and incorporating useful pharmacological, vascular, and tenderness findings without upgrading the overall verdict. It also sharpens the research agenda and gives conventional guarding a fairer account. Some narrative statements turn suggestive, unblinded findings into a more definite localized sympathetic pathway than the records establish, but the explicit caveats and overall evidential gain leave the site better.
+        cost:
+          inputTokens: 28796
+          outputTokens: 2428
+          usd: 0.163744
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - In VASO-E119 / VASO-C194 (Ge et al. 2006), obtain the full text to confirm whether pressure-pain thresholds changed at the distant control site (tibialis anterior) during elevated intrathoracic pressure, establishing whether the sympathetic sensitisation was body-wide or specific to tender areas.
+          - In sources.yaml for SRC-CHEN-1998, SRC-KUAN-2002, SRC-ZHANG-2009, SRC-KIMURA-2009, and SRC-GE-2006, the url field points to an Europe PMC XML search query rather than a reader-accessible landing page; consider linking to the human-readable Europe PMC abstract page (e.g., https://europepmc.org/article/MED/<PMID>) while preserving the API query in provenance notes.
+          - In the article's 'The breath question' section, clarify that elevated intrathoracic pressure (EITP, such as a Valsalva manoeuvre) differs mechanically and hemodynamically from a simple breath-hold or slow exhalation, to prevent readers from conflating distinct respiratory manoeuvres.
+        summary: This change unblocks and integrates six key primary sources that had been inaccessible since the case was opened, relying on structured abstracts via Europe PMC and a full text from PMC. The operator carefully assesses the animal and human autonomic findings—marking phentolamine's modest effect as qualifying rather than confirming, identifying the cholinergic nature of endplate noise, and incorporating the Aalborg sympathetic-breath studies without overclaiming. The case verdict appropriately remains unresolved while the evidentiary foundation and research agenda are significantly sharpened.
+        cost:
+          inputTokens: 31578
+          outputTokens: 1423
+          usd: 0.02902
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "Full texts of SRC-GE-2006 and SRC-KIMURA-2009 (and the other abstract-only primaries): promote or further qualify VASO-E119/VASO-C194 and VASO-E117–E118/VASO-C193 once the manoeuvre, duration, control-point result, and effect sizes are seen; the site-specificity of both claims still hangs on those details."
+          - "VASO-R012 / Hubbard 1996: still blocked; the human phentolamine series and the curare statement remain half-quoted against Kuan’s botulinum result (VASO-E115). Retry or mark the curare-versus-botulinum conflict explicitly in the nidus section until that primary is read."
+          - "edition-2026-12-07-211044: trim back under the 2,500-word target (now 2,981). The new nidus and breath paragraphs earn their place; cut elsewhere so the added sympathetic evidence does not cost readability."
+        summary: This change finally reads the long-blocked autonomic primaries the case had named since opening—Chen 1998, Kuan 2002, Zhang 2009, Kimura 2009, Ge 2006, and Ge 2011—adds eight carefully limited evidence records and three new claims, and restates the judgment without moving the case or any prior featured claim. The new material is graded and told as sympathetic coupling usable by every account, not as a latch, with abstract-only limits, single-lab clustering, and the still-blocked Hubbard/Banks items left explicit. That leaves a truth-seeking reader better evidenced on the nidus generator, breath-to-tenderness channel, and skin-flow reflexes, with a sharper next crux (VASO-R106), and nothing true dropped.
+        cost:
+          inputTokens: 29295
+          outputTokens: 403
+          usd: 0.061354
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "Hubbard 1996 was not retried even though the route found this session (Europe PMC EXT_ID:<PMID>) is exactly the kind that would reach a MEDLINE-indexed 1996 paper. The curare-versus-botulinum conflict on which VASO-C192's framing leans is currently half-quoted: the botulinum side (Hong's lab, whose stated aim was confirming an acetylcholine account) is read and the curare side is an unread disposition row. Retry it through Europe PMC before the next assessment leans harder on the cholinergic generator."
+          - The operator's log says "eight evidence records" but the diff and the evidence section show seven (VASO-E113 through E119). Correct the count so the session record matches the ledger.
+          - "Two small telling losses in the edition: the guarding account's dropped prediction that release 'sparks' are overbreathing tingling tracking carbon dioxide (present in the 2026-09-30 edition's guarding section and conventional-account bullet list, gone from edition-2026-12-07-211044), which slightly thins the rival account's predictive content; and the article now sits at 2,981 words against the 2,500 target, with 'Where the case standing' largely restating the steelman — tighten both in a later pass."
+        summary: The change unblocks five primary studies the case had marked unreadable since its first pass, reading them as Europe PMC abstracts with honest abstract-only labels, one-lab independence grouping, and graded direction choices (the phentolamine result is recorded as qualifying, not supporting, the claim it was sought for). The case verdict stays unresolved, no featured claim moves grade, two new provisional claims are hedged with their real limits, and the article's new paragraphs tell the coupling reading without claiming a latch; the blind panel's seats are displayed beside the standing and all fall within one step of the draft. Nothing true of substance is lost, no harm is identifiable, and the site is better evidenced and more current for a truth-seeking reader.
+        cost:
+          inputTokens: 30312
+          outputTokens: 4589
+          usd: 0.006841
+harvestedAt: 2026-12-11T00:42:50.380Z

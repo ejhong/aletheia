@@ -261,7 +261,11 @@
     original paper's authors at the site in 2007: "All agreed that blind
     splits of samples would be collected and one set sent to JK, and the
     other to T. Surovell" (the acknowledgments record that "James Kennett
-    carried out some of the lab analyses"). In the split the paper reports, "the
+    carried out some of the lab analyses"). The two splits: "Analysis for
+    magnetic microspheres in one split, reported elsewhere, produced very
+    low to nonexistent levels throughout the section." In the split the paper
+    reports, analysed by James Kennett ("recovery of magnetic spheres by JK
+    was very low with a single outstanding exception"), "the
     levels of magnetic microspherules and nanodiamonds are low or
     nonexistent at, below, and above the YDB with the notable exception of
     a sample <11,500 cal years old. In that sample the claimed impact
@@ -274,14 +278,14 @@
     found — boundary unremarkable, bigger peak elsewhere — is what
     background-plus-selective-emphasis looks like. One principal site
     limits its geographic reach; nothing limits its methodological lesson.
-  exactLocator: "Abstract; Methods (first paragraph); Acknowledgments (PLOS ONE 11(7): e0155470)"
+  exactLocator: "Abstract; Methods (first paragraph); Results; Discussion; Acknowledgments (PLOS ONE 11(7): e0155470)"
   limitations:
     - "One site (Lubbock Lake); proponents (Firestone; LeCompte et al.) criticise its sampling intervals, which the paper answers in its Discussion."
-    - "The microspherule count in one laboratory's split is, by the abstract's own words, reported elsewhere; this paper reports the other split's spherule and nanodiamond counts."
-    - "The paper's conclusions also say one laboratory's data show significantly elevated levels of purported proxies in the post-boundary sample; the test cuts against the boundary's uniqueness, not against the existence of the particles."
+    - "The two-to-four-orders-of-magnitude peak in the post-boundary sample comes from the split James Kennett's laboratory analysed; the other split (Surovell's), reported elsewhere, found microspheres at very low to nonexistent levels throughout, and the Discussion says Surovell recovered spheres 'in low abundances, broadly similar to JK except for the uppermost sample'."
+    - "The test cuts against the boundary's uniqueness, not against the existence of the particles."
   reviewState: ai_extracted
   origin:
-    ref: "Holliday et al. 2016, abstract read through scripts/site.ts read (journals.plos.org), 2026-11-02; record first extracted 2026-08-22 from the YDIH research report"
+    ref: "Holliday et al. 2016, full text read through scripts/site.ts read (journals.plos.org), 2026-11-02, and again 2026-12-11 (session 2026-12-11-session-site-002138), which added the two splits' attribution; record first extracted 2026-08-22 from the YDIH research report"
     extractedBy: "Claude Opus 5.5 (operator), session 2026-11-02-session-site-171410"
     runId: "2026-11-02-session-site-171410"
     date: "2026-11-02"
@@ -323,25 +327,377 @@
   direction: undermines
   strength: strong
   sourceStatement: >-
-    Transmission-electron-microscopy and electron-diffraction re-examination
-    found no nanodiamonds in the tested Younger Dryas sediments and
-    concluded that particles previously identified as impact-diagnostic
-    hexagonal diamond (lonsdaleite) were misidentified — consistent instead
-    with aggregates of graphene/graphane-family sheets.
+    Carbon spherules, microcharcoal and glassy carbon from the base of the
+    black mat at Murray Springs, Arizona, from Arlington Canyon on Santa Rosa
+    Island, California (the localities where nanodiamonds had been
+    reported), and from older and modern material were examined by electron
+    diffraction: "Between 262 and 545 submicrometer-sized particles per TEM
+    mount (2,200 particles total) were individually characterized by TEM
+    selected-area electron diffraction to identify their structure."
+    "Neither cubic nor hexagonal diamond was identified in any of the
+    samples." The conclusion: "Importantly, we observe no nanodiamonds in
+    any Bølling–Ållerod-YD-boundary sediments examined in this study. It is
+    possible nanodiamonds occur inhomogeneously and only in some of the
+    YD-boundary carbons and hence are not observed in our study."
   editorInference: >-
-    A direct, specialist-level challenge to the identification itself, aimed
-    at the diagnostically crucial form. Later proponent reports at other
-    sites keep the existence question open; the shock-diagnostic lonsdaleite
-    call has never been independently confirmed.
-  exactLocator: "PNAS 107(37): 16043–16047"
+    A specialist null result at two of the sites where the diamonds were
+    first reported. What it tests is the carbon particles, not the bulk
+    sediment, and the authors themselves leave room for patchy occurrence;
+    it weighs against the reported occurrences being reproducible from the
+    same localities, not against nanodiamonds existing in boundary
+    sediments elsewhere.
+  exactLocator: "Results and Discussion (first paragraph); Conclusion; Materials and Methods (PNAS 107(37): 16043–16047; PMC2941276)"
   limitations:
-    - "Tested specific sediments; proponents argue other sites and preparations still show diamonds, so the negative does not automatically generalize."
+    - "Examined crushed carbon particles (microcharcoal, carbon spherules, glassy carbon), not whole-sediment digestions; the proponents' 2014 synthesis (Kinzie et al.) answers that diamonds at Murray Springs were reported from bulk sediment and that charcoal has never been reported to hold them."
+    - "The proponents also say (Kinzie et al. 2014, citing Wittke et al. 2013) that the Arlington Canyon samples came from sections up to 7 km from the original locality; the authors' own radiocarbon dates spread over more than 5,000 years in the sequence the proponents had dated within a few centuries. This ledger has not read Wittke et al. 2013."
+    - "The Murray Springs specimen was not radiocarbon-dated by the authors; its age is taken from published dates on the black mat's base."
   reviewState: ai_extracted
   origin:
-    ref: "YDIH research report §nanodiamonds"
-    extractedBy: "Fable (AI agent)"
-    runId: "ydih-extract-2026-08"
-    date: "2026-08-22"
+    ref: "Daulton, Pinter & Scott 2010, read in full through scripts/site.ts read (PMC2941276), 2026-12-11; record first extracted 2026-08-22 from the YDIH research report"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E047
+  title: "Daulton et al. 2010: the 2009 'lonsdaleite' patterns match graphene/graphane aggregates"
+  claimIds: [YDIH-C509]
+  sourceId: SRC-DAULTON-2010
+  direction: undermines
+  strength: strong
+  sourceStatement: >-
+    Reanalysing the diffraction patterns published in 2009 as hexagonal
+    diamond, the paper reports that they "are clearly missing many
+    relatively intense 2H diamond reflections, e.g., the (101) and (102)"
+    and that "close inspection of those patterns reveals asymmetric doubled
+    diffraction lines that match closely to those of graphene/graphane
+    aggregates and are inconsistent with 2H diamond." It adds that such
+    aggregates were "shown here to be ubiquitous in several types of
+    carbon-rich materials from sediments (dated from before the YD to the
+    present)".
+  editorInference: >-
+    The shock polytype is the one form of nanodiamond that would point
+    specifically to an impact, and this is a direct crystallographic
+    challenge to its identification, made on the proponents' own published
+    patterns. It does not depend on the sampling dispute, because it
+    reanalyses the 2009 figures themselves.
+  exactLocator: "Results and Discussion (paragraph on 2H hexagonal diamond); Conclusion (PNAS 107(37): 16043–16047; PMC2941276)"
+  limitations:
+    - "Addresses the patterns published in Kennett et al. 2009 (PNAS); later proponent images of 'lonsdaleite-like' crystals (Kinzie et al. 2014) are not covered by this reanalysis."
+  reviewState: ai_extracted
+  origin:
+    ref: "Daulton, Pinter & Scott 2010, read in full through scripts/site.ts read (PMC2941276), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E048
+  title: "Kennett et al. 2009 (PNAS): lonsdaleite reported at Arlington Canyon"
+  claimIds: [YDIH-C509]
+  sourceId: SRC-KENNETT-DJ-2009-PNAS
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    "Here, we report the presence of shock-synthesized hexagonal
+    nanodiamonds (lonsdaleite) in YDB sediments dating to ≈12,950 ± 50 cal
+    BP at Arlington Canyon, Santa Rosa Island, California. Lonsdaleite is
+    known on Earth only in meteorites and impact craters, and its presence
+    strongly supports a cosmic impact event, further strengthened by its
+    co-occurrence with other nanometer-sized diamond polymorphs (n-diamonds
+    and cubics)."
+  editorInference: >-
+    The report that made the nanodiamonds matter: if the hexagonal form were
+    there, it would be the impact-specific marker the hypothesis otherwise
+    lacks. Graded weak because its identification was challenged on its own
+    published patterns and, in part, conceded by its authors' team (see the
+    2014 synthesis below), and no laboratory outside the team has found
+    lonsdaleite in boundary sediment.
+  exactLocator: "Abstract (PNAS 106(31): 12623–12628; PMC2722287)"
+  limitations:
+    - "One site, from the proponent team; the identification rests on electron diffraction of a few particles."
+    - "Its claim that lonsdaleite occurs on Earth only with meteorites and impacts is itself contested in the later literature (van Hoesel et al. 2012 note it can form in small quantities by vapour deposition)."
+  reviewState: ai_extracted
+  origin:
+    ref: "Kennett et al. 2009 (PNAS), read through scripts/site.ts read (PMC2722287), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E049
+  title: "Kinzie et al. 2014: the proponents call their lonsdaleite identification provisional"
+  claimIds: [YDIH-C509]
+  sourceId: SRC-KINZIE-2014
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    The proponent team's 2014 synthesis says of the crystals it calls
+    "lonsdaleite-like" that "these crystals are too rare to allow
+    definitive identification" and that they "may be some unidentified,
+    diamond-like carbon allotrope." Of the 2009 report, it agrees "that the
+    one cluster of nanoparticles in figure 2 D – 2 F of the latter paper
+    appears to consist of" graphene-graphane aggregates, while holding that
+    for the 2009 paper's other crystal "there is no current evidence that
+    excludes the" possibility that it is lonsdaleite.
+  editorInference: >-
+    The proponents' own retreat on the one diagnostic form: one of the 2009
+    identifications conceded, the rest renamed "lonsdaleite-like" and called
+    provisional. That leaves the shock polytype asserted by no one as
+    established, and found by no laboratory outside the team.
+  exactLocator: "pp. 19–20 of the PDF (journal pp. 491–492), 'Identification of Lonsdaleite-Like Crystals' and 'Angular Lonsdaleite-Like Crystals' (J. Geol. 122(5))"
+  limitations:
+    - "The team continues to report lonsdaleite-like crystals at several sites, including Greenland ice, and states its measured spacing (2.18 Å) distinguishes them from graphene (2.13 Å)."
+  reviewState: ai_extracted
+  origin:
+    ref: "Kinzie et al. 2014, read through scripts/site.ts read (escholarship.org deposited copy of the published article), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E050
+  title: "Kinzie et al. 2014: a nanodiamond peak reported in 24 sections"
+  claimIds: [YDIH-C003, YDIH-C510]
+  sourceId: SRC-KINZIE-2014
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    "In 24 dated stratigraphic sections in 10 countries of the Northern
+    Hemisphere, the YDB layer contains a clearly defined abundance peak in
+    nanodiamonds (NDs), a major cosmic-impact proxy." "The ND abundances in
+    bulk YDB sediments ranged up to ≈ 500 ppb (mean: 200 ppb) and that in
+    carbon spherules up to ≈ 3700 ppb (mean: ≈ 750 ppb); 138 of 205
+    sediment samples (67%) contained no detectable NDs. Isotopic evidence
+    indicates that YDB NDs were produced from terrestrial carbon, as with
+    other impact diamonds, and were not derived from the impactor itself."
+  editorInference: >-
+    The proponents' strongest statement of the nanodiamond layer: a peak at
+    the boundary in 24 sections, with most other samples empty. It is the
+    team's own counts, made with its own protocol, and it concedes the
+    diamonds' carbon is terrestrial, so their extraterrestrial meaning must
+    come from how they formed, not from what they are made of.
+  exactLocator: "Abstract, p. 3 of the PDF (journal p. 475) (J. Geol. 122(5): 475–506)"
+  limitations:
+    - "Proponent-team counts with the team's protocol; independent laboratories have both found (Tian et al. 2011; Bement et al. 2014) and failed to find (Daulton et al. 2010; the split analysed in Holliday et al. 2016) the peaks."
+    - "Which horizon counts as the boundary at each section is assigned by the same team, the circularity problem recorded under the synchrony claim."
+  reviewState: ai_extracted
+  origin:
+    ref: "Kinzie et al. 2014, read through scripts/site.ts read (escholarship.org deposited copy of the published article), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E051
+  title: "Tian et al. 2011: cubic nanodiamonds in the Lommel black layer, none above or below, no lonsdaleite"
+  claimIds: [YDIH-C003, YDIH-C510]
+  sourceId: SRC-TIAN-2011
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    At Lommel, Belgium, in the black layer taken as the Younger Dryas
+    boundary: "Cubic diamond nanoparticles are found in large numbers."
+    "No such particles are found in the overlying silt and clay or in the
+    underlying fine sands." On the shock form, the authors "deliberately
+    looked for hexagonal diffraction patterns with the proper lattice
+    parameters in our samples. However, no indications of such a structure
+    were found". Their conclusion: "The combination of these characteristics
+    does not yield unique evidence for an exogenic impact related to the
+    investigated layer."
+  editorInference: >-
+    The first independent confirmation that nanodiamonds occur in a
+    boundary-age layer and are confined to it at that site. The same
+    laboratory found no hexagonal diamond and read the particles' growth
+    features and carbon as compatible with terrestrial processes, so the
+    occurrence is confirmed while its meaning is left open.
+  exactLocator: "Abstract; Results (first paragraph and paragraph on hexagonal patterns); Discussion (PNAS 108(1): 40–44; PMC3017148)"
+  limitations:
+    - "No age control is presented for the Lommel layer in this paper (van Hoesel et al. 2012 make the point); its boundary age rests on regional correlation of the Usselo horizon."
+    - "Concentrations are not quantified, and the layers above and below were examined by the same TEM methods but not counted."
+    - "Its non-finding of lonsdaleite also counts against YDIH-C509 at this site."
+  reviewState: ai_extracted
+  origin:
+    ref: "Tian, Schryvers & Claeys 2011, read in full through scripts/site.ts read (PMC3017148), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E052
+  title: "Bement et al. 2014: the Bull Creek boundary spike confirmed by a second team"
+  claimIds: [YDIH-C003]
+  sourceId: SRC-BEMENT-2014
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    "The earlier report of an abundance spike of nds in the Bull Creek I
+    Younger Dryas boundary soil is confirmed, although no pure cubic
+    diamonds were identified." "Our study identified a nd spike of 190 ppm
+    immediately below a soil horizon interpreted as the YDB, diminishing to
+    1.9 ppm immediately above this soil boundary." The analysis
+    "followed protocols provided by Allen West".
+  editorInference: >-
+    A second group outside the original team reproduced the boundary spike
+    at a site the proponents had reported, using their protocol. It
+    confirms the occurrence; it says nothing yet about specificity, which
+    the same paper tests (next record).
+  exactLocator: "Abstract; Conclusion; Methods (PNAS 111(5): 1726–1731; PMC3918833)"
+  limitations:
+    - "Used the proponents' extraction protocol, so it is a replication of the result, not an independent check of the method."
+    - "The diamonds found were mostly n-diamond, not the cubic form earlier reported there; the authors attribute their far higher concentrations (ppm against the earlier ppb) to flotation rather than sieving."
+    - "Chronology from bulk soil-carbon radiocarbon ages, which the authors call inexact."
+  reviewState: ai_extracted
+  origin:
+    ref: "Bement et al. 2014, read in full through scripts/site.ts read (PMC3918833), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E053
+  title: "Bement et al. 2014: an identical nanodiamond spike in late-Holocene soil"
+  claimIds: [YDIH-C510]
+  sourceId: SRC-BEMENT-2014
+  direction: undermines
+  strength: strong
+  sourceStatement: >-
+    Across 49 samples from the Last Glacial Maximum to the present: "An
+    additional nd spike is found in deposits of late Holocene through the
+    modern age, indicating nds are not unique to the Younger Dryas
+    boundary. Nd distributions do not correlate with depositional
+    environment, pedogenesis, climate perturbations, periods of surface
+    stability, or cultural activity." The conclusion: "Our findings also
+    identified identical high quantities (190 ppm) of n-diamonds in
+    late-Holocene through present-age deposits at BCI." And: "If an ET source
+    or trigger is to be considered for the YDB spike in nds, then similar
+    consideration would be needed for the late Holocene spike."
+  editorInference: >-
+    The test the boundary peak most needed: sampling the whole sequence, not
+    just around the target horizon. Run with the proponents' own protocol,
+    it found the boundary's abundance matched in soil a few thousand years
+    old. A peak that recurs at a level no one proposes as an impact cannot
+    by its abundance alone mark one.
+  exactLocator: "Abstract; Results ('Nanodiamond Distribution in Space and Time'); Conclusion (PNAS 111(5): 1726–1731; PMC3918833)"
+  limitations:
+    - "One drainage; the authors do not identify the source of either spike and mention documented late-Holocene impacts in the region without testing them."
+    - "Rank-3 abundance (190 ppm) is a binned category; three samples reached it."
+  reviewState: ai_extracted
+  origin:
+    ref: "Bement et al. 2014, read in full through scripts/site.ts read (PMC3918833), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E054
+  title: "Bement et al. 2014: suspected hexagonal diamonds were graphene/graphane"
+  claimIds: [YDIH-C509]
+  sourceId: SRC-BEMENT-2014
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    "The lack of hexagonal nds suggests Bull Creek I is not near any impact
+    site. Potential hexagonal nds at Bull Creek were found to be more
+    consistent with graphene/graphane." In the Results: "No hex nds were
+    found in BC deposits."
+  editorInference: >-
+    A second team outside the original group, working at a boundary site
+    with the proponents' protocol, met the same look-alike Daulton et al.
+    described and resolved it the same way.
+  exactLocator: "Abstract; Results (paragraph on grain sizes) (PNAS 111(5): 1726–1731; PMC3918833)"
+  limitations:
+    - "The authors read the absence as distance from an impact site, not as evidence against an impact; the record bears on the identification claim, not on whether an impact occurred."
+  reviewState: ai_extracted
+  origin:
+    ref: "Bement et al. 2014, read in full through scripts/site.ts read (PMC3918833), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E055
+  title: "van Hoesel et al. 2012: cubic nanodiamonds at Usselo, two centuries after the onset, no lonsdaleite"
+  claimIds: [YDIH-C510, YDIH-C509]
+  sourceId: SRC-VANHOESEL-2012
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    "In addition we present evidence for the occurrence of cubic diamond in
+    glass-like carbon. No lonsdaleite was found." Particles resembling the
+    2009 'lonsdaleite' gave patterns "more consistent with graphene–graphane
+    aggregates instead". From fourteen dated charcoal particles, "The
+    wildfire thus occurred up to two centuries after the onset of the YD",
+    and in conclusion "our nanodiamonds are two centuries younger then the
+    diamonds reported by Kennett et al." The authors add: "We analyzed
+    several hundred particles in the TEM, representing only a fraction of
+    the glass-like carbon in the samples, but only found less than a
+    handful of possible nanodiamonds."
+  editorInference: >-
+    Nanodiamonds in a European horizon long treated as boundary-equivalent,
+    but in wildfire products dated after the onset, which places a diamond
+    occurrence away from the proposed event. With Bement et al.'s
+    late-Holocene spike, it shows nanodiamonds turning up at times no one
+    proposes as an impact.
+  exactLocator: "Abstract; Results (TEM paragraphs); Discussion ('Wildfires', 'Origin of the Nanodiamonds'); Conclusions (PNAS 109(20): 7648–7653; PMC3356666)"
+  limitations:
+    - "The diamonds' age is inferred from the wildfire charcoal; the authors say they cannot exclude that the diamonds merely adhered to the glass-like carbon."
+    - "A handful of particles, not a measured abundance; it shows occurrence after the onset, not a peak."
+    - "Charcoal ages predate the fire by an unknown inbuilt age, so 'up to two centuries' is a maximum for the youngest particle."
+  reviewState: ai_extracted
+  origin:
+    ref: "van Hoesel et al. 2012, read in full through scripts/site.ts read (PMC3356666), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E056
+  title: "The 2016 blind test: nanodiamonds absent at the boundary, abundant in younger sediment"
+  claimIds: [YDIH-C510, YDIH-C003]
+  sourceId: SRC-HOLLIDAY-2016
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    In the split analysed by James Kennett's laboratory at Lubbock Lake:
+    "nanodiamonds are absent or at very low levels with the exception of the
+    sample from 2B. The uppermost sample yielded nanodiamonds at a level
+    several orders of magnitude larger than any of the other samples". That
+    peak lies "at a stratigraphic level dated ≤11,500 cal yrs BP, at least
+    1300 years younger than the YDB."
+  editorInference: >-
+    The one blind test, analysed by a proponent laboratory, put the
+    nanodiamond peak more than a millennium above the boundary, not at it.
+    At this site the boundary-specific peak did not appear.
+  exactLocator: "Results (nanodiamond paragraph) (PLOS ONE 11(7): e0155470)"
+  limitations:
+    - "One site and one laboratory's nanodiamond counts; proponents criticise the sampling intervals."
+  reviewState: ai_extracted
+  origin:
+    ref: "Holliday et al. 2016, read in full through scripts/site.ts read (journals.plos.org), 2026-12-11"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+
+- id: YDIH-E057
+  title: "Kennett et al. 2026: nanodiamonds and other proxies reported in a Greenland ice-margin sequence (not yet read)"
+  claimIds: [YDIH-C003]
+  sourceId: SRC-KENNETT-2026-ACI
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    Not read. Crossref's record gives the title as reporting
+    platinum-group elements, shocked quartz and nanodiamonds in a Greenland
+    ice-margin sequence at the Younger Dryas onset. Nothing beyond the title
+    is recorded here until the text is read.
+  editorInference: >-
+    A 2026 proponent-team paper bearing directly on the nanodiamond and
+    platinum claims, entered so it is not overlooked; it carries no weight
+    until read.
+  limitations:
+    - "Provisional: the text could not be read this session."
+  reviewState: provisional
+  provisional:
+    since: "2026-12-11"
+    exists: "DOI 10.14293/ACI.2026.0007 has a Crossref record (Airbursts and Cratering Impacts 4(1), 32 authors, CC BY 4.0) linking a ScienceOpen PDF."
+    reason: "ScienceOpen returned HTTP 403 to the reading tool for the hosted page and the PDF; the Wayback capture of the PDF returned 429, then failed."
+    route: "Read https://web.archive.org/web/20260917031424/https://www.scienceopen.com/document_file/cd4886d6-5a84-4454-8e31-c48cb4e6239f/ScienceOpen/aci20260007.pdf through scripts/site.ts read, or the ScienceOpen PDF when it answers; extract, then promote."
+    by: "2026-12-11-session-site-002138"
+  origin:
+    ref: "Crossref metadata for 10.14293/ACI.2026.0007, 2026-12-11; text not read"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
 
 # ── Melt products ───────────────────────────────────────────────────────────
 
@@ -670,13 +1026,15 @@
     proxy-rich layer at Lake Cuitzeo is the same age as the YDB layer at
     well-dated sites."
   editorInference: >-
-    The circularity objection, in the proponents' own text. At this site
-    the age of the proxy layer was chosen among models by its fit to the
-    Younger Dryas climate transition, so the site cannot then count as
-    independent evidence that the layer and the climate change are
-    synchronous. The paper ranks the site low, which is to its credit; the
-    point is that its synchrony at this site is an assumption, not a
-    result.
+    The circularity objection, in narrower form, in the proponents' own
+    text. At this site the paper chose among age models by their fit to the
+    local and regional paleoclimatic record, which includes the Younger
+    Dryas transition itself, so this site cannot independently demonstrate
+    that the proxy layer and the climate change are synchronous. Whether
+    those paleoclimatic constraints were dated independently of the
+    transition was not established in this ledger; the point is only that
+    the site's agreement with the others was not obtained from its own
+    dates. The paper ranks the site low, which is to its credit.
   exactLocator: "Results, 'Lake Cuitzeo, Mexico' (PNAS 112(32): E4344–E4353; PMC4538614)"
   limitations:
     - "One of 23 sequences, and one the paper itself ranks low; it shows the method can import the conclusion, not that every site does."

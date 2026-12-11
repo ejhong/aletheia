@@ -163,18 +163,52 @@
 
 - id: YDIH-C003
   statement: >-
-    Nanodiamond-rich layers, including reported hexagonal lonsdaleite, occur in Younger Dryas boundary sediments at multiple sites.
+    Nanodiamonds (cubic diamond or its n-diamond variant) occur at elevated abundance in sediments assigned to the Younger Dryas boundary at multiple sites.
   theme: proxies
   rung: observation
   claimType: measurement
   reviewState: ai_extracted
   origin:
-    ref: "YDIH research report — nanodiamonds section; Kennett et al. 2009; Daulton et al. 2010"
+    ref: "YDIH research report — nanodiamonds section; Kennett et al. 2009; Daulton et al. 2010. Narrowed 2026-12-11 (session 2026-12-11-session-site-002138): the former wording also asserted lonsdaleite, now its own claim (YDIH-C509), and whether the peaks are unique to the boundary is YDIH-C510."
     extractedBy: "Fable (AI agent)"
     runId: "ydih-extract-2026-08"
     date: "2026-08-22"
   parentClaimIds: [ YDIH-C011 ]
   dependsOnClaimIds: []
+
+- id: YDIH-C509
+  statement: >-
+    Hexagonal diamond (lonsdaleite), a polytype formed in nature by shock, has been identified in Younger Dryas boundary sediments.
+  theme: proxies
+  rung: observation
+  claimType: measurement
+  reviewState: ai_extracted
+  sourceAnchor:
+    locator: "Abstract (PNAS 106(31): 12623–12628; PMC2722287)"
+    quote: "Here, we report the presence of shock-synthesized hexagonal nanodiamonds (lonsdaleite) in YDB sediments"
+    sourceId: SRC-KENNETT-DJ-2009-PNAS
+  origin:
+    ref: "Split from YDIH-C003; Kennett et al. 2009 (PNAS), Daulton et al. 2010 and Kinzie et al. 2014, read this session"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+  parentClaimIds: [ YDIH-C011 ]
+  dependsOnClaimIds: []
+
+- id: YDIH-C510
+  statement: >-
+    Where nanodiamond abundance has been measured through a sequence, the boundary-layer peak is unique to it: comparable abundances do not occur at other levels of the same sequence.
+  theme: proxies
+  rung: observation
+  claimType: measurement
+  reviewState: ai_extracted
+  origin:
+    ref: "Split from YDIH-C003; Bement et al. 2014, Holliday et al. 2016, Tian et al. 2011, van Hoesel et al. 2012 and Kinzie et al. 2014, read this session"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-11-session-site-002138"
+    runId: "2026-12-11-session-site-002138"
+    date: "2026-12-11"
+  parentClaimIds: [ YDIH-C011 ]
+  dependsOnClaimIds: [ YDIH-C003 ]
 
 - id: YDIH-C004
   statement: >-

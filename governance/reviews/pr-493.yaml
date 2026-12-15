@@ -1,0 +1,72 @@
+# Review of #493, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 493
+title: "Fire From the Sky: the nanodiamonds read from six papers — found at the boundary by two outside teams, but matched in late-Holocene soil and never in their shock form; the draft verdict moves to contr"
+url: https://github.com/ejhong/aletheia/pull/493
+outcome: merged
+outcomeAt: 2026-12-11T00:58:03Z
+cases:
+  - ydih
+rounds:
+  - commit: 3cf597e09933759c20560066e7b6131f2ba4985a
+    date: 2026-12-11
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "YDIH-C510, YDIH-E055, its assessment, and the article’s nanodiamond section: reserve “whole-sequence counts” and “comparable peaks elsewhere” for evidence that measured abundance across a sequence. Bement and Holliday support that proposition; van Hoesel found only a handful of diamonds in dated wildfire material, and Tian examined adjacent layers without quantitative counts, so E055 should not directly undermine C510 as presently worded."
+          - "YDIH-C509 and the article’s description of lonsdaleite: make the atomic claim solely that particles were identified as hexagonal diamond, and move its shock significance into a qualified inference. The ledger itself notes possible non-impact formation by vapour deposition, so “the form that in nature comes from shock” is too categorical."
+          - "YDIH-C003 and historical assessments: do not let judgments made on the old compound proposition appear to concern the newly narrowed occurrence-only claim. Either assign the narrowed proposition a new ID and retire/supersede C003, or ensure every historical assessment displays the claim wording it actually judged."
+        summary: The change substantially improves the case by replacing summary-derived nanodiamond records with primary-paper evidence, correcting the former false impression that outside teams found no diamonds, splitting occurrence from shock-form identification and boundary specificity, and presenting serious proponent replies and limitations. The move to contradicted is argued from multiple failed or nonspecific predictions, is explicitly bounded rather than treated as proof that no extraterrestrial input occurred, and matches the independent panel. Some statements overclassify sparse occurrence evidence as whole-sequence abundance testing, but the net evidential and editorial gain is clear.
+        cost:
+          inputTokens: 33091
+          outputTokens: 2790
+          usd: 0.188164
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - In SRC-KENNETT-2026-ACI / YDIH-E057, resolve the provisional status once the open-access PDF or an alternate repository copy becomes accessible through the site's reading tool.
+          - For YDIH-C012, integrate an accessible peer-reviewed critique of the Taurid giant-comet airburst physical mechanism (such as Boslough et al. or Holliday et al. 2023) once readable text can be ingested.
+          - Follow up on the pending review note regarding Sweatman et al. 2024, examining its chronology sections and reconciling author-list discrepancies against earlier proponent rosters.
+        summary: This update directly examines primary literature across six nanodiamond papers, replacing secondary summaries with precise evidence records and splitting YDIH-C003 into atomic claims covering occurrence, shock polytype identification, and stratigraphic uniqueness. It honestly corrects an earlier overstatement regarding critic findings while documenting the lack of boundary uniqueness and lack of confirmed lonsdaleite across sequences. Aligning the draft verdict with the unanimous panel consensus of 'contradicted' based on empirical mechanisms and chronological mismatches leaves the case significantly clearer, fairer, and better evidenced.
+        cost:
+          inputTokens: 37117
+          outputTokens: 1434
+          usd: 0.033215
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - Read Kennett et al. 2026 (ACI 4(1)) via the recorded Wayback route and promote or refuse provisional YDIH-E057 / SRC-KENNETT-2026-ACI before it shapes nanodiamond or platinum wording.
+          - "YDIH-E011: either drop “lonsdaleite identification disputed” from the title or add YDIH-C509 to its claimIds so the title matches the claim links (the crystallographic reanalysis already lives cleanly on YDIH-E047)."
+          - "Still-open #476 notes: read Sweatman et al. 2024 chronology sections and reconcile the author list; retry a readable airburst-physics critique for YDIH-C012."
+        summary: The change rebuilds the nanodiamond ledger from six primary papers, splits the overloaded YDIH-C003 into occurrence, lonsdaleite, and boundary-specificity, corrects the prior overstatement that independents found “no diamonds at all,” and records whole-sequence and blind-test failures that strip the proxy’s diagnostic force. Draft verdicts move to contradicted on the case and on the diagnostic-assemblage and lonsdaleite/specificity claims, with a fair steelman and an explicit residual on unidentified platinum; five blind seats concur. For a truth-seeking reader the site is more accurate, better evidenced, and fairer, with nothing true dropped and no publication harm.
+        cost:
+          inputTokens: 33955
+          outputTokens: 318
+          usd: 0.070164
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "The new edition drops two discriminating facts the old one carried: the onset date itself (about 12,870 ± 30 BP), which gave the reader the target the proxy chronologies must hit in the synchrony section, and the Laacher See result (pumice almost empty of platinum), which is the one direct measurement constraining the volcanic explanation of the platinum spike. Both live in the records, but the article is the reader's route; restore them briefly, even at a few words' cost."
+          - The article's platinum paragraph now presents the Hall's Cave and Page-Ladson osmium results side by side with no independence caveat; the old edition noted the 2026 Florida work comes from the same laboratory group as the Texas work, and YDIH-C011's record still carries that qualification ('though by one group'). Add the same-laboratory caveat to the telling so two sites do not read as two independent groups.
+          - YDIH-C509's record rests on E049's limitation that the proponents' measured spacing (2.18 Å vs graphene's 2.13 Å) may distinguish their crystals from graphene; YDIH-R008 already targets this, but the claim record itself could name that open measurement so a reader sees exactly what a confirming or refuting spectrum must resolve, per 'what would change our mind'.
+        summary: The change reads the nanodiamond literature from the primary papers, corrects the previous edition's overstated claim that independent microscopists found no diamonds at all, splits a compound claim into occurrence, shock-form and specificity, records the proponents' protocol answer and the funding lines honestly, and moves the case verdict to contradicted with a reasoned synthesis and a fair steelman — matching five blind-panel seats. I judge the evidence shown supports the moves (including the more cautious 'mixed' on synchrony), nothing true and important is lost at the record level, and I can point to no fabrication, misattribution or other publication-caused harm; my notes are about telling details the trimmed article dropped.
+        cost:
+          inputTokens: 34726
+          outputTokens: 2728
+          usd: 0.006573
+harvestedAt: 2026-12-15T04:11:30.352Z

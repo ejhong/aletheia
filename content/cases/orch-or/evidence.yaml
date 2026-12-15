@@ -2254,7 +2254,7 @@
   editorInference: If isoflurane itself pushes tubulin toward polymerization, as a stabilizer does, then a stabilizer delaying isoflurane's effect cannot be read simply as a stabilizer undoing a destabilization. The laboratory that showed tubulin is on an anesthetic pathway expects no single direction, which is the opposite of what ORCH-C126 asserts. This is an in-vitro polymerization result, not an animal sensitivity result, so it bears on the mechanism behind the direction rather than on the animal data.
   exactLocator: "Discussion, paragraph on conserved pharmacology (PMC author manuscript PMC3671381, served for the DOI; no pagination)"
   limitations:
-    - The propofol and isoflurane data are in a supplementary figure (S9) the reading tool did not show; only the authors' summary of them was read, so the concentrations, effect sizes, uncertainty and controls are unknown here. The supplement on the publisher's site refused the reading tool (HTTP 403) on 2026-11-19. Until it is read, the record is graded weak rather than moderate.
+    - "The propofol and isoflurane data are in a supplementary figure (S9) the reading tool did not show; only the authors' summary of them was read, so the concentrations, effect sizes, uncertainty and controls are unknown here. The supplement on the publisher's site refused the reading tool (HTTP 403) on 2026-11-19. On 2026-12-15 the PMC copy of the same supplement (NIHMS468174-supplement-supplementary_data.pdf) could not be read either: PMC served something that was not a readable PDF, and the Europe PMC copy refused the tool (HTTP 403). Until it is read, the record is graded weak rather than moderate."
     - In-vitro polymerization at the concentrations used may not reflect neuronal microtubules in a living brain.
     - Read from the author manuscript; the published wording may differ.
   reviewState: ai_extracted
@@ -2277,7 +2277,7 @@
   limitations:
     - A concession about what the experiment shows, not a new measurement; the binding-pocket reading is itself untested here.
     - The synthesis names one reviewer who agreed to be identified but does not say which numbered reviewer that is, so the record names the reviewer only as Reviewer 2.
-    - Covers the rat study only; the mouse follow-up (SRC-HUANG-2026) was not checked for the same wording. Its full text could not be read on 2026-11-19 (the DOI resolves to a redirect page the reading tool cannot follow).
+    - Covers the rat study only; the mouse follow-up (SRC-HUANG-2026) was not checked for the same wording. Its full text could not be read on 2026-11-19 (the DOI resolves to a redirect page the reading tool cannot follow). On 2026-12-15 Europe PMC still listed it as subscription-only, with no PMC or author-manuscript copy.
   reviewState: ai_extracted
   origin:
     ref: "Khan et al. 2024 (eNeuro 11(8)), full text with review history read through the site's reading tool on 2026-11-17 and re-read 2026-11-18"
@@ -2303,3 +2303,38 @@
     extractedBy: claude-opus-5-5 (operator)
     runId: 2026-11-18-session-site-163255
     date: 2026-11-18
+- id: ORCH-E131
+  title: "A different microtubule route to altered anesthetic sensitivity: knocking out a kinesin motor, with no change to microtubule stability"
+  claimIds:
+    - ORCH-C012
+    - ORCH-C003
+  sourceId: SRC-DUBEY-2026
+  direction: qualifies
+  strength: moderate
+  sourceStatement: "The authors report that \"the loss of kif5Aa increases behavioral sensitivity to propofol and etomidate, with etomidate hypersensitivity greater than propofol\", that \"kif5Aa KO animals were resistant to the behavioral effects of dexmedetomidine\", and that \"WT and kif5Aa KO larvae responded similarly to the behavioral effects of ketamine.\" The introduction gives the mechanism they are testing: \"Propofol binds with high affinity to the motor head domain of kif5B, causing premature cargo detachment from the microtubule\". They conclude that \"each anesthetic/sedative drug affects the motor protein machinery uniquely and is associated with unique changes in behavior.\""
+  editorInference: >-
+    Anesthetic sensitivity in a live vertebrate was shifted by removing a
+    protein that walks along microtubules, not by changing how stable the
+    microtubules are — and the shift went in different directions for
+    different drugs, including resistance to one of them. This is a
+    microtubule-linked pathway to altered anesthetic sensitivity that has
+    nothing to do with the polymer's stability and nothing to do with a
+    quantum state: a motor protein's cargo stops arriving, and the cell's
+    energy supply at the synapse changes. It widens the set of ordinary
+    explanations available for the drug results on ORCH-C012, and it fits
+    the conventional multi-target account (ORCH-C003), where tubulin and its
+    traffic are ordinary drug targets among many. It bears on ORCH-C126 only
+    indirectly, by showing that microtubule involvement and microtubule
+    stability are not the same variable.
+  exactLocator: "Abstract, Introduction (kinesin background) and Discussion; PMC13405282 HTML, no pagination"
+  limitations:
+    - Larval zebrafish at five days post fertilization, with movement as the endpoint, not loss of consciousness in a mammal.
+    - Intravenous and sedative agents only — propofol, etomidate, dexmedetomidine, ketamine. No volatile anesthetic was tested, and the volatile agents are the ones the microtubule anesthesia experiments in this case use.
+    - The knockout larvae differ from wild type at baseline in both spontaneous and elicited movement, and they later develop neuropathy, so a general sickness confound is not excluded by the text read.
+    - A genetic knockout, not a pharmacological manipulation of stability; it does not test the direction claim at ORCH-C126 and is not counted toward it.
+  reviewState: ai_extracted
+  origin:
+    ref: "Dubey et al. 2026 (PLoS ONE 21(7): e0316959), PMC full text read through the site's reading tool on 2026-12-15"
+    extractedBy: "claude-opus-5 (operator); the session's harness reported claude-opus-5-5 at its start and claude-opus-5 later, and the identifier it served for this extraction is not certainly established — see runs/2026-12-15-session-site-034930/log.md"
+    runId: 2026-12-15-session-site-034930
+    date: 2026-12-15

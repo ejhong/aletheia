@@ -1,0 +1,189 @@
+runId: "2026-12-21-check-glm"
+model: "GLM 5.3 Flash (Z.ai, via Venice), independent check run"
+date: "2026-12-21"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: contradicted
+  loadBearing: [MPI-C002, MPI-C003, MPI-C010, MPI-C504]
+  weakestLinks: [MPI-C009, MPI-C008, MPI-C503]
+  synthesis: >-
+    The case cleanly separates three rungs, and they do not reinforce each other. On the observation
+    rung, the decline-and-displacement pattern is real as a description: the founding experiments
+    reported excess correlations (MPI-C001), and the later record shows effects weakening, changing
+    sign, and migrating across variables and analyses (MPI-C003), including inside a single doctoral
+    program where the three early studies carried a surplus and the two studies that added
+    methodological controls went null or reversed (MPI-E019). On the mechanism rung, the model's
+    content is documented in print: the no-transmission axiom entails the decline prediction, and the
+    matrix design was constructed as the model's own nominated test (MPI-C005, MPI-C006). The trouble
+    begins at attribution. The strictest tests in the corpus — the proponents' own preregistered
+    consensus-protocol replications and an independent 200-participant full blind analysis — both
+    returned null on the nominated paradigm (MPI-E003, MPI-E004). The founding positives rest on
+    significance counting whose cells are demonstrably not independent (MPI-C504), and the only
+    first-hand dependence-aware analyses in the ledger cover the thesis's own replications, not
+    Lucadou's 1986–2006 data (MPI-C009, weakly supported). Meanwhile the model's authors, having
+    announced in 2014 that the overall surplus should hold across replications, read its failure in
+    2021 as a prediction of the model and indirect support for it, accommodated stable results in
+    other paradigms, conceded the model cannot derive a quantitative bound, and stated the law in
+    2024 so that outcomes are unpredictable in advance (MPI-E025 through E030). That is the
+    falsifiability crux (MPI-C010) operating in the proponents' own words.
+    Steelmanning for the hypothesis: the decline pattern it predicts is genuinely documented, was in
+    print by 2007, and a distinctive fine-structure prediction — the reciprocity of effect strength
+    and reproducibility — remains untested rather than failed. Steelmanning against it: a 380-study
+    meta-analysis finds tiny heterogeneous effects with strong small-study bias (MPI-E015), a
+    celebrated micro-PK effect dissolved into a coding error (MPI-E017), and analytic flexibility
+    was caught live producing a "significant" result from null data (MPI-E006). No evidence record
+    discriminates MPI from a null effect plus selection; the only candidate (the 2023 RNG split,
+    MPI-C503) collapses to a last-datapoint analysis whose cells the power analysis treats as
+    independent, on an unreviewed preprint. The single most consequential record is MPI-E003: remove
+    it and the case loses the proponents' own frozen-protocol nulls, but the verdict survives at
+    reduced confidence on Grote's independent blind null, the dependence critique, and the
+    meta-analytic backdrop. The featured hypothesis, as an explanation rather than a description, is
+    contradicted by the record it nominated as its own test.
+  steelman: >-
+    The strongest unanswerable point for the hypothesis is the Filk permutation analysis in the
+    Flores thesis (MPI-E018): an independent physicist built the null by permuting whole experiments,
+    which preserves the cell-dependence structure that MPI-C504 establishes, and the surplus in study
+    1 still survived at roughly p = 0.0002 (316 significant cells against a permuted average of 163,
+    2 of 10,000 permutations reaching it), with studies 2 and 3 also retaining surpluses under this
+    dependence-aware comparison. The conventional critiques assessed here — regression to the mean,
+    publication bias, analytic flexibility — do not directly dismantle that particular result, and no
+    record in the ledger rebuts it except by appeal to non-preregistration, shared equipment and
+    personnel, and the later null studies. A proponent could also rightly point to the
+    strength–reproducibility reciprocity prediction (MPI-E009) as a distinctive, still-untested
+    fine-structure claim that no replication has targeted with a prespecified metric.
+claimAssessments:
+  - claimId: MPI-C001
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      MPI-E001 documents the founding reports and MPI-E002 corroborates that the paradigm produced a
+      reported surplus as late as 2020, so the claim about what was reported is well attested. The
+      strongest opposing consideration is that the characterizations are second-hand, the original
+      raw data were never published for independent reanalysis, and the significance counting behind
+      such reports predated and lacked the dependence-aware methods the program's own critique later
+      established (MPI-C504).
+  - claimId: MPI-C002
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Two strong records converge: the proponents' own team ran two preregistered consensus-protocol
+      replications on the same equipment and neither was significant (MPI-E003), and an independent
+      experimenter's 200-participant full blind analysis was null (MPI-E004), with Grote 2017's
+      preplanned nulls adding a third data point (MPI-E006). The strongest opposing consideration is
+      that Flores's three significant studies were neither preregistered nor blind-analyzed, so they
+      sit outside the claim's scope rather than against it, and the second Walach replication was
+      powered at only 0.69.
+  - claimId: MPI-C003
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The instability pattern is documented at three levels: Grote's own 2015-significant to
+      2021-null arc (MPI-E005), the thesis's studies 4 and 5 going null or reversed after the early
+      surplus with a positive appearing only under post hoc pooling (MPI-E019), and Kennedy's
+      field-wide review of decline and displacement (MPI-E014). The strongest opposing consideration
+      is that decline, sign-change, and migration are exactly what underpowered studies and regression
+      to the mean also produce, so the descriptive pattern itself does not favor either attribution.
+  - claimId: MPI-C004
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      MPI-E010 confirms the formal framework was published in a physics-foundations venue where
+      physicists could object, establishing the claim as a description of the theory's structure. The
+      strongest opposing consideration comes from the model's own authors: they concede the model
+      lacks the quantitative terms to derive a bound comparable to Bell's inequalities (MPI-E028), so
+      the formalism's explicitness does not extend to testable probabilities.
+  - claimId: MPI-C005
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      MPI-E009 establishes verbatim that the NT axiom and the decline, sign-change, and displacement
+      consequences were in print in 2007, so the entailment and its prospective status for the
+      2017–2021 replications are documented. The strongest opposing consideration is that "in advance
+      of any data" holds only for the later replication data: the decline effect was field lore well
+      before 2007 (MPI-E014, Kennedy 2003), so the derivation may be retrofitted at the phenomenon
+      level even if genuinely a priori from the axiom.
+  - claimId: MPI-C006
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The 2007 design rationale is documented verbatim in MPI-E011, showing the matrix method was
+      explicitly constructed to exploit the evasion phenomenon rather than fight it. The strongest
+      opposing consideration is that this is the theorists' own rationale, not an independent
+      attestation, and its frank concession that the paradigm will never convince every skeptic reads
+      either as theoretical consistency or as a pre-announced excuse, depending on the attribution
+      rung one accepts.
+  - claimId: MPI-C007
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The strictest available tests of the nominated paradigm failed: the proponents' own
+      preregistered consensus-protocol replications (MPI-E003) and an independent fully blinded
+      analysis (MPI-E004) were both null, while the founding positives rest on significance counting
+      compromised by structurally dependent cells (MPI-E024) and the 2023 online positive is confounded
+      by dependence and procedural asymmetry between arms (MPI-E022). The strongest opposing
+      consideration is Filk's dependence-aware permutation analysis, in which the thesis studies 1–3
+      retained a surplus against a permuted null (MPI-E018) — genuine pro-anomaly evidence that the
+      conventional critiques do not directly dismantle, though it was not preregistered, shared the
+      experimenter, included a single-participant study (MPI-E020), and the later, better-controlled
+      studies went null (MPI-E019).
+  - claimId: MPI-C008
+    verdict: mixed
+    confidence: moderate
+    reasoning: >-
+      Each factor is documented in operation rather than merely alleged: the dependence structure is
+      demonstrated with a structural reason (MPI-E024), analytic flexibility was caught live producing
+      a significant post-hoc result from null preplanned analyses (MPI-E006), publication bias is
+      documented across 380 studies (MPI-E015), and a coding error manufactured an "anomalous" effect
+      in this literature (MPI-E017). The strongest opposing consideration is that joint sufficiency is
+      not demonstrated: Bierman's QRP simulation covered only about 60% of the neighboring ganzfeld
+      effect (MPI-E016), and the Flores permutation surplus survives the dependence correction
+      (MPI-E018), so "jointly sufficient" remains an extrapolation from documented operation to the
+      whole record.
+  - claimId: MPI-C009
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The support rests on the 2023 preprint's one-sentence, unreferenced summary that incorporating
+      simulations diminished "these studies'" results and on the thesis's summary characterization
+      (MPI-E007), while the only first-hand dependence-aware analysis in the ledger explicitly covers
+      the thesis's own replications and does not reanalyse Lucadou's 1986–2006 data (MPI-E018). The
+      strongest opposing consideration is that the same project's permutation analysis found surpluses
+      surviving in its own studies, so the claimed shrinkage of the founding data is asserted in
+      summary rather than shown at first hand — which is precisely what the research agenda's
+      reanalysis project targets.
+  - claimId: MPI-C504
+    verdict: established
+    confidence: high
+    reasoning: >-
+      MPI-E024 gives the premise verbatim from an independent validator with a structural reason:
+      2,025 cells computed from about 90 variables, some partly redundant by construction, so
+      significant cells arrive in bundles and cannot be evaluated as separate tests. The only opposing
+      consideration is scope: the appendix concerns the thesis's 45×45 matrices, and the extension to
+      the founding matrices rests on their described shared design rather than on a reading of
+      Lucadou's 2006 paper.
+  - claimId: MPI-C010
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The pattern is documented in the proponents' own words: an expectation staked in 2014 that the
+      overall surplus would hold (MPI-E025) failed on the frozen protocol in 2021 and was re-read as
+      the model's prediction and indirect support for it (MPI-E026), stability in other paradigms was
+      accommodated (MPI-E027), the authors concede the model cannot derive a quantitative bound
+      (MPI-E028), and the 2024 restatement makes outcomes unpredictable in advance (MPI-E030). The
+      strongest opposing considerations are that the 2014 paper shows the proponents once did expose a
+      falsifiable expectation and conceded it failed, the originator explicitly disavows immunization
+      (MPI-E029), and change-of-evidence tests exist that can come out against a decline reading
+      (MPI-E031) — so the insulation is a documented post-hoc trajectory, not a logical absolute.
+  - claimId: MPI-C503
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The claim is a scoped report of the preprint's last-datapoint analysis, and its numbers are
+      verified verbatim against the full text (MPI-E008 anchors). The strongest opposing
+      consideration is MPI-E021: on the paper's average analysis the pseudo-RNG arm is also
+      significant, both arms show the same sign pattern, and the paper never tests the two generators
+      against each other — so the reported contrast is accurate as a report but weak as evidence of a
+      genuine generator difference, compounded by the cell-dependence problem in the power analysis
+      (MPI-E022).

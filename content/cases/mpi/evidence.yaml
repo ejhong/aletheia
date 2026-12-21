@@ -647,10 +647,16 @@
     the same direction: in both, the experimental mean is positive and the
     control mean mostly negative. The paper never tests whether the two
     generators differ from each other, and one result being significant
-    while the other is not does not show a difference between them. And
-    because the pseudo-random arm was seeded from the participant's swipe
-    timing, it is not a deterministic comparison condition, whatever the
-    generator's algorithm.
+    while the other is not does not show a difference between them. The
+    Mersenne Twister stays deterministic given its seed; but because the
+    seed came from the participant's swipe timing, its output was not
+    fixed in advance and is causally tied to what the participant did.
+    That does not show the two arms should behave alike, and the contrast
+    between an atmospheric-noise source and an algorithm remains; it does
+    make the pseudo-random arm a weaker control for genuine randomness
+    than a pre-seeded generator would be. (Wording narrowed 2026-12-21,
+    session 2026-12-21-session-site-165810, at a reviewer's request on
+    change #471.)
   exactLocator: "Qeios 0PAHC2 v1 (27 Dec 2023), PDF pp. 7–11 (at pp. 7, 10 and 11)"
   limitations:
     - "The paper cannot settle whether the shared sign pattern reflects a procedural difference between experimental and control sessions or an effect common to both arms. The raw data are available only on request."
@@ -662,7 +668,7 @@
     date: "2026-10-27"
 
 - id: MPI-E022
-  title: "Flores & Rapazote-Flores 2023: the significance test takes the 4,096 matrix cells as its sample"
+  title: "Flores & Rapazote-Flores 2023: the power analysis takes the 4,096 matrix cells as its sample"
   claimIds: [MPI-C007]
   sourceId: SRC-FLORES-2023
   direction: qualifies
@@ -681,14 +687,22 @@
     experimental session without their knowledge" (p. 5). The Monte Carlo
     check uses 100 shuffles of the physical variables (p. 9).
   editorInference: >-
-    The test treats the 4,096 cells as independent observations. They are
-    built from four variables on each side, each cut into sixteen pieces.
-    This is the dependence problem the program's own critique raised
-    against the founding experiments (MPI-C504), and the reported p-value
-    and power assume it away. The control is also produced by a different
-    procedure, so a systematic difference between the matrices need not be
-    a mind–matter effect. Neither point shows that the result is an
-    artifact, but both mean its p-value cannot be taken at face value.
+    The power analysis takes the 4,096 cells as its sample. The paper does
+    not say outright what the Welch test's unit of observation is, but a
+    t-test comparing two matrices most naturally takes their cells as its
+    observations, and nothing in the paper says otherwise. The cells are
+    built from four variables on each side, each cut into sixteen pieces,
+    so they are not independent: the dependence problem the program's own
+    critique raised against the founding experiments (MPI-C504). That the
+    reported power rests on treating dependent cells as the sample is
+    shown; that the p-value does too is likely but not demonstrated, and
+    no analytic error is demonstrated. The control is also produced by a
+    different procedure, so a systematic difference between the matrices
+    need not be a mind–matter effect. Neither point shows that the result
+    is an artifact, but both mean its p-value cannot be taken at face
+    value. (Wording narrowed 2026-12-21, session
+    2026-12-21-session-site-165810, at a reviewer's request on change
+    #471.)
   exactLocator: "Qeios 0PAHC2 v1 (27 Dec 2023), PDF pp. 5–12 (at pp. 5, 6, 8, 9 and 12)"
   limitations:
     - "The paper does not say how often the Mersenne Twister was reseeded, or exactly how the control session requested its numbers, so how far the two procedures differ is not fully known."
@@ -739,3 +753,280 @@
     extractedBy: "Claude Opus 5.5 (operator), session 2026-10-28-session-site-140632"
     runId: "2026-10-28-session-site-140632"
     date: "2026-10-28"
+
+# ── 2026-12-21 operator session (2026-12-21-session-site-165810) ─────────────
+# The falsifiability claim (MPI-C010), on which the panel split from the
+# draft, had no evidence record of its own. These records read what the
+# model's authors said, before and after their nominated test failed, about
+# what that test would show and what its failure meant.
+
+- id: MPI-E025
+  title: "Walach, Lucadou & Römer 2014: the matrix design named as a test between local and nonlocal models, with its expected outcome"
+  claimIds: [MPI-C010]
+  sourceId: SRC-WALACH-2014
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    Describing the matrix experiment, the paper states what the nonlocal
+    model expects of it: "For it is completely irrelevant which cell of the
+    matrix will exhibit the significant correlations as long as they are
+    more numerable than expected by chance and more than seen in the
+    control condition." It then offers this as a test: "This would,
+    incidentally, also constitute an empirical test between the two models,
+    the nonlocal and the local one. A local model would predict that the
+    cells stay the same. The nonlocal model would predict that the cells
+    have to change, but the effect overall stays the same." It reports the
+    prediction met so far: "This is already true for the five experiments
+    conducted so far: The effect stays the same, but the cells in the
+    matrix with significant correlations jump between cells across
+    experiments." And it closes the section: "With some ingenuity, other
+    experimental models can be adapted such that it becomes operationally
+    impossible to code signals from experiments and their replications.
+    Then this would be our prediction, that GET effects can be replicably
+    shown."
+  editorInference: >-
+    Seven years before the consensus-protocol failures, the model's three
+    authors put in print an outcome of their own nominated experiment that
+    the nonlocal model expected: the overall surplus of significant cells
+    would hold across replications while its location moved. That is a
+    stated expectation which a run of null replications would contradict.
+    So the charge that no outcome of the nominated experiments was ever
+    exposed to failure is too strong for 2014. What the charge turns on is
+    what the authors did when this expectation failed, which is MPI-E026.
+  exactLocator: "JSE 28(4), journal PDF p. 22 (printed p. 626)"
+  limitations:
+    - "The prediction is stated as a contrast between two models, not as a criterion the authors bound themselves to accept; the paper names no sample size, number of replications or effect size at which the overall effect would count as gone."
+    - "Of the five experiments said to show a stable effect, the fifth was described as an independent replication with its data in preparation for publication. It appears to be the replication published in 2020 (MPI-E002), whose effect its authors later called fragile; the paper does not name it."
+  reviewState: ai_extracted
+  origin:
+    ref: "Walach, von Lucadou & Römer 2014, journal PDF read in full through scripts/site.ts read, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E026
+  title: "Walach et al. 2021: when the expected surplus failed, the failure was read as the model's predicted decline, and as strengthening it"
+  claimIds: [MPI-C010]
+  sourceId: SRC-WALACH-2021
+  direction: supports
+  strength: strong
+  sourceStatement: >-
+    In the discussion of their two null consensus-protocol replications,
+    the authors trace the series from their own first experiment to the
+    last, which "had a zero effect", and write: "This supports a decline
+    effect and contradicts our expectation" (p. 23) that the matrix method
+    might mitigate such a decline. They continue: "A decline effect is a
+    prediction of our model" (p. 24), and extend the no-transmission axiom
+    to the matrix design itself: "For no matter how complex the system or
+    how many degrees of freedom, eventually there will always be an option
+    to code a signal. In our case it would have been the number of
+    significant correlations." Their summary judgment: "What this series of
+    replications together with other evidence shows, is in our view that a
+    causal, signal-theoretical interpretation of PSI is unlikely. It rather
+    strengthens, even though indirectly, an analysis and theoretical model
+    that assumes these effects to be instances of generalized entanglement
+    correlations, or similar processes." (p. 26)
+  editorInference: >-
+    The outcome the 2014 paper expected (MPI-E025), a surplus that holds
+    overall, failed on the authors' own frozen protocol, and they said so
+    plainly. They then revised which designs the no-transmission axiom
+    governs, so that it now covers the count of significant cells, and
+    read the failure as a prediction of the model and as indirect support
+    for it. A test announced in 2014 as able to tell the nonlocal model
+    from the local one was thus scored for the nonlocal model whichever way
+    it came out: success in 2014, failure in 2021. That is the pattern
+    MPI-C010 describes, in the proponents' own words. What they did concede
+    is real but narrower: an auxiliary expectation about the matrix design,
+    not anything about the model.
+  exactLocator: "JSE 35(4), journal PDF pp. 23–26 (printed pp. 810–813), Discussion"
+  limitations:
+    - "One paper by one team, though that team includes the model's originator; it shows how the model's principal authors responded, not how every user of the model would."
+    - "The authors present the revision as learning, not as rescue: they say the matrix approach cannot circumvent the axiom as they had hoped. Whether the revision was principled or ad hoc is a judgment, and the text supports both readings."
+  reviewState: ai_extracted
+  origin:
+    ref: "Walach et al. 2021, discussion read through scripts/site.ts read from the journal's open PDF, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E027
+  title: "Walach et al. 2021: stable results in remote viewing are accommodated too"
+  claimIds: [MPI-C010]
+  sourceId: SRC-WALACH-2021
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Discussing remote-viewing experiments, the authors write: "And this
+    might be the reason why remote viewing experiments cannot violate the
+    NT axiom and hence can produce quite stable results" (p. 27), because
+    such studies have no control condition produced by the experiment.
+    They conclude that only studies that produce their own control
+    standard and are replicated exactly will meet the problems they met,
+    and that critics should not expect a decisive design: "Thus, skeptics
+    will likely have an easy life: They won’t be bullied into acceptance by
+    a foolproof experimental paradigm of PSI, because it simply may not
+    exist." (p. 27)
+  editorInference: >-
+    The previous draft answered the falsifiability charge by saying the
+    model does expose itself somewhere: a stable, repeatable psi result
+    would contradict the no-transmission axiom. In this passage the
+    authors treat stable results in one paradigm as compatible with the
+    axiom, on the ground that the paradigm has no internal control. So
+    stability is accommodated as well as decline, and the outcome that
+    would refute the model shrinks to a stable result in an exactly
+    replicated, internally controlled design, which the same paper expects
+    never to see.
+  exactLocator: "JSE 35(4), journal PDF p. 27 (printed p. 814), Discussion"
+  limitations:
+    - "The authors offer the remote-viewing point tentatively (might be the reason); it is a suggestion, not a worked derivation."
+    - "Same paper and authors as MPI-E026; not independent of it."
+  reviewState: ai_extracted
+  origin:
+    ref: "Walach et al. 2021, discussion read through scripts/site.ts read from the journal's open PDF, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E028
+  title: "Walach et al. 2021: the model has too few quantitative terms to derive a bound"
+  claimIds: [MPI-C010, MPI-C004]
+  sourceId: SRC-WALACH-2021
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Answering why entanglement could be demonstrated in physics but not in
+    parapsychology, the authors point to Bell's inequalities, which give a
+    bound derived from theory: "This defined frame is not given in the
+    generalized case because the model is not strong enough and does not
+    contain enough quantitative terms that would allow such a derivation."
+    (p. 26)
+  editorInference: >-
+    The model's own authors say it cannot yield a number against which a
+    result could fail, which is the structural half of the falsifiability
+    charge. For MPI-C004 it confirms in their words the cost already noted
+    of dropping quantum theory's quantitative machinery: the framework
+    constrains data only qualitatively.
+  exactLocator: "JSE 35(4), journal PDF p. 26 (printed p. 813), Discussion"
+  limitations:
+    - "A statement about the model's present state; the authors hope a fuller model could supply such terms, so it does not say the model can never be made testable."
+    - "Same paper and authors as MPI-E026."
+  reviewState: ai_extracted
+  origin:
+    ref: "Walach et al. 2021, discussion read through scripts/site.ts read from the journal's open PDF, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E029
+  title: "Lucadou 2024: the model's originator rejects immunization in so many words"
+  claimIds: [MPI-C010]
+  sourceId: SRC-LUCADOU-2024
+  direction: undermines
+  strength: weak
+  sourceStatement: >-
+    Having explained why a séance levitation could not be filmed, Lucadou
+    adds: "It goes without saying that the above does not mean that the MPI
+    considers any objective observation of psi phenomena absolutely
+    impossible. This would represent an inadmissible immunization." (p. 2)
+    He closes by saying that "a new method of analysis has been developed
+    that makes it possible to distinguish causal relationships from
+    entanglement correlations retrospectively" (p. 5), citing a 2015
+    conference abstract and a 2024 paper his reference list gives as a
+    draft.
+  editorInference: >-
+    The model's originator accepts that a theory which made every
+    observation impossible would be immunized, and says his is not. He
+    also points to a method that would let the data separate the two kinds
+    of correlation, which, if published and applied with stated criteria,
+    would be the kind of test MPI-C010 says is missing. The disavowal
+    weighs against the claim as a statement of intent; it does not name an
+    outcome he would accept as counting against the model, and the method
+    is not in the record.
+  exactLocator: "JSE 38(2), journal PDF pp. 2–5 (at pp. 2 and 5; printed pp. 324 and 327)"
+  limitations:
+    - "A disavowal, not a criterion: no experimental outcome is named that would count against the model."
+    - "The retrospective method is cited to a 2015 abstract and an unpublished 2024 draft; neither was read, and the draft was not found."
+  reviewState: ai_extracted
+  origin:
+    ref: "von Lucadou 2024, journal PDF read in full through scripts/site.ts read, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E030
+  title: "Lucadou 2024: the no-transmission law, stated so that its effect cannot be predicted"
+  claimIds: [MPI-C010]
+  sourceId: SRC-LUCADOU-2024
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    The commentary states the model's second law, the no-transmission
+    axiom: "Any attempt to use a non-local correlation as a causal signal
+    transfer makes the non-local ME-correlation vanish or change its effect
+    in an unpredictable way." (p. 3) Of spontaneous cases it adds that "The
+    effect size of paranormal phenomena is limited by the quality of their
+    documentation" and "This means that in such cases, no procedure can
+    determine whether the cause of the occurrences is a psi effect,
+    artifact, or manipulation." (p. 3) Of experiments: "it is not possible
+    to distinguish in advance between causal and entanglement processes."
+    (p. 4)
+  editorInference: >-
+    In the model's current statement by its originator, the law that
+    governs replication says an effect will vanish or change in a way that
+    cannot be predicted; in spontaneous cases no procedure can tell psi
+    from artifact or fraud; and in experiments the two kinds of process
+    cannot be told apart in advance. Each clause removes a way an outcome
+    could be specified beforehand as counting against the model. Set
+    beside MPI-E029, the originator disclaims immunization while stating
+    the model in terms that leave no outcome specifiable in advance.
+  exactLocator: "JSE 38(2), journal PDF pp. 3–4 (printed pp. 325–326)"
+  limitations:
+    - "A commentary on field and séance phenomena as much as on experiments; the uncertainty relation is offered for spontaneous cases, not for the matrix design."
+    - "Same source as MPI-E029."
+  reviewState: ai_extracted
+  origin:
+    ref: "von Lucadou 2024, journal PDF read in full through scripts/site.ts read, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"
+
+- id: MPI-E031
+  title: "Maier & Dechamps 2022: a test built to tell a real effect that declines from a false positive, and its result"
+  claimIds: [MPI-C010]
+  sourceId: SRC-MAIER-DECHAMPS-2022
+  direction: qualifies
+  strength: weak
+  sourceStatement: >-
+    The authors note that under the model of pragmatic information,
+    initial indications of an effect are expected to decline, and that such
+    a decline looks the same as an initial false positive followed by a
+    true negative. To tell the two apart, Dechamps and Maier (2019) had
+    developed three change-of-evidence tests comparing the sequential Bayes
+    factor of the real data with those of 1,000 simulated datasets from the
+    same random generator. Applied to this study's correlation, which had
+    reached strong evidence early and then declined, the result was: "In
+    sum, none of the CoE analyses could reject the null hypothesis at the
+    alpha = 5% level. Thus, the variations found in the sequential BF of
+    the correlation data were not statistically different from random
+    variations." (p. 10)
+  editorInference: >-
+    Researchers who take the model's decline prediction seriously have
+    built a test that can come out against it: a decline that the tests
+    cannot tell from random fluctuation is what a false positive predicts.
+    So a decline need not be scored for the model automatically. Here the
+    test came out on the false-positive side, and the authors drew from it
+    a conclusion about experimenter expectation, not about the model. The
+    record shows a test that could count against a decline reading exists
+    and has been used; it does not show the model's proponents treating
+    its result as evidence against the model.
+  exactLocator: "JSE 36(2), journal PDF pp. 10–11 (printed pp. 260–261)"
+  limitations:
+    - "Maier and Dechamps work from the model's decline prediction but are not its authors; the claim concerns the model's proponents."
+    - "The change-of-evidence analyses were not preregistered in this study, and the authors themselves describe them as post hoc."
+    - "The tests distinguish a non-random change in evidence from random fluctuation; a non-random decline would still not by itself show a mind–matter correlation."
+  reviewState: ai_extracted
+  origin:
+    ref: "Maier & Dechamps 2022, journal PDF read in full through scripts/site.ts read, 2026-12-21"
+    extractedBy: "Claude Opus 5.5 (operator), session 2026-12-21-session-site-165810"
+    runId: "2026-12-21-session-site-165810"
+    date: "2026-12-21"

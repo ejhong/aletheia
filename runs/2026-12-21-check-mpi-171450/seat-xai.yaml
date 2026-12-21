@@ -1,0 +1,86 @@
+runId: "2026-12-21-check-grok"
+model: "Grok 4.5 (xAI), independent check run"
+date: "2026-12-21"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: weakly_supported
+  loadBearing:
+    - MPI-C002
+    - MPI-C008
+    - MPI-C010
+    - MPI-C504
+  weakestLinks:
+    - MPI-C007
+    - MPI-C009
+    - MPI-C503
+  synthesis: >-
+    The ledger separates observation, mechanism, and attribution, and that separation is decisive. On the observation rung the record is clear: Lucadou-group and early successor matrices were reported as showing excess experimental-over-control correlations (C001), while preregistered consensus-protocol and full-blind replications predominantly returned nulls (C002), and within-series patterns weakened, reversed, or migrated across cells and analyses (C003). Those facts are multiply attested by proponent-led and independent work and do not depend on any exotic reading. On the mechanism rung the theory content is also clear and pre-dates the modern failures: Generalized Quantum Theory supplies a published weak-quantum framework (C004); the no-transmission axiom is stated so as to entail decline, sign-change, or displacement under any protocol that would make correlations exploitable as signal (C005); and the correlation-matrix design was explicitly offered as the model's own way to harvest transient multi-cell patterns without fighting evasion (C006). None of that establishes that the observed pattern is produced by the correlations the model describes.
+
+    Attribution is where the featured hypothesis lives, and here the evidence favors the conventional steelman. Matrix cells built from a few intercorrelated psychological and physical variables are not independent tests (C504, Filk appendix), so naive cell-counts inflate apparent surplus. Dependence-aware work inside the program, broader micro-PK meta-analysis showing tiny heterogeneous effects with publication-bias signatures, documented analytic-flexibility and coding-error false positives in neighboring correlational micro-PK, and the preregistered nulls under the model's nominated paradigm jointly suffice to generate early positives followed by decline without anomalous mind–matter coupling (C008). The residual positives that remain after stricter methods—Flores studies 1–3 under permutation, the 2020 two-lab surplus later called fragile by its authors, the 2023 online last-datapoint true-RNG split—are qualified by shared equipment and personnel, experimenter-as-participant in one positive arm, unreviewed preprint status, unequal power across RNG arms, treatment of fragmented cells as sample units, and a control procedure that differs from the experimental session. They do not outweigh the failed blind and preregistered tests.
+
+    Compounding the attribution problem, as deployed by its principal authors the model has absorbed both the 2014 expectation of a stable overall surplus with jumping cells and the later nulls on that expectation, reading the latter as predicted decline and even as indirect support, while also accommodating stable results in paradigms without internal controls and conceding too few quantitative terms for a Bell-like bound (C010). A genuine law that mind–matter entanglement must decline when pinned down is therefore at best weakly supported: the decline pattern is real and was predicted, but the ledger supplies no result that requires non-local psychophysical correlations once dependence, selection, flexibility, and failed confirmatory tests are counted. The single most load-bearing counter-thread is the cluster of strict null replications (Walach 2021; Grote 2021); remove those and the case would look more mixed. With them, the ordinary-statistics reading of a null effect dressed in quantum language is the better account of the evidence provided.
+  steelman: >-
+    Flores's Filk-validated permutation analyses still left a large experimental surplus in studies 1–3 after preserving cell dependence, and the 2023 online last-datapoint analysis reported a true-RNG experimental–control difference that met the paper's own effect-size floor while the Mersenne Twister arm did not—the exact source-dependence quantum-flavored no-transmission theories want and that pure noise-plus-QRPs do not uniquely predict.
+claimAssessments:
+  - claimId: MPI-C001
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The claim is about what the founding series reported, not whether those reports survive modern critique. Walach-group descriptions and the 2006 proceedings line consistently characterize Lucadou's 1986–2006 matrices as showing more significant psychological–physical correlations in experimental than control sessions, and the 2020 two-lab study extended that reporting pattern. The strongest opposing consideration is that original raw data remain unpublished and full founding texts were not always read first-hand, so the claim rests partly on successor summaries; that limits precision of magnitudes but not the fact of the reports.
+  - claimId: MPI-C002
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Walach et al. 2021 froze a consensus protocol on OSF and obtained nulls in both replications; Grote 2021 wrote and tested the full analysis stack before live unblinding of 200 participants and found the main result inside the random distribution; Grote 2017's three preplanned analyses were likewise non-significant. These are the methodologically strictest tests in the corpus and predominantly fail to reproduce excess correlations. Opposing weight comes from Flores's partial in-house positives and the 2023 online split, but those are not preregistered blind-analysis replications of the laboratory paradigm in the same sense, so they do not overturn the predominance claim.
+  - claimId: MPI-C003
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Within-experimenter and within-program arcs show instability: Grote's 2015 distribution result was followed by 2017 preplanned nulls and 2021 blind null; Walach 2020's surplus was called fragile and then failed under the 2021 consensus protocol; Flores studies 1–3 showed surplus while 4–5 were null or reversed under planned analyses, with only post-hoc pooling recovering a positive. Kennedy's field-wide review documents the same decline and displacement pattern beyond the matrix. The opposing consideration is that some displacement is expected under any noisy multi-cell search; the claim, however, is observational about non-stability, which the series document regardless of cause.
+  - claimId: MPI-C004
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Atmanspacher, Römer and Walach 2002 axiomatize a weak quantum theory retaining complementarity and entanglement for arbitrary systems while dropping Hilbert-space structure and Planck's constant, in a foundations-of-physics venue; MPI is the psychophysical instantiation using pragmatic information, as restated in the 2007 JCS paper. Walach et al. 2021 themselves note the framework lacks quantitative terms sufficient for a Bell-like bound, which confirms both the formal extension and its predictive thinness. The claim is about the existence and structure of the formalism, not empirical truth; no ledger record contradicts that description.
+  - claimId: MPI-C005
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The 2007 JCS paper states the no-transmission axiom in so many words—entanglement correlations cannot be used for signal or controllable causal influence—and derives from it that apparent effects will be wiped out under replication attempts, may change sign or displace to other observables, with faster decline for stronger original effects. That derivation is in print years before the 2017–2021 failures, so it is not a retrofit. The opposing consideration is only that a theory paper evidences prediction content rather than truth; as a claim about what the axiom entails in advance of data, it is established by the primary text.
+  - claimId: MPI-C006
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The same 2007 paper explicitly designs the matrix to make positive use of evasion by registering many correlations at once so that psi appears as transitory, jumping, statistically unlikely patterns, while conceding the design will never fully overcome decline or convince every sceptic. That binds the matrix program to MPI as its nominated test. Later handbook placement is only contextual. No record disputes the stated rationale; the opposing reading is interpretive (pre-announced excuse versus theoretical consistency), which does not touch the methodological claim as stated.
+  - claimId: MPI-C007
+    verdict: weakly_supported
+    confidence: moderate
+    reasoning: >-
+      Support is limited to early reported surpluses, Flores studies 1–3 retaining excess under Filk permutations, the fragile 2020 result, and the 2023 true-RNG last-datapoint split—none of which are stable under preregistered or full-blind confirmatory tests of the model's own paradigm. Against it, strict null replications, cell-dependence inflation, publication-bias and QRP findings in neighboring micro-PK, documented coding-error false positives, and the model's absorption of both success and failure as confirmation make genuine non-local psychophysical correlations an unnecessary explanation of the pattern. The strongest opposing consideration is that residual permutation-surviving surpluses and RNG-type splits are not fully reduced to artifact in the ledger; they keep the claim from a flat contradicted verdict but do not carry it beyond weak support.
+  - claimId: MPI-C008
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      Bösch et al. 2006 find tiny heterogeneous REG effects with small-study signatures best read as publication bias; Bierman et al. 2016 show QRPs can account for a large fraction of a flagship psi meta-effect; Maier and Dechamps 2022 document a coding error manufacturing a correlational micro-PK positive; Grote 2017 shows a post-hoc variant turning the same data significant after preplanned nulls; and C504 establishes that matrix cell-counts are not independent Bernoulli trials. Together these mechanisms generate early positives, decline under tighter methods, and displacement across analyses without anomaly. The strongest opposing consideration is Bierman's residual significance after QRP simulation and Flores's permutation-surviving surpluses, so joint sufficiency is well supported for the matrix record as a whole but not proven exhaustive of every cell of every study.
+  - claimId: MPI-C009
+    verdict: unresolved
+    confidence: low
+    reasoning: >-
+      The claim specifically targets dependence-aware reanalyses of Lucadou's 1986–2006 founding data and asserts substantial diminution. Filk's appendix in Flores 2021 demonstrates non-independence and runs permutations, but only on the thesis's own replications—not the founding datasets—and in studies 1–3 the surplus survives the correction by a wide margin. Flores 2023's introductory summary that simulations diminished earlier results is second-hand and ambiguous as to which datasets. Research agenda item R002 still treats a proper founding-data reanalysis as undone. Without a first-hand dependence-aware reanalysis of the 1986–2006 series in the ledger, the claim as stated remains unresolved.
+  - claimId: MPI-C504
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Filk's independent validation appendix states directly that the 45×45 = 2025 matrix entries are not independent because they derive from only about 90 variables, some partly redundant (e.g., left versus right key pressures), so significant cells arrive in bundles. That structural point is independent of whether any surplus remains under permutation and applies to any matrix built the same way. The opposing consideration is only that the appendix addresses Flores's 45×45 design and that extension to every founding matrix rests on shared design description rather than a line-by-line audit of Lucadou 2006; the methodological claim for this architecture is nonetheless established.
+  - claimId: MPI-C010
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      In 2014 the model's authors cast a stable overall surplus with jumping cells as an empirical contrast between nonlocal and local models; when consensus-protocol replications returned zero effect, Walach et al. 2021 explicitly said this contradicted that expectation yet was a prediction of the model, extended no-transmission to the count of significant cells, and read the series as strengthening generalized entanglement. The same discussion accommodates stable remote-viewing results for lack of internal controls and notes the model lacks quantitative terms for a decisive bound; Lucadou 2024 disavows immunization while stating that attempts to use correlations make them vanish or change unpredictably and that causal versus entanglement processes cannot be told apart in advance. Maier and Dechamps built change-of-evidence tests that can favor false-positive over real-decline readings, showing insulation is not inevitable, but the claim is about deployment by proponents, which the 2014–2021 arc documents. The strongest opposing consideration is the 2014 stated expectation and Lucadou's later disavowal plus unpublished retrospective method; those narrow the charge from absolute unfalsifiability to practical insulation of the core model when its own nominated test fails.
+  - claimId: MPI-C503
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The claim reports what the 2023 Qeios preprint's last-datapoint analysis found: a significant experimental–control difference for the Random.org atmospheric-noise source (Welch t = 3.8112, effect size above the paper's 0.071 floor, high power) and a non-significant result for the Mersenne Twister arm (t = 1.813, below floor, lower power). That reporting is verified against the PDF. Opposing considerations do not erase the report: the average-over-cumulative-matrices analysis is significant for the pseudo-RNG arm as well; cells are treated as sample units despite dependence; control sessions run by a different automatic procedure; and the piece is an unreviewed preprint. Those qualify evidential weight for C007 but leave the descriptive claim about the last-datapoint report well supported.

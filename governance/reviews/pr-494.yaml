@@ -1,0 +1,72 @@
+# Review of #494, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 494
+title: "Collapse, Not Computation: the claim that microtubule drugs shift anesthesia in the direction of their effect on stability moves from mixed to contradicted, and a zebrafish knockout shows a microtubul"
+url: https://github.com/ejhong/aletheia/pull/494
+outcome: merged
+outcomeAt: 2026-12-15T04:27:18Z
+cases:
+  - orch-or
+rounds:
+  - commit: 473d9c76a2a1da76352601812b768075260fda13
+    date: 2026-12-15
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "ORCH-E131 and the article’s anesthesia section: either add the paper’s direct measurement showing unchanged microtubule stability or replace “microtubule stability is untouched/with no change to stability” with the supported, narrower statement that the kif5Aa knockout did not manipulate stability. Removing a motor protein does not by itself establish that polymer stability was unchanged."
+          - "ORCH-C126’s assessment and article wording: replace “the mechanism has been withdrawn/given up” and “no mechanism left” with the narrower finding that the Khan study did not demonstrate destabilization and its authors removed that interpretation from that paper. If retaining “contradicted,” clarify that this judges the categorical rule’s wording; results in the predicted direction from multiple preparations remain evidence for a context-dependent relationship despite the strong counterexample."
+          - "ORCH-E131’s claim links: reconsider linking this knockout directly to ORCH-C012, which is a narrow claim about specified stability-altering drugs and animal preparations. Link it to ORCH-C003 and, if needed, a separate claim about kinesin-mediated microtubule transport as an ordinary anesthetic pathway, while leaving its relevance to C012 as contextual interpretation."
+        summary: The change usefully narrows ORCH-C012 to the tested compounds and preparations, updates a stale assessment, adds a relevant zebrafish study with substantial limitations disclosed, and proposes a sharper experiment separating stability from binding-pocket occupancy. The contrary epothilone-D result makes “contradicted” defensible for C126’s categorical directional rule, while the supporting outcomes remain visible. Some language overstates what the peer-review concession and zebrafish intervention establish, but these issues do not outweigh the evidential and editorial gains.
+        cost:
+          inputTokens: 24546
+          outputTokens: 3989
+          usd: 0.177964
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - Address ORCH-C057, which remains an unresolved featured claim anchored solely on a single commentary sentence without an attached evidence record; either ground it with an empirical survey or narrow its wording.
+          - Perform the desk audit outlined in ORCH-R013 to determine whether the Tilloy–Diósi dynamics reproducing Penrose's collapse rate is already ruled out by LISA Pathfinder and underground radiation bounds.
+          - Pursue a readable full text of Yu et al. 2026 to assess whether the ciliate assay can definitively isolate tubulin binding-site occupancy from polymer stabilization.
+        summary: The change leaves the site substantially better by properly moving ORCH-C126 from mixed to contradicted, reflecting both the blinded counterexample in epothilone D/vinblastine dose-response data and the authors' peer-review retreat from a stability-based mechanism. Narrowing ORCH-C012 resolves prior review feedback, while adding Dubey et al. 2026 (ORCH-E131) cleanly differentiates microtubule transport involvement from microtubule polymer stability. The updates are epistemically rigorous, transparently documented, and introduce no publication harms.
+        cost:
+          inputTokens: 26078
+          outputTokens: 1454
+          usd: 0.025011
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "ORCH-E131: single direction 'qualifies' is shared across ORCH-C012 and ORCH-C003; if the schema allows, split or dual-label so C003 is 'supports' (conventional multi-target) while C012 stays 'qualifies'."
+          - "ORCH-E128 / SRC-EMERSON-2013 Figure S9: keep the unread-supplement ceiling explicit in any future re-weigh of ORCH-C126; the contradicted verdict is sensitive to this weak record plus ORCH-E013, as the edition already states."
+          - "ORCH-C057: still load-bearing in the steelman on a single commentary sentence with no evidence row — next pass should attach a survey or narrow the stored wording to what that commentary actually asserts (already on the operator's list)."
+        summary: The change re-weighs ORCH-C126 from mixed to contradicted on the independent counterexample in ORCH-E013, the authors' withdrawal of the stability mechanism in ORCH-E129, and the already-weak ORCH-E128, while narrowing ORCH-C012 to the drugs and preparations actually tested and adding Dubey et al. 2026 as a clear microtubule-involvement-without-stability result. The article and research agenda state the distinction and the open binding-pocket vs stability test honestly, without touching the case-level unresolved standing or dropping true supporting observations. For a reader seeking the truth on the anesthesia arm, the ledger is more accurate, better scoped, and fairer to the conventional account.
+        cost:
+          inputTokens: 24445
+          outputTokens: 350
+          usd: 0.051336
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - The new zebrafish sentence in the article ('delete the kinesin motor … no different under ketamine]{claim=ORCH-C003}') is tagged ORCH-C003, but ORCH-C003 is the GABA_A receptor β3 claim the same article tags in 'The conventional account, taken seriously'. Two different propositions now carry one claim ID, and ORCH-E131's claimIds repeat it — a kinesin-knockout result attached to a GABA_A claim silently lets evidence for one rung count on another (§3.2). Give the kinesin finding its own claim ID (or make the sentence untagged prose) and repoint ORCH-E131 accordingly.
+          - The article's new sentence 'All four independent models that judged this ledger blind in November reached the same verdict' asserts a panel result the reader cannot see from the article. Per §3.15's display rule (every seat's word shown, disagreement never resolved silently), link that sentence — and ideally the December seats beside the new standing — to the November check-run records so the claim is checkable in place.
+          - ORCH-C126's contradicted verdict leans partly on ORCH-E128, which is graded weak because its supplement has never been read. The assessment's sensitivity note covers only ORCH-E013. Add one line stating whether the verdict survives if E128 is later refused (on the shown reasoning it should, resting on E013 plus the E129 withdrawal), so a future refusal of E128 does not read as silently undermining the standing.
+        summary: The change narrows ORCH-C012 as reviewers asked, moves ORCH-C126 from mixed to contradicted on grounds the shown records support (a clean counterexample in the only independent dose–response study, the mechanism withdrawn by its own authors, the supporting results narrow and one-programme), and adds a read-in-full zebrafish source that usefully separates microtubule involvement from stability — with the sensitivity analysis and panel disagreement told honestly rather than silently adopted. Nothing true is dropped and the added words earn their place. I flag no publication harm; the verdict is better despite the claim-tagging slip and two display improvements noted above, none of which blocks.
+        cost:
+          inputTokens: 26043
+          outputTokens: 5564
+          usd: 0.006688
+harvestedAt: 2026-12-21T17:14:20.064Z
